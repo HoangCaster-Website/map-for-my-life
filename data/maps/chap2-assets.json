@@ -1359,7 +1359,6 @@
         {
           "number": 13,
           "images": [
-            "nhom-12-map-13.jpeg",
             "nhom-12-map-13-2.jpeg"
           ]
         }
@@ -1439,6 +1438,12 @@
           "number": 12,
           "images": [
             "nhom-13-map-12.jpeg"
+          ]
+        },
+        {
+          "number": 13,
+          "images": [
+            "nhom-13-map-13.jpeg"
           ]
         }
       ]

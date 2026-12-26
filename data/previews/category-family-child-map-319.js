@@ -1,6 +1,7 @@
 export const preview = {
   "id": "family-child-319",
   "title": "MAP 319 - Phát hiện đứa trẻ đang mất cảm giác an toàn",
+  "chapterCount": 36,
   "coreGoal": [
     "MAP này không được xây dựng để đánh giá con là nhút nhát, yếu đuối, phụ thuộc hay thiếu bản lĩnh. MAP cũng không chỉ nhìn vào những biểu hiện bên ngoài như sợ hãi, bám bố mẹ hoặc lo lắng để đưa ra kết luận. Trọng tâm của MAP là nhận diện liệu bên trong con có đang dần đánh mất cảm giác an toàn về cảm xúc, về các mối quan hệ, về chính bản thân mình hoặc về môi trường sống xung quanh hay không.",
     "MAP không đi theo hướng cho rằng chỉ những đứa trẻ sống trong hoàn cảnh khó khăn hoặc gia đình có vấn đề lớn mới bị bất an. MAP tập trung giúp cha mẹ hiểu rằng có rất nhiều đứa trẻ vẫn sống trong những gia đình được xem là bình thường nhưng bên trong lại luôn căng thẳng, đề phòng, lo âu hoặc không thể thật sự thư giãn vì nội tâm chưa từng cảm nhận được sự an toàn sâu sắc và ổn định.",

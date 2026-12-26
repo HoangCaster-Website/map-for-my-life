@@ -16,7 +16,7 @@ export const preview = {
     "MAP giúp nhìn thấy điều gì đang tiếp tục nuôi dưỡng kết nối giữa hai người ở thời điểm hiện tại, điều gì đang tạo thêm giá trị cho mối quan hệ và điều gì cần được duy trì để sự gắn bó ngày càng sâu sắc hơn theo thời gian.",
     "MAP giúp nhận diện những yếu tố đang làm suy giảm động lực đồng hành, những nhu cầu chưa được đáp ứng hoặc những khoảng cách đang dần hình thành nếu cả hai không chủ động chăm sóc và phát triển mối quan hệ.",
     "MAP giúp xây dựng nhận thức rằng sự đồng hành bền vững không được tạo nên chỉ bởi tình yêu hay cảm xúc ban đầu mà được duy trì bởi những giá trị sâu sắc hơn như sự thấu hiểu, sự tự nguyện, sự tin tưởng, sự phát triển cùng nhau và cảm giác rằng sự hiện diện của người kia vẫn luôn mang lại ý nghĩa cho cuộc sống của mình.",
-    "Toàn bộ hành trình phân tích theo logic: Nhu cầu được đáp ứng tạo ra giá trị nhận được từ mối quan hệ ¬ Giá trị nhận được hình thành cảm xúc tích cực và sự gắn bó ¬ Cảm xúc được tích lũy tạo nên niềm tin về mối quan hệ ¬ Niềm tin ảnh hưởng đến cách mỗi người nhìn về tương lai chung ¬ Hình thành lý do tiếp tục lựa chọn đồng hành ¬ Những giá trị tiếp tục được nuôi dưỡng duy trì kết nối lâu dài ¬ Nhận diện sự khác biệt giữa đồng hành trưởng thành và ràng buộc cảm xúc ¬ Hiểu rõ điều gì đang thật sự giữ hai người ở lại bên nhau ¬ Xác định điều gì cần được bảo vệ, chữa lành và phát triển ¬ Tạo nền tảng cho sự đồng hành bền vững và trưởng thành hơn trong tương lai.",
+    "Toàn bộ hành trình phân tích theo logic: Nhu cầu được đáp ứng tạo ra giá trị nhận được từ mối quan hệ → Giá trị nhận được hình thành cảm xúc tích cực và sự gắn bó → Cảm xúc được tích lũy tạo nên niềm tin về mối quan hệ → Niềm tin ảnh hưởng đến cách mỗi người nhìn về tương lai chung → Hình thành lý do tiếp tục lựa chọn đồng hành → Những giá trị tiếp tục được nuôi dưỡng duy trì kết nối lâu dài → Nhận diện sự khác biệt giữa đồng hành trưởng thành và ràng buộc cảm xúc → Hiểu rõ điều gì đang thật sự giữ hai người ở lại bên nhau → Xác định điều gì cần được bảo vệ, chữa lành và phát triển → Tạo nền tảng cho sự đồng hành bền vững và trưởng thành hơn trong tương lai.",
     "Mục tiêu sâu nhất của MAP 5 là giúp hai người nhìn thấy sự thật phía sau quyết định tiếp tục lựa chọn nhau. Khi hiểu được điều gì đang thật sự giữ mình ở lại trong mối quan hệ này, cả hai sẽ biết điều gì cần được bảo vệ, điều gì cần được chữa lành, điều gì cần được phát triển và điều gì cần được điều chỉnh để hành trình đồng hành không chỉ kéo dài theo thời gian mà còn trở thành một hành trình phát triển, trưởng thành và hạnh phúc hơn cho cả hai. Đồng thời, MAP giúp hai người nhận ra rằng sự đồng hành bền vững không được xây dựng chỉ bằng cảm xúc yêu thương ban đầu mà được nuôi dưỡng bằng những giá trị sâu sắc hơn như sự thấu hiểu, sự tự nguyện, sự tin tưởng, sự phát triển cùng nhau và cảm giác rằng sự hiện diện của người kia vẫn luôn mang lại ý nghĩa cho cuộc sống của mình."
   ],
   "blocks": [
@@ -25,27 +25,39 @@ export const preview = {
       "chapters": [
         {
           "number": 1,
-          "title": "Chương 1 — Điều gì trong bản chất của người A khiến họ tiếp tục lựa chọn người B",
-          "mainIndex": "Đường đời Chỉ số phụ: Linh hồn II Sứ mệnh",
-          "subIndexes": []
+          "title": "Điều gì trong bản chất của người A khiến họ tiếp tục lựa chọn người B",
+          "mainIndex": "Đường đời",
+          "subIndexes": [
+            "Linh hồn",
+            "Sứ mệnh"
+          ]
         },
         {
           "number": 2,
-          "title": "Chương 2 — Điều gì trong bản chất của người B khiến họ tiếp tục lựa chọn người A",
-          "mainIndex": "Đường đời Chỉ số phụ: Linh hồn II Sứ mệnh",
-          "subIndexes": []
+          "title": "Điều gì trong bản chất của người B khiến họ tiếp tục lựa chọn người A",
+          "mainIndex": "Đường đời",
+          "subIndexes": [
+            "Linh hồn",
+            "Sứ mệnh"
+          ]
         },
         {
           "number": 3,
-          "title": "Chương 3 — Giá trị cốt lõi nào đang tạo nền tảng cho sự gắn bó",
-          "mainIndex": "Đường đời Chỉ số phụ: Liên kết Đường đời - Sứ mệnh | | Linh hồn",
-          "subIndexes": []
+          "title": "Giá trị cốt lõi nào đang tạo nền tảng cho sự gắn bó",
+          "mainIndex": "Đường đời",
+          "subIndexes": [
+            "Liên kết Đường đời - Sứ mệnh",
+            "Linh hồn"
+          ]
         },
         {
           "number": 4,
-          "title": "Chương 4 — Điều gì khiến sự hiện diện của đối phương vẫn còn ý nghĩa",
-          "mainIndex": "Linh hồn o Chỉ số phụ: Đam mê | | Nhân cách",
-          "subIndexes": []
+          "title": "Điều gì khiến sự hiện diện của đối phương vẫn còn ý nghĩa",
+          "mainIndex": "Linh hồn",
+          "subIndexes": [
+            "Đam mê",
+            "Nhân cách"
+          ]
         }
       ]
     },
@@ -54,27 +66,39 @@ export const preview = {
       "chapters": [
         {
           "number": 5,
-          "title": "Chương 5 — Nhu cầu nào của người A đang được người B đáp ứng",
-          "mainIndex": "Linh hồn Chỉ số phụ: Thiếu | | Đam mê",
-          "subIndexes": []
+          "title": "Nhu cầu nào của người A đang được người B đáp ứng",
+          "mainIndex": "Linh hồn",
+          "subIndexes": [
+            "Thiếu",
+            "Đam mê"
+          ]
         },
         {
           "number": 6,
-          "title": "Chương 6 — Nhu cầu nào của người B đang được người A đáp ứng",
-          "mainIndex": "Linh hồn Chỉ số phụ: Thiếu | | Đam mê",
-          "subIndexes": []
+          "title": "Nhu cầu nào của người B đang được người A đáp ứng",
+          "mainIndex": "Linh hồn",
+          "subIndexes": [
+            "Thiếu",
+            "Đam mê"
+          ]
         },
         {
           "number": 7,
-          "title": "Chương 7 — Điều gì khiến cả hai cảm thấy mình được hiểu",
-          "mainIndex": "Liên kết Linh hồn - Nhân cách Chỉ số phụ: Linh hồn | | Nhân cách",
-          "subIndexes": []
+          "title": "Điều gì khiến cả hai cảm thấy mình được hiểu",
+          "mainIndex": "Liên kết Linh hồn - Nhân cách",
+          "subIndexes": [
+            "Linh hồn",
+            "Nhân cách"
+          ]
         },
         {
           "number": 8,
-          "title": "Chương 8 — Điều gì khiến mối quan hệ vẫn đáng để đầu tư",
-          "mainIndex": "Sứ mệnh Chỉ số phụ: Đường đời | | Trưởng thành",
-          "subIndexes": []
+          "title": "Điều gì khiến mối quan hệ vẫn đáng để đầu tư",
+          "mainIndex": "Sứ mệnh",
+          "subIndexes": [
+            "Đường đời",
+            "Trưởng thành"
+          ]
         }
       ]
     },
@@ -83,27 +107,39 @@ export const preview = {
       "chapters": [
         {
           "number": 9,
-          "title": "Chương 9 — Người A đang nhận được giá trị gì từ người B",
-          "mainIndex": "Sứ mệnh Chỉ số phụ: Đường đời | | Linh hồn",
-          "subIndexes": []
+          "title": "Người A đang nhận được giá trị gì từ người B",
+          "mainIndex": "Sứ mệnh",
+          "subIndexes": [
+            "Đường đời",
+            "Linh hồn"
+          ]
         },
         {
           "number": 10,
-          "title": "Chương 10 — Người B đang nhận được giá trị gì từ người A",
-          "mainIndex": "Sứ mệnh Chỉ số phụ: Đường đời | | Linh hồn ===== TRANG 15/48 | ảnh - gốc/PSM - 6 =====",
-          "subIndexes": []
+          "title": "Người B đang nhận được giá trị gì từ người A",
+          "mainIndex": "Sứ mệnh",
+          "subIndexes": [
+            "Đường đời",
+            "Linh hồn"
+          ]
         },
         {
           "number": 11,
-          "title": "Chương 11 — Điều gì khiến đối phương trở thành người quan trọng",
-          "mainIndex": "Linh hồn o Chỉ số phụ: Đam mê | | Liên kết Linh hồn - Nhân cách",
-          "subIndexes": []
+          "title": "Điều gì khiến đối phương trở thành người quan trọng",
+          "mainIndex": "Linh hồn",
+          "subIndexes": [
+            "Đam mê",
+            "Liên kết Linh hồn - Nhân cách"
+          ]
         },
         {
           "number": 12,
-          "title": "Chương 12 — Mối quan hệ này đang mang lại sự phát triển nào",
-          "mainIndex": "Trưởng thành Chỉ số phụ: Sứ mệnh | | Đường đời",
-          "subIndexes": []
+          "title": "Mối quan hệ này đang mang lại sự phát triển nào",
+          "mainIndex": "Trưởng thành",
+          "subIndexes": [
+            "Sứ mệnh",
+            "Đường đời"
+          ]
         }
       ]
     },
@@ -112,27 +148,39 @@ export const preview = {
       "chapters": [
         {
           "number": 13,
-          "title": "Chương 13 — Cảm xúc nào khiến người A muốn ở lại",
-          "mainIndex": "Cân bằng Chỉ số phụ: Linh hồn | | Đam mê",
-          "subIndexes": []
+          "title": "Cảm xúc nào khiến người A muốn ở lại",
+          "mainIndex": "Cân bằng",
+          "subIndexes": [
+            "Linh hồn",
+            "Đam mê"
+          ]
         },
         {
           "number": 14,
-          "title": "Chương 14 — Cảm xúc nào khiến người B muốn ở lại",
-          "mainIndex": "Cân bằng Chỉ số phụ: Linh hồn | | Đam mê",
-          "subIndexes": []
+          "title": "Cảm xúc nào khiến người B muốn ở lại",
+          "mainIndex": "Cân bằng",
+          "subIndexes": [
+            "Linh hồn",
+            "Đam mê"
+          ]
         },
         {
           "number": 15,
-          "title": "Chương 15 — Điều gì khiến cảm xúc gắn bó ngày càng sâu sắc",
-          "mainIndex": "Linh hồn o Chỉ số phụ: Cân bằng | | Trưởng thành",
-          "subIndexes": []
+          "title": "Điều gì khiến cảm xúc gắn bó ngày càng sâu sắc",
+          "mainIndex": "Linh hồn",
+          "subIndexes": [
+            "Cân bằng",
+            "Trưởng thành"
+          ]
         },
         {
           "number": 16,
-          "title": "Chương 16 — Điều gì làm cảm xúc đồng hành được duy trì",
-          "mainIndex": "Cân bằng Chỉ số phụ: Liên kết Linh hồn - Nhân cách | | Đường đời",
-          "subIndexes": []
+          "title": "Điều gì làm cảm xúc đồng hành được duy trì",
+          "mainIndex": "Cân bằng",
+          "subIndexes": [
+            "Liên kết Linh hồn - Nhân cách",
+            "Đường đời"
+          ]
         }
       ]
     },
@@ -141,27 +189,39 @@ export const preview = {
       "chapters": [
         {
           "number": 17,
-          "title": "Chương 17 — Người A đang nhìn nhận tương lai mối quan hệ như thế nào",
-          "mainIndex": "Tư duy lý trí o Chỉ số phụ: Đường đời | | Linh hồn",
-          "subIndexes": []
+          "title": "Người A đang nhìn nhận tương lai mối quan hệ như thế nào",
+          "mainIndex": "Tư duy lý trí",
+          "subIndexes": [
+            "Đường đời",
+            "Linh hồn"
+          ]
         },
         {
           "number": 18,
-          "title": "Chương 18 — Người B đang nhìn nhận tương lai mối quan hệ như thế nào",
-          "mainIndex": "Tư duy lý trí o Chỉ số phụ: Đường đời | | Linh hồn",
-          "subIndexes": []
+          "title": "Người B đang nhìn nhận tương lai mối quan hệ như thế nào",
+          "mainIndex": "Tư duy lý trí",
+          "subIndexes": [
+            "Đường đời",
+            "Linh hồn"
+          ]
         },
         {
           "number": 19,
-          "title": "Chương 19 — Những niềm tin nào đang củng cố quyết định ở lại",
-          "mainIndex": "Tư duy lý trí o Chỉ số phụ: Trưởng thành | | Sứ mệnh",
-          "subIndexes": []
+          "title": "Những niềm tin nào đang củng cố quyết định ở lại",
+          "mainIndex": "Tư duy lý trí",
+          "subIndexes": [
+            "Trưởng thành",
+            "Sứ mệnh"
+          ]
         },
         {
           "number": 20,
-          "title": "Chương 20 — Những kỳ vọng nào đang giữ kết nối tiếp tục phát triển",
-          "mainIndex": "Thái độ Chỉ số phụ: Linh hồn | | Đam mê",
-          "subIndexes": []
+          "title": "Những kỳ vọng nào đang giữ kết nối tiếp tục phát triển",
+          "mainIndex": "Thái độ",
+          "subIndexes": [
+            "Linh hồn",
+            "Đam mê"
+          ]
         }
       ]
     },
@@ -170,27 +230,39 @@ export const preview = {
       "chapters": [
         {
           "number": 21,
-          "title": "Chương 21 — Điều gì giúp cả hai vượt qua khó khăn cùng nhau",
-          "mainIndex": "Cân bằng Chỉ số phụ: Trưởng thành | | Sức mạnh tiềm thức",
-          "subIndexes": []
+          "title": "Điều gì giúp cả hai vượt qua khó khăn cùng nhau",
+          "mainIndex": "Cân bằng",
+          "subIndexes": [
+            "Trưởng thành",
+            "Sức mạnh tiềm thức"
+          ]
         },
         {
           "number": 22,
-          "title": "Chương 22 — Điều gì khiến cả hai vẫn quay về với nhau sau va chạm",
-          "mainIndex": "Linh hồn o Chỉ số phụ: Cân bằng | | Bài học",
-          "subIndexes": []
+          "title": "Điều gì khiến cả hai vẫn quay về với nhau sau va chạm",
+          "mainIndex": "Linh hồn",
+          "subIndexes": [
+            "Cân bằng",
+            "Bài học"
+          ]
         },
         {
           "number": 23,
-          "title": "Chương 23 — Điều gì đang duy trì sự gắn kết theo thời gian",
-          "mainIndex": "Trưởng thành Chỉ số phụ: Đường đời I | Linh hồn",
-          "subIndexes": []
+          "title": "Điều gì đang duy trì sự gắn kết theo thời gian",
+          "mainIndex": "Trưởng thành",
+          "subIndexes": [
+            "Đường đời",
+            "Linh hồn"
+          ]
         },
         {
           "number": 24,
-          "title": "Chương 24 — Điều gì khiến cả hai không dễ buông bỏ nhau",
-          "mainIndex": "Liên kết Đường đời - Sứ mệnh Chỉ số phụ: Linh hồn II Sứ mệnh",
-          "subIndexes": []
+          "title": "Điều gì khiến cả hai không dễ buông bỏ nhau",
+          "mainIndex": "Liên kết Đường đời - Sứ mệnh",
+          "subIndexes": [
+            "Linh hồn",
+            "Sứ mệnh"
+          ]
         }
       ]
     },
@@ -199,27 +271,39 @@ export const preview = {
       "chapters": [
         {
           "number": 25,
-          "title": "Chương 25 — Mục tiêu chung nào đang giữ hai người ở lại",
-          "mainIndex": "Sứ mệnh Chỉ số phụ: Đường đời | | Trưởng thành",
-          "subIndexes": []
+          "title": "Mục tiêu chung nào đang giữ hai người ở lại",
+          "mainIndex": "Sứ mệnh",
+          "subIndexes": [
+            "Đường đời",
+            "Trưởng thành"
+          ]
         },
         {
           "number": 26,
-          "title": "Chương 26 — Giá trị chung nào đang tạo động lực đồng hành",
-          "mainIndex": "Đường đời Chỉ số phụ: Sứ mệnh | | Linh hồn",
-          "subIndexes": []
+          "title": "Giá trị chung nào đang tạo động lực đồng hành",
+          "mainIndex": "Đường đời",
+          "subIndexes": [
+            "Sứ mệnh",
+            "Linh hồn"
+          ]
         },
         {
           "number": 27,
-          "title": "Chương 27 — Điều gì khiến cả hai cảm thấy đang đi cùng một hướng",
-          "mainIndex": "Liên kết Đường đời - Sứ mệnh Chỉ số phụ: Đường đời | | Sứ mệnh",
-          "subIndexes": []
+          "title": "Điều gì khiến cả hai cảm thấy đang đi cùng một hướng",
+          "mainIndex": "Liên kết Đường đời - Sứ mệnh",
+          "subIndexes": [
+            "Đường đời",
+            "Sứ mệnh"
+          ]
         },
         {
           "number": 28,
-          "title": "Chương 28 — Tương lai chung nào đang được xây dựng",
-          "mainIndex": "Trưởng thành Chỉ số phụ: Sứ mệnh | | Đường đời",
-          "subIndexes": []
+          "title": "Tương lai chung nào đang được xây dựng",
+          "mainIndex": "Trưởng thành",
+          "subIndexes": [
+            "Sứ mệnh",
+            "Đường đời"
+          ]
         }
       ]
     },
@@ -228,27 +312,39 @@ export const preview = {
       "chapters": [
         {
           "number": 29,
-          "title": "Chương 29 — Khi nào việc ở lại xuất phát từ nỗi sợ cô đơn",
-          "mainIndex": "Thiếu Chỉ số phụ: Linh hồn | | Bài học",
-          "subIndexes": []
+          "title": "Khi nào việc ở lại xuất phát từ nỗi sợ cô đơn",
+          "mainIndex": "Thiếu",
+          "subIndexes": [
+            "Linh hồn",
+            "Bài học"
+          ]
         },
         {
           "number": 30,
-          "title": "Chương 30 — Khi nào việc ở lại xuất phát từ phụ thuộc cảm xúc",
-          "mainIndex": "Bài học Chỉ số phụ: Thiếu | | Thách thức",
-          "subIndexes": []
+          "title": "Khi nào việc ở lại xuất phát từ phụ thuộc cảm xúc",
+          "mainIndex": "Bài học",
+          "subIndexes": [
+            "Thiếu",
+            "Thách thức"
+          ]
         },
         {
           "number": 31,
-          "title": "Chương 31 — Điều gì đang bị hiểu nhầm là tình yêu trưởng thành",
-          "mainIndex": "Cân bằng Chỉ số phụ: Bài học | | Thách thức",
-          "subIndexes": []
+          "title": "Điều gì đang bị hiểu nhầm là tình yêu trưởng thành",
+          "mainIndex": "Cân bằng",
+          "subIndexes": [
+            "Bài học",
+            "Thách thức"
+          ]
         },
         {
           "number": 32,
-          "title": "Chương 32 — Tử huyệt lớn nhất khiến hai người mắc kẹt trong mối quan hệ",
-          "mainIndex": "Thách thức Chỉ số phụ: Thiếu | | Cân bằng",
-          "subIndexes": []
+          "title": "Tử huyệt lớn nhất khiến hai người mắc kẹt trong mối quan hệ",
+          "mainIndex": "Thách thức",
+          "subIndexes": [
+            "Thiếu",
+            "Cân bằng"
+          ]
         }
       ]
     },
@@ -257,27 +353,39 @@ export const preview = {
       "chapters": [
         {
           "number": 33,
-          "title": "Chương 33 — Điều người A đang học được từ người B",
-          "mainIndex": "Bài học Chỉ số phụ: Trưởng thành | | Sứ mệnh",
-          "subIndexes": []
+          "title": "Điều người A đang học được từ người B",
+          "mainIndex": "Bài học",
+          "subIndexes": [
+            "Trưởng thành",
+            "Sứ mệnh"
+          ]
         },
         {
           "number": 34,
-          "title": "Chương 34 — Điều người B đang học được từ người A",
-          "mainIndex": "Bài học Chỉ số phụ: Trưởng thành | | Sứ mệnh",
-          "subIndexes": []
+          "title": "Điều người B đang học được từ người A",
+          "mainIndex": "Bài học",
+          "subIndexes": [
+            "Trưởng thành",
+            "Sứ mệnh"
+          ]
         },
         {
           "number": 35,
-          "title": "Chương 35 — Điều mối quan hệ này đang giúp cả hai trưởng thành",
-          "mainIndex": "Trưởng thành Chỉ số phụ: Đường đời | | Sứ mệnh",
-          "subIndexes": []
+          "title": "Điều mối quan hệ này đang giúp cả hai trưởng thành",
+          "mainIndex": "Trưởng thành",
+          "subIndexes": [
+            "Đường đời",
+            "Sứ mệnh"
+          ]
         },
         {
           "number": 36,
-          "title": "Chương 36 — Ý nghĩa sâu nhất của hành trình đồng hành này",
-          "mainIndex": "Liên kết Đường đời - Sứ mệnh Chỉ số phụ: Trưởng thành | | Đường đời",
-          "subIndexes": []
+          "title": "Ý nghĩa sâu nhất của hành trình đồng hành này",
+          "mainIndex": "Liên kết Đường đời - Sứ mệnh",
+          "subIndexes": [
+            "Trưởng thành",
+            "Đường đời"
+          ]
         }
       ]
     },
@@ -286,27 +394,39 @@ export const preview = {
       "chapters": [
         {
           "number": 37,
-          "title": "Chương 37 — Điều cả hai cần hiểu rõ nhất để tiếp tục đi cùng nhau",
-          "mainIndex": "Tư duy lý trí o Chỉ số phụ: Linh hồn | | Trưởng thành",
-          "subIndexes": []
+          "title": "Điều cả hai cần hiểu rõ nhất để tiếp tục đi cùng nhau",
+          "mainIndex": "Tư duy lý trí",
+          "subIndexes": [
+            "Linh hồn",
+            "Trưởng thành"
+          ]
         },
         {
           "number": 38,
-          "title": "Chương 38 — Điều cần nuôi dưỡng để kết nối ngày càng sâu sắc",
-          "mainIndex": "Linh hồn Chỉ số phụ: Đam mê | | Trưởng thành",
-          "subIndexes": []
+          "title": "Điều cần nuôi dưỡng để kết nối ngày càng sâu sắc",
+          "mainIndex": "Linh hồn",
+          "subIndexes": [
+            "Đam mê",
+            "Trưởng thành"
+          ]
         },
         {
           "number": 39,
-          "title": "Chương 39 — Cách xây dựng sự gắn bó dựa trên tự nguyện và thấu hiểu",
-          "mainIndex": "Liên kết Linh hồn - Nhân cách Chỉ số phụ: Linh hồn | | Nhân cách",
-          "subIndexes": []
+          "title": "Cách xây dựng sự gắn bó dựa trên tự nguyện và thấu hiểu",
+          "mainIndex": "Liên kết Linh hồn - Nhân cách",
+          "subIndexes": [
+            "Linh hồn",
+            "Nhân cách"
+          ]
         },
         {
           "number": 40,
-          "title": "Chương 40 — Con đường đồng hành trưởng thành và bền vững nhất của hai người",
-          "mainIndex": "Liên kết Đường đời - Sứ mệnh Chỉ số phụ: Trưởng thành | | Đường đời",
-          "subIndexes": []
+          "title": "Con đường đồng hành trưởng thành và bền vững nhất của hai người",
+          "mainIndex": "Liên kết Đường đời - Sứ mệnh",
+          "subIndexes": [
+            "Trưởng thành",
+            "Đường đời"
+          ]
         }
       ]
     }

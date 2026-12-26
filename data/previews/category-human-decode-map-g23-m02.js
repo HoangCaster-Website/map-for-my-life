@@ -432,7 +432,8 @@ export const preview = {
         },
         {
           "number": 40,
-          "title": "Bạn thiết lập lộ trình nhận diện nguyên tắc hiện tại, kiểm chứng niềm tin, xác định mục tiêu, thu thập",
+          "title": "Bạn thiết lập lộ trình nhận diện nguyên tắc hiện tại, kiểm chứng niềm tin, xác định mục tiêu, thu thập…",
+          "incomplete": true,
           "mainIndex": "",
           "subIndexes": []
         }

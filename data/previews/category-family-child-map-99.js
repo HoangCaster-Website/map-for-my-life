@@ -12,10 +12,6 @@ export const preview = {
   "blocks": [
     {
       "title": "Khối 1 - NHỮNG KIỂU MÔI TRƯỜNG GIÚP CON TỰ TIN HƠN TỪ BÊN TRONG",
-      "chapters": []
-    },
-    {
-      "title": "Khối 1 - NHỮNG KIỂU MÔI TRƯỜNG GIÚP CON TỰ TIN HƠN TỪ BÊN TRONG",
       "chapters": [
         {
           "number": 1,

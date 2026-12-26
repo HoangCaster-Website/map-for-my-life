@@ -16,7 +16,7 @@ export const preview = {
     "Đồng thời MAP giúp xác định những cảm xúc cần được chữa lành, những cảm xúc cần được gọi tên rõ ràng hơn, những cảm xúc cần được biểu đạt theo cách lành mạnh hơn và những nguồn cảm xúc tích cực cần được nuôi dưỡng mạnh mẽ hơn trong gia đình.",
     "MAP giúp nhận diện những cơ hội chuyển hóa cảm xúc trong hệ gia đình. Điều gì cần được lắng nghe. Điều gì cần được thấu hiểu. Điều gì cần được chấp nhận. Điều gì cần được giải tỏa. Và điều gì cần được xây dựng để các thành viên có thể kết nối với nhau bằng sự chân thành và an toàn cảm xúc nhiều hơn.",
     "MAP giúp nhìn ra hướng phát triển tương lai của gia đình nếu các mô thức cảm xúc hiện tại tiếp tục được duy trì hoặc được chuyển hóa. Điều gì sẽ được củng cố mạnh hơn. Điều gì sẽ dần thay đổi. Và điều gì sẽ tạo ra một môi trường gia đình bình an, chữa lành và phát triển hơn trong dài hạn.",
-    "Toàn bộ hành trình phân tích theo logic: Nhận diện cảm xúc chủ đạo đang chỉ phối hệ gia đình ¬ Phân tích cách cảm xúc được biểu đạt và tiếp nhận ¬ Xác định các mô thức cảm xúc lặp lại - Đánh giá ảnh hưởng lên từng thành viên và toàn hệ thống ¬ Làm rõ những cảm xúc bị kìm nén hoặc chưa được gọi tên - Nhận diện các tổn thương cảm xúc cần chữa lành ¬ Phát hiện những nguồn cảm xúc tích cực cần được nuôi dưỡng ¬ Xây dựng môi trường an toàn để cảm xúc được biểu đạt lành mạnh ¬ Chuyển hóa văn hóa cảm xúc gia đình theo hướng yêu thương, thấu hiểu và trưởng thành hơn.",
+    "Toàn bộ hành trình phân tích theo logic: Nhận diện cảm xúc chủ đạo đang chỉ phối hệ gia đình → Phân tích cách cảm xúc được biểu đạt và tiếp nhận → Xác định các mô thức cảm xúc lặp lại → Đánh giá ảnh hưởng lên từng thành viên và toàn hệ thống → Làm rõ những cảm xúc bị kìm nén hoặc chưa được gọi tên → Nhận diện các tổn thương cảm xúc cần chữa lành → Phát hiện những nguồn cảm xúc tích cực cần được nuôi dưỡng → Xây dựng môi trường an toàn để cảm xúc được biểu đạt lành mạnh → Chuyển hóa văn hóa cảm xúc gia đình theo hướng yêu thương, thấu hiểu và trưởng thành hơn.",
     "Mục tiêu sâu nhất của MAP 3 là giúp gia đình hiểu rằng điều đang vận hành mạnh nhất trong một mái nhà thường không phải là lời nói mà là cảm xúc phía sau lời nói. Khi nhìn thấy cảm xúc chủ đạo đang chỉ phối các tương tác, các thành viên sẽ hiểu rõ hơn nguyên nhân thật sự của nhiều hành vi và phản ứng đang diễn ra hằng ngày. Khi cảm xúc được nhìn thấy, được gọi tên và được chữa lành đúng cách, gia đình sẽ có cơ hội xây dựng những kết nối sâu sắc và bền vững hơn. Một gia đình chữa lành không phải là gia đình chỉ có cảm xúc tích cực. Một gia đình chữa lành là gia đình biết cách đón nhận, thấu hiểu và chuyển hóa mọi cảm xúc thành cơ hội để yêu thương và trưởng thành hơn."
   ],
   "blocks": [
@@ -25,27 +25,39 @@ export const preview = {
       "chapters": [
         {
           "number": 1,
-          "title": "Chương 1 — Cảm xúc đang xuất hiện nhiều nhất trong gia đình",
-          "mainIndex": "Linh hồn ø Chỉ số phụ: Cân bằng I | Sức mạnh tiềm thức",
-          "subIndexes": []
+          "title": "Cảm xúc đang xuất hiện nhiều nhất trong gia đình",
+          "mainIndex": "Linh hồn",
+          "subIndexes": [
+            "Cân bằng",
+            "Sức mạnh tiềm thức"
+          ]
         },
         {
           "number": 2,
-          "title": "Chương 2 — Những cảm xúc dễ nhận thấy",
-          "mainIndex": "Cân bằng Chỉ số phụ: Linh hồn | | Nhân cách",
-          "subIndexes": []
+          "title": "Những cảm xúc dễ nhận thấy",
+          "mainIndex": "Cân bằng",
+          "subIndexes": [
+            "Linh hồn",
+            "Nhân cách"
+          ]
         },
         {
           "number": 3,
-          "title": "Chương 3 — Những cảm xúc lặp lại thường xuyên",
-          "mainIndex": "Sức mạnh tiềm thức Chỉ số phụ: Linh hồn | | Bài học",
-          "subIndexes": []
+          "title": "Những cảm xúc lặp lại thường xuyên",
+          "mainIndex": "Sức mạnh tiềm thức",
+          "subIndexes": [
+            "Linh hồn",
+            "Bài học"
+          ]
         },
         {
           "number": 4,
-          "title": "Chương 4 — Điều gì đang phản ánh rõ nhất trạng thái cảm xúc hiện tại",
-          "mainIndex": "Tư duy lý trí o Chỉ số phụ: Linh hồn | | Cân bằng",
-          "subIndexes": []
+          "title": "Điều gì đang phản ánh rõ nhất trạng thái cảm xúc hiện tại",
+          "mainIndex": "Tư duy lý trí",
+          "subIndexes": [
+            "Linh hồn",
+            "Cân bằng"
+          ]
         }
       ]
     },
@@ -54,27 +66,39 @@ export const preview = {
       "chapters": [
         {
           "number": 5,
-          "title": "Chương 5 — Nguồn gốc của các cảm xúc chủ đạo",
-          "mainIndex": "Bài học o Chỉ số phụ: Sức mạnh tiềm thức | | Thế hệ",
-          "subIndexes": []
+          "title": "Nguồn gốc của các cảm xúc chủ đạo",
+          "mainIndex": "Bài học",
+          "subIndexes": [
+            "Sức mạnh tiềm thức",
+            "Thế hệ"
+          ]
         },
         {
           "number": 6,
-          "title": "Chương 6 — Những trải nghiệm tạo nên cảm xúc",
-          "mainIndex": "Bài học Chỉ số phụ: Chặng | | Linh hồn",
-          "subIndexes": []
+          "title": "Những trải nghiệm tạo nên cảm xúc",
+          "mainIndex": "Bài học",
+          "subIndexes": [
+            "Chặng",
+            "Linh hồn"
+          ]
         },
         {
           "number": 7,
-          "title": "Chương 7 — Những niềm tin duy trì cảm xúc",
-          "mainIndex": "Tư duy lý trí o Chỉ số phụ: Sức mạnh tiềm thức | | Bài học",
-          "subIndexes": []
+          "title": "Những niềm tin duy trì cảm xúc",
+          "mainIndex": "Tư duy lý trí",
+          "subIndexes": [
+            "Sức mạnh tiềm thức",
+            "Bài học"
+          ]
         },
         {
           "number": 8,
-          "title": "Chương 8 — Điều gì đang nuôi dưỡng cảm xúc hiện tại",
-          "mainIndex": "Sức mạnh tiềm thức Chỉ số phụ: Bài học I | Liên kết Linh hồn - Nhân cách",
-          "subIndexes": []
+          "title": "Điều gì đang nuôi dưỡng cảm xúc hiện tại",
+          "mainIndex": "Sức mạnh tiềm thức",
+          "subIndexes": [
+            "Bài học",
+            "Liên kết Linh hồn - Nhân cách"
+          ]
         }
       ]
     },
@@ -83,27 +107,39 @@ export const preview = {
       "chapters": [
         {
           "number": 9,
-          "title": "Chương 9 — Ảnh hưởng cảm xúc lên từng thành viên",
-          "mainIndex": "Linh hồn Chỉ số phụ: Liên kết Đường đời - Sứ mệnh | | Cân bằng",
-          "subIndexes": []
+          "title": "Ảnh hưởng cảm xúc lên từng thành viên",
+          "mainIndex": "Linh hồn",
+          "subIndexes": [
+            "Liên kết Đường đời - Sứ mệnh",
+            "Cân bằng"
+          ]
         },
         {
           "number": 10,
-          "title": "Chương 10 — Điều đang được tiếp nhận mỗi ngày",
-          "mainIndex": "Sức mạnh tiềm thức Chỉ số phụ: Thế hệ | | Linh hồn",
-          "subIndexes": []
+          "title": "Điều đang được tiếp nhận mỗi ngày",
+          "mainIndex": "Sức mạnh tiềm thức",
+          "subIndexes": [
+            "Thế hệ",
+            "Linh hồn"
+          ]
         },
         {
           "number": 11,
-          "title": "Chương 11 — Điều đang tạo động lực hoặc tiêu hao năng lượng",
-          "mainIndex": "Cân bằng Chỉ số phụ: Linh hồn | | Thiếu",
-          "subIndexes": []
+          "title": "Điều đang tạo động lực hoặc tiêu hao năng lượng",
+          "mainIndex": "Cân bằng",
+          "subIndexes": [
+            "Linh hồn",
+            "Thiếu"
+          ]
         },
         {
           "number": 12,
-          "title": "Chương 12 — Những tác động âm thầm đang diễn ra",
-          "mainIndex": "Sức mạnh tiềm thức Chỉ số phụ: Linh hồn | | Thiếu",
-          "subIndexes": []
+          "title": "Những tác động âm thầm đang diễn ra",
+          "mainIndex": "Sức mạnh tiềm thức",
+          "subIndexes": [
+            "Linh hồn",
+            "Thiếu"
+          ]
         }
       ]
     },
@@ -112,27 +148,39 @@ export const preview = {
       "chapters": [
         {
           "number": 13,
-          "title": "Chương 13 — Những vết thương cảm xúc chưa được chữa lành",
-          "mainIndex": "Bài học Chỉ số phụ: Linh hồn I | Thế hệ",
-          "subIndexes": []
+          "title": "Những vết thương cảm xúc chưa được chữa lành",
+          "mainIndex": "Bài học",
+          "subIndexes": [
+            "Linh hồn",
+            "Thế hệ"
+          ]
         },
         {
           "number": 14,
-          "title": "Chương 14 — Những nhu cầu chưa được đáp ứng",
-          "mainIndex": "Thiếu Chỉ số phụ: Linh hồn II Cân bằng",
-          "subIndexes": []
+          "title": "Những nhu cầu chưa được đáp ứng",
+          "mainIndex": "Thiếu",
+          "subIndexes": [
+            "Linh hồn",
+            "Cân bằng"
+          ]
         },
         {
           "number": 15,
-          "title": "Chương 15 — Những nỗi sợ đang hiện diện",
-          "mainIndex": "Sức mạnh tiềm thức Chỉ số phụ: Linh hồn | | Thách thức",
-          "subIndexes": []
+          "title": "Những nỗi sợ đang hiện diện",
+          "mainIndex": "Sức mạnh tiềm thức",
+          "subIndexes": [
+            "Linh hồn",
+            "Thách thức"
+          ]
         },
         {
           "number": 16,
-          "title": "Chương 16 — Điều gì đang làm cảm xúc trở nên mất cân bằng",
-          "mainIndex": "Cân bằng Chỉ số phụ: Thiếu | | Bài học",
-          "subIndexes": []
+          "title": "Điều gì đang làm cảm xúc trở nên mất cân bằng",
+          "mainIndex": "Cân bằng",
+          "subIndexes": [
+            "Thiếu",
+            "Bài học"
+          ]
         }
       ]
     },
@@ -141,27 +189,39 @@ export const preview = {
       "chapters": [
         {
           "number": 17,
-          "title": "Chương 17 — Những cảm xúc giúp gia đình chữa lành và phát triển",
-          "mainIndex": "Linh hồn Chỉ số phụ: Trưởng thành | | Cân bằng",
-          "subIndexes": []
+          "title": "Những cảm xúc giúp gia đình chữa lành và phát triển",
+          "mainIndex": "Linh hồn",
+          "subIndexes": [
+            "Trưởng thành",
+            "Cân bằng"
+          ]
         },
         {
           "number": 18,
-          "title": "Chương 18 — Sự yêu thương",
-          "mainIndex": "Linh hồn Chỉ số phụ: Liên kết Linh hồn - Nhân cách | | Cân bằng",
-          "subIndexes": []
+          "title": "Sự yêu thương",
+          "mainIndex": "Linh hồn",
+          "subIndexes": [
+            "Liên kết Linh hồn - Nhân cách",
+            "Cân bằng"
+          ]
         },
         {
           "number": 19,
-          "title": "Chương 19 — Sự biết ơn",
-          "mainIndex": "Cân bằng Chỉ số phụ: Linh hồn | | Trưởng thành",
-          "subIndexes": []
+          "title": "Sự biết ơn",
+          "mainIndex": "Cân bằng",
+          "subIndexes": [
+            "Linh hồn",
+            "Trưởng thành"
+          ]
         },
         {
           "number": 20,
-          "title": "Chương 20 — Sự tin tưởng và kết nối",
-          "mainIndex": "Liên kết Linh hồn - Nhân cách Chỉ số phụ: Linh hồn | | Cân bằng",
-          "subIndexes": []
+          "title": "Sự tin tưởng và kết nối",
+          "mainIndex": "Liên kết Linh hồn - Nhân cách",
+          "subIndexes": [
+            "Linh hồn",
+            "Cân bằng"
+          ]
         }
       ]
     },
@@ -170,27 +230,39 @@ export const preview = {
       "chapters": [
         {
           "number": 21,
-          "title": "Chương 21 — Những bài học cảm xúc mà gia đình đang truyền tải",
-          "mainIndex": "Thế hệ Chỉ số phụ: Linh hồn | | Bài học",
-          "subIndexes": []
+          "title": "Những bài học cảm xúc mà gia đình đang truyền tải",
+          "mainIndex": "Thế hệ",
+          "subIndexes": [
+            "Linh hồn",
+            "Bài học"
+          ]
         },
         {
           "number": 22,
-          "title": "Chương 22 — Những nhận thức đang được hình thành",
-          "mainIndex": "Tư duy lý trí o Chỉ số phụ: Linh hồn | | Trưởng thành",
-          "subIndexes": []
+          "title": "Những nhận thức đang được hình thành",
+          "mainIndex": "Tư duy lý trí",
+          "subIndexes": [
+            "Linh hồn",
+            "Trưởng thành"
+          ]
         },
         {
           "number": 23,
-          "title": "Chương 23 — Những cách phản ứng đang được học hỏi",
-          "mainIndex": "Nhân cách Chỉ số phụ: Sức mạnh tiềm thức | | Thế hệ",
-          "subIndexes": []
+          "title": "Những cách phản ứng đang được học hỏi",
+          "mainIndex": "Nhân cách",
+          "subIndexes": [
+            "Sức mạnh tiềm thức",
+            "Thế hệ"
+          ]
         },
         {
           "number": 24,
-          "title": "Chương 24 — Ý nghĩa phát triển phía sau các trải nghiệm cảm xúc",
-          "mainIndex": "Trưởng thành Chỉ số phụ: Bài học | | Linh hồn",
-          "subIndexes": []
+          "title": "Ý nghĩa phát triển phía sau các trải nghiệm cảm xúc",
+          "mainIndex": "Trưởng thành",
+          "subIndexes": [
+            "Bài học",
+            "Linh hồn"
+          ]
         }
       ]
     },
@@ -199,27 +271,39 @@ export const preview = {
       "chapters": [
         {
           "number": 25,
-          "title": "Chương 25 — Những ảnh hưởng lâu dài của hệ cảm xúc hiện tại",
-          "mainIndex": "Chặng Chỉ số phụ: Bài học | | Thế hệ",
-          "subIndexes": []
+          "title": "Những ảnh hưởng lâu dài của hệ cảm xúc hiện tại",
+          "mainIndex": "Chặng",
+          "subIndexes": [
+            "Bài học",
+            "Thế hệ"
+          ]
         },
         {
           "number": 26,
-          "title": "Chương 26 — Điều gì sẽ tiếp tục được củng cố",
-          "mainIndex": "Sức mạnh tiềm thức Chỉ số phụ: Bài học | | Chặng",
-          "subIndexes": []
+          "title": "Điều gì sẽ tiếp tục được củng cố",
+          "mainIndex": "Sức mạnh tiềm thức",
+          "subIndexes": [
+            "Bài học",
+            "Chặng"
+          ]
         },
         {
           "number": 27,
-          "title": "Chương 27 — Điều gì sẽ tiếp tục ảnh hưởng đến kết nối",
-          "mainIndex": "Liên kết Linh hồn - Nhân cách Chỉ số phụ: Linh hồn | | Bài học",
-          "subIndexes": []
+          "title": "Điều gì sẽ tiếp tục ảnh hưởng đến kết nối",
+          "mainIndex": "Liên kết Linh hồn - Nhân cách",
+          "subIndexes": [
+            "Linh hồn",
+            "Bài học"
+          ]
         },
         {
           "number": 28,
-          "title": "Chương 28 — Điều gì sẽ tiếp tục ảnh hưởng đến sự phát triển cá nhân",
-          "mainIndex": "Trưởng thành Chỉ số phụ: Thiếu | | Thách thức",
-          "subIndexes": []
+          "title": "Điều gì sẽ tiếp tục ảnh hưởng đến sự phát triển cá nhân",
+          "mainIndex": "Trưởng thành",
+          "subIndexes": [
+            "Thiếu",
+            "Thách thức"
+          ]
         }
       ]
     },
@@ -228,27 +312,39 @@ export const preview = {
       "chapters": [
         {
           "number": 29,
-          "title": "Chương 29 — Điều gì xảy ra khi các thành viên chỉ phản ứng với hành vi mà không hiểu cảm xúc phía sau",
-          "mainIndex": "Tư duy lý trí o Chỉ số phụ: Linh hồn | | Sức mạnh tiềm thức",
-          "subIndexes": []
+          "title": "Điều gì xảy ra khi các thành viên chỉ phản ứng với hành vi mà không hiểu cảm xúc phía sau",
+          "mainIndex": "Tư duy lý trí",
+          "subIndexes": [
+            "Linh hồn",
+            "Sức mạnh tiềm thức"
+          ]
         },
         {
           "number": 30,
-          "title": "Chương 30 — Những hiểu lầm có thể kéo dài",
-          "mainIndex": "Liên kết Linh hồn - Nhân cách Chỉ số phụ: Bài học | | Tư duy lý trí",
-          "subIndexes": []
+          "title": "Những hiểu lầm có thể kéo dài",
+          "mainIndex": "Liên kết Linh hồn - Nhân cách",
+          "subIndexes": [
+            "Bài học",
+            "Tư duy lý trí"
+          ]
         },
         {
           "number": 31,
-          "title": "Chương 31 — Điều gì khiến kết nối ngày càng khó khăn",
-          "mainIndex": "Liên kết Linh hồn - Nhân cách Chỉ số phụ: Thách thức | | Linh hồn",
-          "subIndexes": []
+          "title": "Điều gì khiến kết nối ngày càng khó khăn",
+          "mainIndex": "Liên kết Linh hồn - Nhân cách",
+          "subIndexes": [
+            "Thách thức",
+            "Linh hồn"
+          ]
         },
         {
           "number": 32,
-          "title": "Chương 32 — Những hậu quả sâu xa đối với hệ gia đình",
-          "mainIndex": "Thế hệ o Chỉ số phụ: Chặng | | Bài học",
-          "subIndexes": []
+          "title": "Những hậu quả sâu xa đối với hệ gia đình",
+          "mainIndex": "Thế hệ",
+          "subIndexes": [
+            "Chặng",
+            "Bài học"
+          ]
         }
       ]
     },
@@ -257,27 +353,39 @@ export const preview = {
       "chapters": [
         {
           "number": 33,
-          "title": "Chương 33 — Hình ảnh gia đình khi cảm xúc được nhận diện và nuôi dưỡng lành mạnh",
-          "mainIndex": "Liên kết Đường đời - Sứ mệnh Chỉ số phụ: Linh hồn | | Trưởng thành",
-          "subIndexes": []
+          "title": "Hình ảnh gia đình khi cảm xúc được nhận diện và nuôi dưỡng lành mạnh",
+          "mainIndex": "Liên kết Đường đời - Sứ mệnh",
+          "subIndexes": [
+            "Linh hồn",
+            "Trưởng thành"
+          ]
         },
         {
           "number": 34,
-          "title": "Chương 34 — Điều sẽ thay đổi trong cảm xúc",
-          "mainIndex": "Linh hồn o Chỉ số phụ: Cân bằng | | Trưởng thành",
-          "subIndexes": []
+          "title": "Điều sẽ thay đổi trong cảm xúc",
+          "mainIndex": "Linh hồn",
+          "subIndexes": [
+            "Cân bằng",
+            "Trưởng thành"
+          ]
         },
         {
           "number": 35,
-          "title": "Chương 35 — Điều sẽ thay đổi trong nhận thức",
-          "mainIndex": "Trưởng thành Chỉ số phụ: Tư duy lý trí | | Bài học",
-          "subIndexes": []
+          "title": "Điều sẽ thay đổi trong nhận thức",
+          "mainIndex": "Trưởng thành",
+          "subIndexes": [
+            "Tư duy lý trí",
+            "Bài học"
+          ]
         },
         {
           "number": 36,
-          "title": "Chương 36 — Gia đình sẽ phát triển theo hướng nào",
-          "mainIndex": "Sứ mệnh Chỉ số phụ: Liên kết Đường đời - Sứ mệnh | | Chặng",
-          "subIndexes": []
+          "title": "Gia đình sẽ phát triển theo hướng nào",
+          "mainIndex": "Sứ mệnh",
+          "subIndexes": [
+            "Liên kết Đường đời - Sứ mệnh",
+            "Chặng"
+          ]
         }
       ]
     },
@@ -286,27 +394,40 @@ export const preview = {
       "chapters": [
         {
           "number": 37,
-          "title": "Chương 37 — Nhận diện những cảm xúc đang vận hành mạnh nhất",
-          "mainIndex": "Tư duy lý trí o Chỉ số phụ: Linh hồn | | Sức mạnh tiềm thức",
-          "subIndexes": []
+          "title": "Nhận diện những cảm xúc đang vận hành mạnh nhất",
+          "mainIndex": "Tư duy lý trí",
+          "subIndexes": [
+            "Linh hồn",
+            "Sức mạnh tiềm thức"
+          ]
         },
         {
           "number": 38,
-          "title": "Chương 38 — Học cách gọi tên cảm xúc đúng cách",
-          "mainIndex": "Linh hồn Chỉ số phụ: Trưởng thành | | Cân bằng",
-          "subIndexes": []
+          "title": "Học cách gọi tên cảm xúc đúng cách",
+          "mainIndex": "Linh hồn",
+          "subIndexes": [
+            "Trưởng thành",
+            "Cân bằng"
+          ]
         },
         {
           "number": 39,
-          "title": "Chương 39 — Học cách biểu đạt cảm xúc lành mạnh hơn",
-          "mainIndex": "Liên kết Linh hồn - Nhân cách Chỉ số phụ: Nhân cách | | Trưởng thành",
-          "subIndexes": []
+          "title": "Học cách biểu đạt cảm xúc lành mạnh hơn",
+          "mainIndex": "Liên kết Linh hồn - Nhân cách",
+          "subIndexes": [
+            "Nhân cách",
+            "Trưởng thành"
+          ]
         },
         {
           "number": 40,
-          "title": "Chương 40 — Giúp mái nhà trở thành nơi cảm xúc được tôn trọng, được chữa lành và được chuyển hóa thành sức mạnh",
-          "mainIndex": "Liên kết Đường đời - Sứ mệnh Chỉ số phụ: Linh hồn | | Trưởng thành | | Cân bằng",
-          "subIndexes": []
+          "title": "Giúp mái nhà trở thành nơi cảm xúc được tôn trọng, được chữa lành và được chuyển hóa thành sức mạnh phát triển cho cả gia đình",
+          "mainIndex": "Liên kết Đường đời - Sứ mệnh",
+          "subIndexes": [
+            "Linh hồn",
+            "Trưởng thành",
+            "Cân bằng"
+          ]
         }
       ]
     }

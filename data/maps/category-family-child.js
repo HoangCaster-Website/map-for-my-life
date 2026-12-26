@@ -298,8 +298,8 @@ export const maps = [
     "categoryId": "family-child",
     "previewModule": "category-family-child-map-22",
     "number": 22,
-    "title": "\u0110I\u1ec0U KHI\u1ebeN CON THU M\u00ccNH",
-    "subtitle": "\u0110\u00e2y kh\u00f4ng ph\u1ea3i MAP ch\u1ec9 \u0111\u1ec3 n\u00f3i r\u1eb1ng con \u201ch\u01b0\u1edbng n\u1ed9i\u201d, \u201c\u00edt n\u00f3i\u201d, \u201ckh\u00f3 h\u00f2a \u0111\u1ed3ng\u201d hay \u201cng\u1ea1i giao ti\u1ebfp\u201d.",
+    "title": "\u0110I\u1ec0U KHI\u1ebeN CON B\u00d9NG N\u1ed4 C\u1ea2M X\u00daC",
+    "subtitle": "\u0110\u00e2y kh\u00f4ng ph\u1ea3i l\u00e0 MAP ch\u1ec9 \u0111\u1ec3 k\u1ebft lu\u1eadn r\u1eb1ng con n\u00f3ng t\u00ednh, kh\u00f3 ki\u1ec3m so\u00e1t c\u1ea3m x\u00fac, hay c\u00e1u g\u1eaft ho\u1eb7c qu\u00e1 nh\u1ea1y c\u1ea3m. MAP c\u0169ng kh\u00f4ng nh\u1eb1m \u0111\u00e1nh gi\u00e1 con l\u00e0 m\u1ed9t \u0111\u1ee9a tr\u1ebb c\u00f3 v\u1ea5n \u0111\u1ec1 v\u1ec1 h\u00e0nh vi ch\u1ec9 v\u00ec nh\u1eefng l\u1ea7n con ph\u1ea3n \u1ee9ng m\u1ea1nh ho\u1eb7c m\u1ea5t ki\u1ec3m so\u00e1t c\u1ea3m x\u00fac.",
     "hasPreview": true,
     "tags": [
       "gia \u0111\u00ecnh",

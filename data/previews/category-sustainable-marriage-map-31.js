@@ -13,7 +13,7 @@ export const preview = {
     "MAP giúp nhìn ra điều gì đang được cuộc hôn nhân này thúc đẩy để phát triển trong mỗi người. Điều gì đang được rèn luyện thông qua những trải nghiệm hiện tại. Điều gì đang cần được thay đổi. Điều gì đang cần được chữa lành. Điều gì đang cần được xây dựng để cả hai có thể bước sang một giai đoạn trưởng thành hơn.",
     "Đồng thời MAP giúp nhận diện những giới hạn đang cản trở sự phát triển, những năng lực còn thiếu, những cơ hội chuyển hóa đang xuất hiện và những nguồn lực tích cực mà cuộc hôn nhân này đang mang lại cho từng người trên hành trình hoàn thiện bản thân.",
     "MAP không xem những khó khăn là dấu hiệu cho thấy cuộc hôn nhân đang thất bại. Ngược lại, MAP xem những khó khăn như những tín hiệu cho thấy có những bài học đang được mở ra. Khi bài học được nhìn thấy, thử thách sẽ dần trở thành cơ hội phát triển. Khi bài học bị bỏ qua, cùng một vòng lặp sẽ tiếp tục quay trở lại dưới nhiều hình thức khác nhau. Điều quan trọng nhất không phải là cuộc hôn nhân đang mang đến điều gì cho người kia mà là cuộc hôn nhân đang giúp mỗi người trở thành ai. Bởi rất nhiều giá trị lớn nhất mà hôn nhân mang lại không nằm ở những gì đạt được bên ngoài mà nằm ở sự trưởng thành được hình thành bên trong mỗi con người.",
-    "Toàn bộ hành trình phân tích theo logic: Trải nghiệm trong hôn nhân xuất hiện Hö Những khác biệt hoặc thử thách được kích hoạt ¬ Điểm yếu và giới hạn cá nhân lộ rõ - ö - Những cảm xúc và phản ứng quen thuộc xuất hiện ¬ Bài học phát triển dần được mở ra ¬› Nhận thức được mở rộng ¬ Điều cần thay đổi được nhận diện ¬› Hành vi mới được xây dựng ¬› Năng lực mới được hình thành ¬ Sự trưởng thành xuất hiện ¬ Chất lượng kết nối được nâng cao ¬ Cuộc hôn nhân trở thành môi trường phát triển cho cả hai.",
+    "Toàn bộ hành trình phân tích theo logic: Trải nghiệm trong hôn nhân xuất hiện Hö Những khác biệt hoặc thử thách được kích hoạt → Điểm yếu và giới hạn cá nhân lộ rõ → ö → Những cảm xúc và phản ứng quen thuộc xuất hiện → Bài học phát triển dần được mở ra → Nhận thức được mở rộng → Điều cần thay đổi được nhận diện → Hành vi mới được xây dựng → Năng lực mới được hình thành → Sự trưởng thành xuất hiện → Chất lượng kết nối được nâng cao → Cuộc hôn nhân trở thành môi trường phát triển cho cả hai.",
     "Mục tiêu sâu nhất của MAP là giúp mỗi người hiểu rằng cuộc hôn nhân này không chỉ đang xây dựng một gia đình mà còn đang xây dựng một phiên bản trưởng thành hơn của chính mình. MAP giúp nhìn sâu vào những bài học mà mối quan hệ đang mang đến, những giới hạn đang cần được vượt qua, những năng lực đang cần được phát triển và những cơ hội chữa lành đang hiện diện trong từng trải nghiệm của cuộc sống hôn nhân. Khi hiểu được điều mà cuộc hôn nhân này đang dạy mình, mỗi người sẽ không còn chỉ nhìn thấy khó khăn, va chạm hay thử thách mà bắt đầu nhìn thấy ý nghĩa phát triển phía sau chúng. Mục tiêu cuối cùng của MAP không phải là giúp hai người tránh mọi vấn đề mà là giúp cả hai nhận ra cách những trải nghiệm hiện tại đang góp phần tạo nên một phiên bản hiểu mình hơn, trưởng thành hơn, yêu thương lành mạnh hơn và đủ năng lực để xây dựng một cuộc hôn nhân ngày càng sâu sắc, bền vững và có ý nghĩa hơn theo thời gian."
   ],
   "blocks": [
@@ -22,27 +22,39 @@ export const preview = {
       "chapters": [
         {
           "number": 1,
-          "title": "Chương 1 — Những bài học mà cuộc hôn nhân này đang mang lại",
-          "mainIndex": "Bài học Chỉ số phụ: Trưởng thành | | Thách thức",
-          "subIndexes": []
+          "title": "Những bài học mà cuộc hôn nhân này đang mang lại",
+          "mainIndex": "Bài học",
+          "subIndexes": [
+            "Trưởng thành",
+            "Thách thức"
+          ]
         },
         {
           "number": 2,
-          "title": "Chương 2 — Những thay đổi đang diễn ra",
-          "mainIndex": "Trưởng thành Chỉ số phụ: Chặng | | Bài học",
-          "subIndexes": []
+          "title": "Những thay đổi đang diễn ra",
+          "mainIndex": "Trưởng thành",
+          "subIndexes": [
+            "Chặng",
+            "Bài học"
+          ]
         },
         {
           "number": 3,
-          "title": "Chương 3 — Những điều đang được học hỏi",
-          "mainIndex": "Trưởng thành Chỉ số phụ: Tư duy lý trí | | Đường đời",
-          "subIndexes": []
+          "title": "Những điều đang được học hỏi",
+          "mainIndex": "Trưởng thành",
+          "subIndexes": [
+            "Tư duy lý trí",
+            "Đường đời"
+          ]
         },
         {
           "number": 4,
-          "title": "Chương 4 — Những thử thách đang xuất hiện và điều phản ánh quá trình trưởng thành hiện tại",
-          "mainIndex": "Thách thức Chỉ số phụ: Bài học | | Trưởng thành",
-          "subIndexes": []
+          "title": "Những thử thách đang xuất hiện và điều phản ánh quá trình trưởng thành hiện tại",
+          "mainIndex": "Thách thức",
+          "subIndexes": [
+            "Bài học",
+            "Trưởng thành"
+          ]
         }
       ]
     },
@@ -51,27 +63,39 @@ export const preview = {
       "chapters": [
         {
           "number": 5,
-          "title": "Chương 5 — Những năng lực, kỹ năng và phẩm chất đang được xây dựng",
-          "mainIndex": "Trưởng thành Chỉ số phụ: Đường đời | | Sứ mệnh",
-          "subIndexes": []
+          "title": "Những năng lực, kỹ năng và phẩm chất đang được xây dựng",
+          "mainIndex": "Trưởng thành",
+          "subIndexes": [
+            "Đường đời",
+            "Sứ mệnh"
+          ]
         },
         {
           "number": 6,
-          "title": "Chương 6 — Những điểm mạnh đang được kích hoạt",
-          "mainIndex": "Đam mê Chỉ số phụ: Trưởng thành | | Đường đời",
-          "subIndexes": []
+          "title": "Những điểm mạnh đang được kích hoạt",
+          "mainIndex": "Đam mê",
+          "subIndexes": [
+            "Trưởng thành",
+            "Đường đời"
+          ]
         },
         {
           "number": 7,
-          "title": "Chương 7 — Những giới hạn đang được mở rộng",
-          "mainIndex": "Thiếu Chỉ số phụ: Trưởng thành | | Bài học",
-          "subIndexes": []
+          "title": "Những giới hạn đang được mở rộng",
+          "mainIndex": "Thiếu",
+          "subIndexes": [
+            "Trưởng thành",
+            "Bài học"
+          ]
         },
         {
           "number": 8,
-          "title": "Chương 8 — Điều gì đang được phát triển rõ nhất",
-          "mainIndex": "Trưởng thành Chỉ số phụ: Liên kết Đường đời - Sứ mệnh | | Sứ mệnh",
-          "subIndexes": []
+          "title": "Điều gì đang được phát triển rõ nhất",
+          "mainIndex": "Trưởng thành",
+          "subIndexes": [
+            "Liên kết Đường đời - Sứ mệnh",
+            "Sứ mệnh"
+          ]
         }
       ]
     },
@@ -80,27 +104,39 @@ export const preview = {
       "chapters": [
         {
           "number": 9,
-          "title": "Chương 9 — Những giới hạn đang được cuộc hôn nhân phản chiếu lại",
-          "mainIndex": "Thiếu Chỉ số phụ: Bài học II Nhân cách",
-          "subIndexes": []
+          "title": "Những giới hạn đang được cuộc hôn nhân phản chiếu lại",
+          "mainIndex": "Thiếu",
+          "subIndexes": [
+            "Bài học",
+            "Nhân cách"
+          ]
         },
         {
           "number": 10,
-          "title": "Chương 10 — Những thói quen cũ",
-          "mainIndex": "Sức mạnh tiềm thức Chỉ số phụ: Nhân cách | | Thái độ",
-          "subIndexes": []
+          "title": "Những thói quen cũ",
+          "mainIndex": "Sức mạnh tiềm thức",
+          "subIndexes": [
+            "Nhân cách",
+            "Thái độ"
+          ]
         },
         {
           "number": 11,
-          "title": "Chương 11 — Những phản ứng chưa trưởng thành",
-          "mainIndex": "Nhân cách Chỉ số phụ: Trưởng thành | | Sức mạnh tiềm thức",
-          "subIndexes": []
+          "title": "Những phản ứng chưa trưởng thành",
+          "mainIndex": "Nhân cách",
+          "subIndexes": [
+            "Trưởng thành",
+            "Sức mạnh tiềm thức"
+          ]
         },
         {
           "number": 12,
-          "title": "Chương 12 — Những điều cần thay đổi và điều gì đang cản trở sự phát triển",
-          "mainIndex": "Bài học o Chỉ số phụ: Thiếu | | Tư duy lý trí",
-          "subIndexes": []
+          "title": "Những điều cần thay đổi và điều gì đang cản trở sự phát triển",
+          "mainIndex": "Bài học",
+          "subIndexes": [
+            "Thiếu",
+            "Tư duy lý trí"
+          ]
         }
       ]
     },
@@ -109,27 +145,39 @@ export const preview = {
       "chapters": [
         {
           "number": 13,
-          "title": "Chương 13 — Những áp lực, khác biệt và va chạm đang đóng vai trò như những bài học phát triển",
-          "mainIndex": "Thách thức Chỉ số phụ: Chặng | | Bài học",
-          "subIndexes": []
+          "title": "Những áp lực, khác biệt và va chạm đang đóng vai trò như những bài học phát triển",
+          "mainIndex": "Thách thức",
+          "subIndexes": [
+            "Chặng",
+            "Bài học"
+          ]
         },
         {
           "number": 14,
-          "title": "Chương 14 — Điều gì đang được thử thách",
-          "mainIndex": "Thách thức Chỉ số phụ: Thiếu | | Trưởng thành",
-          "subIndexes": []
+          "title": "Điều gì đang được thử thách",
+          "mainIndex": "Thách thức",
+          "subIndexes": [
+            "Thiếu",
+            "Trưởng thành"
+          ]
         },
         {
           "number": 15,
-          "title": "Chương 15 — Điều gì đang được rèn luyện",
-          "mainIndex": "Trưởng thành Chỉ số phụ: Đường đời | | Cân bằng",
-          "subIndexes": []
+          "title": "Điều gì đang được rèn luyện",
+          "mainIndex": "Trưởng thành",
+          "subIndexes": [
+            "Đường đời",
+            "Cân bằng"
+          ]
         },
         {
           "number": 16,
-          "title": "Chương 16 — Điều gì cần vượt qua",
-          "mainIndex": "Thiếu Chỉ số phụ: Bài học | | Thách thức",
-          "subIndexes": []
+          "title": "Điều gì cần vượt qua",
+          "mainIndex": "Thiếu",
+          "subIndexes": [
+            "Bài học",
+            "Thách thức"
+          ]
         }
       ]
     },
@@ -138,27 +186,39 @@ export const preview = {
       "chapters": [
         {
           "number": 17,
-          "title": "Chương 17 — Những mô thức lặp lại đang phản ánh những vấn đề cần phát triển",
-          "mainIndex": "Sức mạnh tiềm thức Chỉ số phụ: Bài học | | Thiếu",
-          "subIndexes": []
+          "title": "Những mô thức lặp lại đang phản ánh những vấn đề cần phát triển",
+          "mainIndex": "Sức mạnh tiềm thức",
+          "subIndexes": [
+            "Bài học",
+            "Thiếu"
+          ]
         },
         {
           "number": 18,
-          "title": "Chương 18 — Những phản ứng quen thuộc",
-          "mainIndex": "Nhân cách Chỉ số phụ: Sức mạnh tiềm thức | | Thái độ",
-          "subIndexes": []
+          "title": "Những phản ứng quen thuộc",
+          "mainIndex": "Nhân cách",
+          "subIndexes": [
+            "Sức mạnh tiềm thức",
+            "Thái độ"
+          ]
         },
         {
           "number": 19,
-          "title": "Chương 19 — Những tổn thương được kích hoạt",
-          "mainIndex": "Bài học o Chỉ số phụ: Linh hồn | | Sức mạnh tiềm thức",
-          "subIndexes": []
+          "title": "Những tổn thương được kích hoạt",
+          "mainIndex": "Bài học",
+          "subIndexes": [
+            "Linh hồn",
+            "Sức mạnh tiềm thức"
+          ]
         },
         {
           "number": 20,
-          "title": "Chương 20 — Những bài học chưa hoàn thành và điều gì đang duy trì vòng lặp hiện tại",
-          "mainIndex": "Bài học Chỉ số phụ: Thách thức | | Sức mạnh tiềm thức",
-          "subIndexes": []
+          "title": "Những bài học chưa hoàn thành và điều gì đang duy trì vòng lặp hiện tại",
+          "mainIndex": "Bài học",
+          "subIndexes": [
+            "Thách thức",
+            "Sức mạnh tiềm thức"
+          ]
         }
       ]
     },
@@ -167,27 +227,39 @@ export const preview = {
       "chapters": [
         {
           "number": 21,
-          "title": "Chương 21 — Hình mẫu trưởng thành mà cuộc hôn nhân này đang hướng mỗi người tới",
-          "mainIndex": "Trưởng thành Chỉ số phụ: Sứ mệnh | | Liên kết Đường đời - Sứ mệnh",
-          "subIndexes": []
+          "title": "Hình mẫu trưởng thành mà cuộc hôn nhân này đang hướng mỗi người tới",
+          "mainIndex": "Trưởng thành",
+          "subIndexes": [
+            "Sứ mệnh",
+            "Liên kết Đường đời - Sứ mệnh"
+          ]
         },
         {
           "number": 22,
-          "title": "Chương 22 — Những phẩm chất cần phát triển",
-          "mainIndex": "Trưởng thành Chỉ số phụ: Đam mê | | Đường đời",
-          "subIndexes": []
+          "title": "Những phẩm chất cần phát triển",
+          "mainIndex": "Trưởng thành",
+          "subIndexes": [
+            "Đam mê",
+            "Đường đời"
+          ]
         },
         {
           "number": 23,
-          "title": "Chương 23 — Những năng lực cần xây dựng",
-          "mainIndex": "Trưởng thành Chỉ số phụ: Cân bằng I | Tư duy lý trí",
-          "subIndexes": []
+          "title": "Những năng lực cần xây dựng",
+          "mainIndex": "Trưởng thành",
+          "subIndexes": [
+            "Cân bằng",
+            "Tư duy lý trí"
+          ]
         },
         {
           "number": 24,
-          "title": "Chương 24 — Những thay đổi cần thực hiện và ý nghĩa phát triển phía sau hành trình hiện tại",
-          "mainIndex": "Bài học Chỉ số phụ: Trưởng thành | | Sứ mệnh",
-          "subIndexes": []
+          "title": "Những thay đổi cần thực hiện và ý nghĩa phát triển phía sau hành trình hiện tại",
+          "mainIndex": "Bài học",
+          "subIndexes": [
+            "Trưởng thành",
+            "Sứ mệnh"
+          ]
         }
       ]
     },
@@ -196,27 +268,39 @@ export const preview = {
       "chapters": [
         {
           "number": 25,
-          "title": "Chương 25 — Những ảnh hưởng lâu dài đối với hôn nhân",
-          "mainIndex": "Chặng Chỉ số phụ: Thách thức | | Bài học",
-          "subIndexes": []
+          "title": "Những ảnh hưởng lâu dài đối với hôn nhân",
+          "mainIndex": "Chặng",
+          "subIndexes": [
+            "Thách thức",
+            "Bài học"
+          ]
         },
         {
           "number": 26,
-          "title": "Chương 26 — Điều gì sẽ tiếp tục tạo xung đột",
-          "mainIndex": "Thách thức o Chỉ số phụ: Nhân cách | | Bài học",
-          "subIndexes": []
+          "title": "Điều gì sẽ tiếp tục tạo xung đột",
+          "mainIndex": "Thách thức",
+          "subIndexes": [
+            "Nhân cách",
+            "Bài học"
+          ]
         },
         {
           "number": 27,
-          "title": "Chương 27 — Điều gì sẽ tiếp tục tạo khoảng cách",
-          "mainIndex": "Liên kết Linh hồn - Nhân cách Chỉ số phụ: Thiếu | | Cân bằng",
-          "subIndexes": []
+          "title": "Điều gì sẽ tiếp tục tạo khoảng cách",
+          "mainIndex": "Liên kết Linh hồn - Nhân cách",
+          "subIndexes": [
+            "Thiếu",
+            "Cân bằng"
+          ]
         },
         {
           "number": 28,
-          "title": "Chương 28 — Điều gì sẽ tiếp tục làm suy giảm kết nối và những hệ quả có thể xuất hiện trong tương lai",
-          "mainIndex": "Chặng Chỉ số phụ: Liên kết Linh hồn - Nhân cách | | Bài học",
-          "subIndexes": []
+          "title": "Điều gì sẽ tiếp tục làm suy giảm kết nối và những hệ quả có thể xuất hiện trong tương lai",
+          "mainIndex": "Chặng",
+          "subIndexes": [
+            "Liên kết Linh hồn - Nhân cách",
+            "Bài học"
+          ]
         }
       ]
     },
@@ -225,27 +309,39 @@ export const preview = {
       "chapters": [
         {
           "number": 29,
-          "title": "Chương 29 — Điều gì xảy ra khi một người chỉ tập trung vào lỗi của đối phương mà bỏ qua những bài học phát triển của",
-          "mainIndex": "Tư duy lý trí o Chỉ số phụ: Thái độ | | Bài học",
-          "subIndexes": []
+          "title": "Điều gì xảy ra khi một người chỉ tập trung vào lỗi của đối phương mà bỏ qua những bài học phát triển của bản thân",
+          "mainIndex": "Tư duy lý trí",
+          "subIndexes": [
+            "Thái độ",
+            "Bài học"
+          ]
         },
         {
           "number": 30,
-          "title": "Chương 30 — Những thất vọng kéo dài",
-          "mainIndex": "Linh hồn Chỉ số phụ: Thiếu | | Bài học",
-          "subIndexes": []
+          "title": "Những thất vọng kéo dài",
+          "mainIndex": "Linh hồn",
+          "subIndexes": [
+            "Thiếu",
+            "Bài học"
+          ]
         },
         {
           "number": 31,
-          "title": "Chương 31 — Những trách móc gia tăng",
-          "mainIndex": "Thái độ Chỉ số phụ: Nhân cách | | Tư duy lý trí",
-          "subIndexes": []
+          "title": "Những trách móc gia tăng",
+          "mainIndex": "Thái độ",
+          "subIndexes": [
+            "Nhân cách",
+            "Tư duy lý trí"
+          ]
         },
         {
           "number": 32,
-          "title": "Chương 32 — Điều gì khiến sự trưởng thành bị trì hoãn và những hậu quả sâu xa đối với mối quan hệ",
-          "mainIndex": "Trưởng thành Chỉ số phụ: Bài học | | Thiếu",
-          "subIndexes": []
+          "title": "Điều gì khiến sự trưởng thành bị trì hoãn và những hậu quả sâu xa đối với mối quan hệ",
+          "mainIndex": "Trưởng thành",
+          "subIndexes": [
+            "Bài học",
+            "Thiếu"
+          ]
         }
       ]
     },
@@ -254,27 +350,39 @@ export const preview = {
       "chapters": [
         {
           "number": 33,
-          "title": "Chương 33 — Hình ảnh cuộc hôn nhân khi cả hai chủ động phát triển bản thân và hoàn thành những bài học mà cuộc",
-          "mainIndex": "Liên kết Đường đời - Sứ mệnh Chỉ số phụ: Trưởng thành | | Sứ mệnh",
-          "subIndexes": []
+          "title": "Hình ảnh cuộc hôn nhân khi cả hai chủ động phát triển bản thân và hoàn thành những bài học mà cuộc hôn nhân đang mang lại",
+          "mainIndex": "Liên kết Đường đời - Sứ mệnh",
+          "subIndexes": [
+            "Trưởng thành",
+            "Sứ mệnh"
+          ]
         },
         {
           "number": 34,
-          "title": "Chương 34 — Điều sẽ thay đổi trong cảm xúc",
-          "mainIndex": "Linh hồn o Chỉ số phụ: Cân bằng | | Trưởng thành",
-          "subIndexes": []
+          "title": "Điều sẽ thay đổi trong cảm xúc",
+          "mainIndex": "Linh hồn",
+          "subIndexes": [
+            "Cân bằng",
+            "Trưởng thành"
+          ]
         },
         {
           "number": 35,
-          "title": "Chương 35 — Điều sẽ thay đổi trong nhận thức",
-          "mainIndex": "Tư duy lý trí o Chỉ số phụ: Trưởng thành | | Bài học",
-          "subIndexes": []
+          "title": "Điều sẽ thay đổi trong nhận thức",
+          "mainIndex": "Tư duy lý trí",
+          "subIndexes": [
+            "Trưởng thành",
+            "Bài học"
+          ]
         },
         {
           "number": 36,
-          "title": "Chương 36 — Điều sẽ thay đổi trong hành vi",
-          "mainIndex": "Nhân cách Chỉ số phụ: Trưởng thành | | Thái độ ===== TRANG 4/47 | ảnh - gốc/PSM - 6 =====",
-          "subIndexes": []
+          "title": "Điều sẽ thay đổi trong hành vi",
+          "mainIndex": "Nhân cách",
+          "subIndexes": [
+            "Trưởng thành",
+            "Thái độ"
+          ]
         }
       ]
     },
@@ -283,27 +391,42 @@ export const preview = {
       "chapters": [
         {
           "number": 37,
-          "title": "Chương 37 — Nhận diện những bài học trưởng thành đang xuất hiện",
-          "mainIndex": "Bài học Chỉ số phụ: Trưởng thành | | Thách thức",
-          "subIndexes": []
+          "title": "Nhận diện những bài học trưởng thành đang xuất hiện",
+          "mainIndex": "Bài học",
+          "subIndexes": [
+            "Trưởng thành",
+            "Thách thức"
+          ]
         },
         {
           "number": 38,
-          "title": "Chương 38 — Học cách nhìn thấy ý nghĩa phía sau mỗi thử thách và chịu trách nhiệm với sự phát triển của bản thân",
-          "mainIndex": "Tư duy lý trí o Chỉ số phụ: Bài học | | Trưởng thành",
-          "subIndexes": []
+          "title": "Học cách nhìn thấy ý nghĩa phía sau mỗi thử thách và chịu trách nhiệm với sự phát triển của bản thân",
+          "mainIndex": "Tư duy lý trí",
+          "subIndexes": [
+            "Bài học",
+            "Trưởng thành"
+          ]
         },
         {
           "number": 39,
-          "title": "Chương 39 — Học cách hỗ trợ nhau trong quá trình trưởng thành và biến thử thách thành cơ hội phát triển",
-          "mainIndex": "Trưởng thành Chỉ số phụ: Liên kết Linh hồn - Nhân cách | | Cân bằng",
-          "subIndexes": []
+          "title": "Học cách hỗ trợ nhau trong quá trình trưởng thành và biến thử thách thành cơ hội phát triển",
+          "mainIndex": "Trưởng thành",
+          "subIndexes": [
+            "Liên kết Linh hồn - Nhân cách",
+            "Cân bằng"
+          ]
         },
         {
           "number": 40,
-          "title": "Chương 40 — Giúp hôn nhân trở thành nơi của sự trưởng thành, đồng hành và phát triển lâu dài",
-          "mainIndex": "Liên kết Đường đời - Sứ mệnh Chỉ số phụ: Trưởng thành | | Sứ mệnh | | Đường đời | | Liên kết Linh hồn - Nhân cách | | Cân bằng",
-          "subIndexes": []
+          "title": "Giúp hôn nhân trở thành nơi của sự trưởng thành, đồng hành và phát triển lâu dài",
+          "mainIndex": "Liên kết Đường đời - Sứ mệnh",
+          "subIndexes": [
+            "Trưởng thành",
+            "Sứ mệnh",
+            "Đường đời",
+            "Liên kết Linh hồn - Nhân cách",
+            "Cân bằng"
+          ]
         }
       ]
     }

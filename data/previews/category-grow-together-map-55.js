@@ -15,7 +15,7 @@ export const preview = {
     "MAP giúp nhìn ra điều gì cần được phát triển để cả hai có thể lắng nghe bằng sự hiện diện, thấu hiểu bằng sự đồng cảm và kết nối bằng sự chân thành. Những kỹ năng cảm xúc nào cần được rèn luyện. Những nhận thức nào cần được mở rộng. Những thói quen giao tiếp nào cần được thay đổi để tạo ra chất lượng kết nối tốt hơn.",
     "MAP giúp hình dung phiên bản trưởng thành hơn của mối quan hệ khi cả hai biết cách lắng nghe nhau sâu sắc hơn. Điều gì thay đổi trong giao tiếp. Điều gì thay đổi trong cảm giác được thấu hiểu. Điều gì thay đổi trong khả năng giải quyết khác biệt. Điều gì thay đổi trong mức độ an toàn cảm xúc và sự gắn kết lâu dài.",
     "Đồng thời MAP chuyển toàn bộ phân tích thành hướng phát triển thực tế. Giúp cả hai nhận diện những rào cản đang cản trở sự thấu hiểu. Giúp hiểu điều gì đang xảy ra phía sau mỗi cuộc trò chuyện. Giúp học cách lắng nghe cảm xúc thay vì chỉ lắng nghe nội dung. Giúp học cách phản hồi bằng sự hiện diện thay vì phản ứng từ tổn thương. Giúp xây dựng những cuộc đối thoại có khả năng chữa lành và kết nối sâu sắc hơn.",
-    "Toàn bộ hành trình phân tích theo logic: Trải nghiệm sống tạo ra niềm tin ¬› Niềm tin định hình cách diễn giải thông tin ¬ Cách diễn giải quyết định chất lượng lắng nghe - Cách lắng nghe tạo ra phản ứng ¬ Phản ứng dẫn đến hiểu lầm hoặc thấu hiểu - Chất lượng kết nối được hình thành ¬ Khả năng đồng hành lâu dài được củng cố hoặc suy giảm. Toàn bộ MAP phải giúp nhìn thấy rõ con đường từ nhận thức cá nhân đến chất lượng kết nối giữa hai người.",
+    "Toàn bộ hành trình phân tích theo logic: Trải nghiệm sống tạo ra niềm tin → Niềm tin định hình cách diễn giải thông tin → Cách diễn giải quyết định chất lượng lắng nghe → Cách lắng nghe tạo ra phản ứng → Phản ứng dẫn đến hiểu lầm hoặc thấu hiểu → Chất lượng kết nối được hình thành → Khả năng đồng hành lâu dài được củng cố hoặc suy giảm. Toàn bộ MAP phải giúp nhìn thấy rõ con đường từ nhận thức cá nhân đến chất lượng kết nối giữa hai người.",
     "Mục tiêu sâu nhất của MAP 55 là giúp cả hai hiểu rằng phần lớn xung đột trong các mối quan hệ không đến từ việc thiếu tình yêu mà đến từ việc thiếu thấu hiểu. Có những người nói rất nhiều nhưng không thật sự được lắng nghe. Có những người luôn muốn được hiểu nhưng lại không biết cách chia sẻ điều mình thật sự cần. Trưởng thành trong tình yêu không chỉ là biết nói điều mình nghĩ. Trưởng thành còn là học cách lắng nghe điều đối phương đang cố gắng truyền tải phía sau lời nói. Một mối quan hệ bền vững không phải là nơi không có hiểu lầm. Một mối quan hệ bền vững là nơi cả hai đủ kiên nhẫn, đủ thấu hiểu và đủ trưởng thành để tìm lại nhau sau mỗi lần chưa hiểu nhau."
   ],
   "blocks": [
@@ -24,27 +24,39 @@ export const preview = {
       "chapters": [
         {
           "number": 1,
-          "title": "Chương 1 — Những rào cản trong cách tiếp nhận thông tin của người A",
-          "mainIndex": "Tư duy lý trí o Chỉ số phụ: Bài học | | Đọc cơ chế tiếp nhận và xử lý thông tin của A.",
-          "subIndexes": []
+          "title": "Những rào cản trong cách tiếp nhận thông tin của người A",
+          "mainIndex": "Tư duy lý trí",
+          "subIndexes": [
+            "Bài học"
+          ],
+          "note": "Đọc cơ chế tiếp nhận và xử lý thông tin của A."
         },
         {
           "number": 2,
-          "title": "Chương 2 — Những rào cản trong cách tiếp nhận thông tin của người B",
-          "mainIndex": "Tư duy lý trí o Chỉ số phụ: Bài học | | Đọc cơ chế tiếp nhận và xử lý thông tin của B.",
-          "subIndexes": []
+          "title": "Những rào cản trong cách tiếp nhận thông tin của người B",
+          "mainIndex": "Tư duy lý trí",
+          "subIndexes": [
+            "Bài học"
+          ],
+          "note": "Đọc cơ chế tiếp nhận và xử lý thông tin của B."
         },
         {
           "number": 3,
-          "title": "Chương 3 — Điều đang khiến cả hai nghe nhưng chưa hiểu nhau",
-          "mainIndex": "Liên kết Linh hồn - Nhân cách Chỉ số phụ: Tư duy lý trí | | Đọc điểm lệch trong giao tiếp và tiếp nhận.",
-          "subIndexes": []
+          "title": "Điều đang khiến cả hai nghe nhưng chưa hiểu nhau",
+          "mainIndex": "Liên kết Linh hồn - Nhân cách",
+          "subIndexes": [
+            "Tư duy lý trí"
+          ],
+          "note": "Đọc điểm lệch trong giao tiếp và tiếp nhận."
         },
         {
           "number": 4,
-          "title": "Chương 4 — Những hiểu lầm đang lặp lại nhiều lần trong mối quan hệ",
-          "mainIndex": "Bài học Chỉ số phụ: Nhân cách | | Đọc các mô thức hiểu lầm tái diễn.",
-          "subIndexes": []
+          "title": "Những hiểu lầm đang lặp lại nhiều lần trong mối quan hệ",
+          "mainIndex": "Bài học",
+          "subIndexes": [
+            "Nhân cách"
+          ],
+          "note": "Đọc các mô thức hiểu lầm tái diễn."
         }
       ]
     },
@@ -53,27 +65,39 @@ export const preview = {
       "chapters": [
         {
           "number": 5,
-          "title": "Chương 5 — Cách người A tiếp nhận lời nói và cảm xúc của đối phương",
-          "mainIndex": "Tư duy lý trí o Chỉ số phụ: Linh hồn | | Đọc cơ chế tiếp nhận thông tin của A.",
-          "subIndexes": []
+          "title": "Cách người A tiếp nhận lời nói và cảm xúc của đối phương",
+          "mainIndex": "Tư duy lý trí",
+          "subIndexes": [
+            "Linh hồn"
+          ],
+          "note": "Đọc cơ chế tiếp nhận thông tin của A."
         },
         {
           "number": 6,
-          "title": "Chương 6 — Điều người A thường chú ý hoặc bỏ qua khi lắng nghe",
-          "mainIndex": "Thái độ Chỉ số phụ: Tư duy lý trí | | Đọc điểm tập trung và điểm mù trong giao tiếp.",
-          "subIndexes": []
+          "title": "Điều người A thường chú ý hoặc bỏ qua khi lắng nghe",
+          "mainIndex": "Thái độ",
+          "subIndexes": [
+            "Tư duy lý trí"
+          ],
+          "note": "Đọc điểm tập trung và điểm mù trong giao tiếp."
         },
         {
           "number": 7,
-          "title": "Chương 7 — Những niềm tin đang ảnh hưởng tới cách người A diễn giải thông tin",
-          "mainIndex": "Bài học Chỉ số phụ: Sức mạnh tiềm thức | | Đọc ảnh hưởng của niềm tin và trải nghiệm cũ.",
-          "subIndexes": []
+          "title": "Những niềm tin đang ảnh hưởng tới cách người A diễn giải thông tin",
+          "mainIndex": "Bài học",
+          "subIndexes": [
+            "Sức mạnh tiềm thức"
+          ],
+          "note": "Đọc ảnh hưởng của niềm tin và trải nghiệm cũ."
         },
         {
           "number": 8,
-          "title": "Chương 8 — Điều giúp người A lắng nghe sâu hơn",
-          "mainIndex": "Trưởng thành Chỉ số phụ: Linh hồn | | Đọc điều kiện phát triển năng lực lắng nghe.",
-          "subIndexes": []
+          "title": "Điều giúp người A lắng nghe sâu hơn",
+          "mainIndex": "Trưởng thành",
+          "subIndexes": [
+            "Linh hồn"
+          ],
+          "note": "Đọc điều kiện phát triển năng lực lắng nghe."
         }
       ]
     },
@@ -82,27 +106,39 @@ export const preview = {
       "chapters": [
         {
           "number": 9,
-          "title": "Chương 9 — Cách người B tiếp nhận lời nói và cảm xúc của đối phương",
-          "mainIndex": "Tư duy lý trí o Chỉ số phụ: Linh hồn | | Đọc cơ chế tiếp nhận thông tin của B.",
-          "subIndexes": []
+          "title": "Cách người B tiếp nhận lời nói và cảm xúc của đối phương",
+          "mainIndex": "Tư duy lý trí",
+          "subIndexes": [
+            "Linh hồn"
+          ],
+          "note": "Đọc cơ chế tiếp nhận thông tin của B."
         },
         {
           "number": 10,
-          "title": "Chương 10 — Điều người B thường chú ý hoặc bỏ qua khi lắng nghe",
-          "mainIndex": "Thái độ Chỉ số phụ: Tư duy lý trí | | Đọc điểm tập trung và điểm mù trong giao tiếp.",
-          "subIndexes": []
+          "title": "Điều người B thường chú ý hoặc bỏ qua khi lắng nghe",
+          "mainIndex": "Thái độ",
+          "subIndexes": [
+            "Tư duy lý trí"
+          ],
+          "note": "Đọc điểm tập trung và điểm mù trong giao tiếp."
         },
         {
           "number": 11,
-          "title": "Chương 11 — Những niềm tin đang ảnh hưởng tới cách người B diễn giải thông tin",
-          "mainIndex": "Bài học Chỉ số phụ: Sức mạnh tiềm thức | | Đọc ảnh hưởng của niềm tin và trải nghiệm cũ.",
-          "subIndexes": []
+          "title": "Những niềm tin đang ảnh hưởng tới cách người B diễn giải thông tin",
+          "mainIndex": "Bài học",
+          "subIndexes": [
+            "Sức mạnh tiềm thức"
+          ],
+          "note": "Đọc ảnh hưởng của niềm tin và trải nghiệm cũ."
         },
         {
           "number": 12,
-          "title": "Chương 12 — Điều giúp người B lắng nghe sâu hơn",
-          "mainIndex": "Trưởng thành Chỉ số phụ: Linh hồn | | Đọc điều kiện phát triển năng lực lắng nghe.",
-          "subIndexes": []
+          "title": "Điều giúp người B lắng nghe sâu hơn",
+          "mainIndex": "Trưởng thành",
+          "subIndexes": [
+            "Linh hồn"
+          ],
+          "note": "Đọc điều kiện phát triển năng lực lắng nghe."
         }
       ]
     },
@@ -111,27 +147,39 @@ export const preview = {
       "chapters": [
         {
           "number": 13,
-          "title": "Chương 13 — Những tổn thương của người A đang ảnh hưởng tới khả năng lắng nghe",
-          "mainIndex": "Bài học Chỉ số phụ: Cân bằng | | Đọc tác động của tổn thương lên giao tiếp.",
-          "subIndexes": []
+          "title": "Những tổn thương của người A đang ảnh hưởng tới khả năng lắng nghe",
+          "mainIndex": "Bài học",
+          "subIndexes": [
+            "Cân bằng"
+          ],
+          "note": "Đọc tác động của tổn thương lên giao tiếp."
         },
         {
           "number": 14,
-          "title": "Chương 14 — Những tổn thương của người B đang ảnh hưởng tới khả năng lắng nghe",
-          "mainIndex": "Bài học Chỉ số phụ: Cân bằng | | Đọc tác động của tổn thương lên giao tiếp.",
-          "subIndexes": []
+          "title": "Những tổn thương của người B đang ảnh hưởng tới khả năng lắng nghe",
+          "mainIndex": "Bài học",
+          "subIndexes": [
+            "Cân bằng"
+          ],
+          "note": "Đọc tác động của tổn thương lên giao tiếp."
         },
         {
           "number": 15,
-          "title": "Chương 15 — Điều khiến cả hai phản ứng nhiều hơn là tiếp nhận",
-          "mainIndex": "Cân bằng Chỉ số phụ: Sức mạnh tiềm thức | | Đọc cơ chế phản ứng cảm xúc.",
-          "subIndexes": []
+          "title": "Điều khiến cả hai phản ứng nhiều hơn là tiếp nhận",
+          "mainIndex": "Cân bằng",
+          "subIndexes": [
+            "Sức mạnh tiềm thức"
+          ],
+          "note": "Đọc cơ chế phản ứng cảm xúc."
         },
         {
           "number": 16,
-          "title": "Chương 16 — Điều cần chữa lành để tăng khả năng thấu hiểu",
-          "mainIndex": "Trưởng thành Chỉ số phụ: Bài học | | Xác định trọng tâm chữa lành.",
-          "subIndexes": []
+          "title": "Điều cần chữa lành để tăng khả năng thấu hiểu",
+          "mainIndex": "Trưởng thành",
+          "subIndexes": [
+            "Bài học"
+          ],
+          "note": "Xác định trọng tâm chữa lành."
         }
       ]
     },
@@ -140,27 +188,39 @@ export const preview = {
       "chapters": [
         {
           "number": 17,
-          "title": "Chương 17 — Những nhận thức sai lệch người A đang có về người B",
-          "mainIndex": "Liên kết Linh hồn - Nhân cách Chỉ số phụ: Tư duy lý trí | | Đọc các diễn giải sai lệch của A.",
-          "subIndexes": []
+          "title": "Những nhận thức sai lệch người A đang có về người B",
+          "mainIndex": "Liên kết Linh hồn - Nhân cách",
+          "subIndexes": [
+            "Tư duy lý trí"
+          ],
+          "note": "Đọc các diễn giải sai lệch của A."
         },
         {
           "number": 18,
-          "title": "Chương 18 — Những nhận thức sai lệch người B đang có về người A",
-          "mainIndex": "Liên kết Linh hồn - Nhân cách Chỉ số phụ: Tư duy lý trí | | Đọc các diễn giải sai lệch của B.",
-          "subIndexes": []
+          "title": "Những nhận thức sai lệch người B đang có về người A",
+          "mainIndex": "Liên kết Linh hồn - Nhân cách",
+          "subIndexes": [
+            "Tư duy lý trí"
+          ],
+          "note": "Đọc các diễn giải sai lệch của B."
         },
         {
           "number": 19,
-          "title": "Chương 19 — Những giả định đang tạo ra khoảng cách",
-          "mainIndex": "Tư duy lý trí o Chỉ số phụ: Bài học | | Đọc các kết luận thiếu dữ kiện.",
-          "subIndexes": []
+          "title": "Những giả định đang tạo ra khoảng cách",
+          "mainIndex": "Tư duy lý trí",
+          "subIndexes": [
+            "Bài học"
+          ],
+          "note": "Đọc các kết luận thiếu dữ kiện."
         },
         {
           "number": 20,
-          "title": "Chương 20 — Điều cần được nhìn lại bằng góc nhìn mới",
-          "mainIndex": "Trưởng thành Chỉ số phụ: Tư duy lý trí I | Đọc sự điều chỉnh nhận thức cần thiết.",
-          "subIndexes": []
+          "title": "Điều cần được nhìn lại bằng góc nhìn mới",
+          "mainIndex": "Trưởng thành",
+          "subIndexes": [
+            "Tư duy lý trí"
+          ],
+          "note": "Đọc sự điều chỉnh nhận thức cần thiết."
         }
       ]
     },
@@ -169,27 +229,39 @@ export const preview = {
       "chapters": [
         {
           "number": 21,
-          "title": "Chương 21 — Khả năng đồng cảm của cả hai",
-          "mainIndex": "Linh hồn Chỉ số phụ: Trưởng thành | | Đọc năng lực cảm nhận người khác.",
-          "subIndexes": []
+          "title": "Khả năng đồng cảm của cả hai",
+          "mainIndex": "Linh hồn",
+          "subIndexes": [
+            "Trưởng thành"
+          ],
+          "note": "Đọc năng lực cảm nhận người khác."
         },
         {
           "number": 22,
-          "title": "Chương 22 — Khả năng nhìn thấy cảm xúc phía sau hành vi",
-          "mainIndex": "Liên kết Linh hồn - Nhân cách Chỉ số phụ: Linh hồn | | Đọc năng lực hiểu bản chất phía sau biểu hiện.",
-          "subIndexes": []
+          "title": "Khả năng nhìn thấy cảm xúc phía sau hành vi",
+          "mainIndex": "Liên kết Linh hồn - Nhân cách",
+          "subIndexes": [
+            "Linh hồn"
+          ],
+          "note": "Đọc năng lực hiểu bản chất phía sau biểu hiện."
         },
         {
           "number": 23,
-          "title": "Chương 23 — Khả năng lắng nghe mà không phán xét",
-          "mainIndex": "Cân bằng Chỉ số phụ: Trưởng thành | | Đọc khả năng tiếp nhận khác biệt.",
-          "subIndexes": []
+          "title": "Khả năng lắng nghe mà không phán xét",
+          "mainIndex": "Cân bằng",
+          "subIndexes": [
+            "Trưởng thành"
+          ],
+          "note": "Đọc khả năng tiếp nhận khác biệt."
         },
         {
           "number": 24,
-          "title": "Chương 24 — Những năng lực cần được phát triển thêm",
-          "mainIndex": "Thiếu Chỉ số phụ: Trưởng thành | | Xác định nội dung cần bổ sung.",
-          "subIndexes": []
+          "title": "Những năng lực cần được phát triển thêm",
+          "mainIndex": "Thiếu",
+          "subIndexes": [
+            "Trưởng thành"
+          ],
+          "note": "Xác định nội dung cần bổ sung."
         }
       ]
     },
@@ -198,27 +270,39 @@ export const preview = {
       "chapters": [
         {
           "number": 25,
-          "title": "Chương 25 — Điều kiện giúp người A đủ an toàn để chia sẻ",
-          "mainIndex": "Linh hồn o Chỉ số phụ: Cân bằng | | Đọc nhu cầu an toàn cảm xúc của A.",
-          "subIndexes": []
+          "title": "Điều kiện giúp người A đủ an toàn để chia sẻ",
+          "mainIndex": "Linh hồn",
+          "subIndexes": [
+            "Cân bằng"
+          ],
+          "note": "Đọc nhu cầu an toàn cảm xúc của A."
         },
         {
           "number": 26,
-          "title": "Chương 26 — Điều kiện giúp người B đủ an toàn để chia sẻ",
-          "mainIndex": "Linh hồn o Chỉ số phụ: Cân bằng | | Đọc nhu cầu an toàn cảm xúc của B.",
-          "subIndexes": []
+          "title": "Điều kiện giúp người B đủ an toàn để chia sẻ",
+          "mainIndex": "Linh hồn",
+          "subIndexes": [
+            "Cân bằng"
+          ],
+          "note": "Đọc nhu cầu an toàn cảm xúc của B."
         },
         {
           "number": 27,
-          "title": "Chương 27 — Điều giúp các cuộc trò chuyện trở nên chân thật hơn",
-          "mainIndex": "Nhân cách Chỉ số phụ: Liên kết Linh hồn - Nhân cách | | Đọc nền tảng giao tiếp chân thành.",
-          "subIndexes": []
+          "title": "Điều giúp các cuộc trò chuyện trở nên chân thật hơn",
+          "mainIndex": "Nhân cách",
+          "subIndexes": [
+            "Liên kết Linh hồn - Nhân cách"
+          ],
+          "note": "Đọc nền tảng giao tiếp chân thành."
         },
         {
           "number": 28,
-          "title": "Chương 28 — Điều giúp cả hai cảm thấy được lắng nghe thật sự",
-          "mainIndex": "Liên kết Linh hồn - Nhân cách Chỉ số phụ: Trưởng thành | | Đọc điều kiện tạo thấu hiểu sâu.",
-          "subIndexes": []
+          "title": "Điều giúp cả hai cảm thấy được lắng nghe thật sự",
+          "mainIndex": "Liên kết Linh hồn - Nhân cách",
+          "subIndexes": [
+            "Trưởng thành"
+          ],
+          "note": "Đọc điều kiện tạo thấu hiểu sâu."
         }
       ]
     },
@@ -227,27 +311,39 @@ export const preview = {
       "chapters": [
         {
           "number": 29,
-          "title": "Chương 29 — Điều xảy ra khi cả hai tiếp tục giao tiếp trong hiểu lầm",
-          "mainIndex": "Thách thức Chỉ số phụ: Bài học | | Đọc hậu quả của giao tiếp sai lệch.",
-          "subIndexes": []
+          "title": "Điều xảy ra khi cả hai tiếp tục giao tiếp trong hiểu lầm",
+          "mainIndex": "Thách thức",
+          "subIndexes": [
+            "Bài học"
+          ],
+          "note": "Đọc hậu quả của giao tiếp sai lệch."
         },
         {
           "number": 30,
-          "title": "Chương 30 — Những vòng lặp xung đột sẽ tiếp tục tái diễn",
-          "mainIndex": "Bài học Chỉ số phụ: Sức mạnh tiềm thức | | Đọc cơ chế lặp lại mâu thuẫn.",
-          "subIndexes": []
+          "title": "Những vòng lặp xung đột sẽ tiếp tục tái diễn",
+          "mainIndex": "Bài học",
+          "subIndexes": [
+            "Sức mạnh tiềm thức"
+          ],
+          "note": "Đọc cơ chế lặp lại mâu thuẫn."
         },
         {
           "number": 31,
-          "title": "Chương 31 — Điều xảy ra với sự kết nối cảm xúc",
-          "mainIndex": "Linh hồn Chỉ số phụ: Liên kết Linh hồn - Nhân cách | | Đọc sự suy giảm kết nối bên trong.",
-          "subIndexes": []
+          "title": "Điều xảy ra với sự kết nối cảm xúc",
+          "mainIndex": "Linh hồn",
+          "subIndexes": [
+            "Liên kết Linh hồn - Nhân cách"
+          ],
+          "note": "Đọc sự suy giảm kết nối bên trong."
         },
         {
           "number": 32,
-          "title": "Chương 32 — Những giá trị đang bị mất đi trong mối quan hệ",
-          "mainIndex": "Liên kết Đường đời - Sứ mệnh Chỉ số phụ: Thách thức | | Đọc tác động lên hành trình đồng hành.",
-          "subIndexes": []
+          "title": "Những giá trị đang bị mất đi trong mối quan hệ",
+          "mainIndex": "Liên kết Đường đời - Sứ mệnh",
+          "subIndexes": [
+            "Thách thức"
+          ],
+          "note": "Đọc tác động lên hành trình đồng hành."
         }
       ]
     },
@@ -256,27 +352,39 @@ export const preview = {
       "chapters": [
         {
           "number": 33,
-          "title": "Chương 33 — Sự thay đổi bên trong người A",
-          "mainIndex": "Trưởng thành Chỉ số phụ: Linh hồn | | Đọc sự chuyển hóa nội tâm của A.",
-          "subIndexes": []
+          "title": "Sự thay đổi bên trong người A",
+          "mainIndex": "Trưởng thành",
+          "subIndexes": [
+            "Linh hồn"
+          ],
+          "note": "Đọc sự chuyển hóa nội tâm của A."
         },
         {
           "number": 34,
-          "title": "Chương 34 — Sự thay đổi bên trong người B",
-          "mainIndex": "Trưởng thành Chỉ số phụ: Linh hồn | | Đọc sự chuyển hóa nội tâm của B.",
-          "subIndexes": []
+          "title": "Sự thay đổi bên trong người B",
+          "mainIndex": "Trưởng thành",
+          "subIndexes": [
+            "Linh hồn"
+          ],
+          "note": "Đọc sự chuyển hóa nội tâm của B."
         },
         {
           "number": 35,
-          "title": "Chương 35 — Sự thay đổi trong cách giao tiếp",
-          "mainIndex": "Nhân cách Chỉ số phụ: Trưởng thành | | Đọc sự phát triển trong tương tác.",
-          "subIndexes": []
+          "title": "Sự thay đổi trong cách giao tiếp",
+          "mainIndex": "Nhân cách",
+          "subIndexes": [
+            "Trưởng thành"
+          ],
+          "note": "Đọc sự phát triển trong tương tác."
         },
         {
           "number": 36,
-          "title": "Chương 36 — Sự thay đổi trong khả năng giải quyết mâu thuẫn",
-          "mainIndex": "Cân bằng Chỉ số phụ: Trưởng thành | | Đọc sự trưởng thành trong xử lý xung đột.",
-          "subIndexes": []
+          "title": "Sự thay đổi trong khả năng giải quyết mâu thuẫn",
+          "mainIndex": "Cân bằng",
+          "subIndexes": [
+            "Trưởng thành"
+          ],
+          "note": "Đọc sự trưởng thành trong xử lý xung đột."
         }
       ]
     },
@@ -285,27 +393,39 @@ export const preview = {
       "chapters": [
         {
           "number": 37,
-          "title": "Chương 37 — Nhận diện những rào cản đang cản trở sự thấu hiểu",
-          "mainIndex": "Bài học Chỉ số phụ: Tư duy lý trí | | Xác định đúng nguyên nhân gốc.",
-          "subIndexes": []
+          "title": "Nhận diện những rào cản đang cản trở sự thấu hiểu",
+          "mainIndex": "Bài học",
+          "subIndexes": [
+            "Tư duy lý trí"
+          ],
+          "note": "Xác định đúng nguyên nhân gốc."
         },
         {
           "number": 38,
-          "title": "Chương 38 — Học cách lắng nghe để hiểu thay vì phản ứng",
-          "mainIndex": "Cân bằng Chỉ số phụ: Trưởng thành | | Xây dựng năng lực tiếp nhận trưởng thành.",
-          "subIndexes": []
+          "title": "Học cách lắng nghe để hiểu thay vì phản ứng",
+          "mainIndex": "Cân bằng",
+          "subIndexes": [
+            "Trưởng thành"
+          ],
+          "note": "Xây dựng năng lực tiếp nhận trưởng thành."
         },
         {
           "number": 39,
-          "title": "Chương 39 — Học cách nhìn thấy nhu cầu và cảm xúc phía sau lời nói",
-          "mainIndex": "Linh hồn Chỉ số phụ: Liên kết Linh hồn - Nhân cách | | Đọc tầng sâu phía sau giao tiếp.",
-          "subIndexes": []
+          "title": "Học cách nhìn thấy nhu cầu và cảm xúc phía sau lời nói",
+          "mainIndex": "Linh hồn",
+          "subIndexes": [
+            "Liên kết Linh hồn - Nhân cách"
+          ],
+          "note": "Đọc tầng sâu phía sau giao tiếp."
         },
         {
           "number": 40,
-          "title": "Chương 40 — Xây dựng môi trường giao tiếp an toàn, chân thành và thấu hiểu",
-          "mainIndex": "Liên kết Đường đời - Sứ mệnh Chỉ số phụ: Trưởng thành | | Hoàn thiện nền tảng kết nối và đồng hành bền vững.",
-          "subIndexes": []
+          "title": "Xây dựng môi trường giao tiếp an toàn, chân thành và thấu hiểu",
+          "mainIndex": "Liên kết Đường đời - Sứ mệnh",
+          "subIndexes": [
+            "Trưởng thành"
+          ],
+          "note": "Hoàn thiện nền tảng kết nối và đồng hành bền vững."
         }
       ]
     }

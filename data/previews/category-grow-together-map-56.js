@@ -16,7 +16,7 @@ export const preview = {
     "MAP giúp nhận diện ảnh hưởng của gia đình lên từng thành viên. Một gia đình trưởng thành có thể giúp mỗi người cảm thấy được nâng đỡ, được nhìn thấy và được phát triển. Ngược lại, một gia đình thiếu an toàn cảm xúc có thể khiến các thành viên dần thu mình, phòng vệ, mất kết nối hoặc lặp lại những mô thức đau cũ.",
     "MAP giúp hình dung phiên bản gia đình trưởng thành và chữa lành mà cả hai có thể cùng xây dựng. Đó là một gia đình không phủ nhận khó khăn nhưng biết cùng nhau đối diện. Không tránh né tổn thương nhưng biết cùng nhau chữa lành. Không yêu thương bằng kiểm soát mà yêu thương bằng hiểu biết, tôn trọng và trách nhiệm.",
     "Đồng thời MAP chuyển toàn bộ phân tích thành định hướng phát triển thực tế. Giúp cả hai nhận diện điều cần giữ lại, điều cần thay đổi, điều cần chữa lành và điều cần nuôi dưỡng mỗi ngày để gia đình không chỉ là nơi sống chung mà trở thành môi trường phát triển, nâng đỡ và chữa lành cho các thành viên.",
-    "Toàn bộ hành trình phân tích theo logic: Trải nghiệm quá khứ tạo ra niềm tin về gia đình ¬ Niềm tin ảnh hưởng đến cách yêu thương và kết nối ¬ Cách yêu thương lặp lại tạo nên môi trường gia đình ¬ Môi trường gia đình củng cố mô thức cũ hoặc mở ra khả năng chuyển hóa ¬ Mô thức đó ảnh hưởng đến từng thành viên ¬ Nhận thức giúp phân biệt điều cần giữ lại và điều cần chữa lành ¬› Chữa lành tạo ra cách kết nối mới ¬ Gia đình trưởng thành được xây dựng từ những lựa chọn lặp lại mỗi ngày.",
+    "Toàn bộ hành trình phân tích theo logic: Trải nghiệm quá khứ tạo ra niềm tin về gia đình → Niềm tin ảnh hưởng đến cách yêu thương và kết nối → Cách yêu thương lặp lại tạo nên môi trường gia đình → Môi trường gia đình củng cố mô thức cũ hoặc mở ra khả năng chuyển hóa → Mô thức đó ảnh hưởng đến từng thành viên → Nhận thức giúp phân biệt điều cần giữ lại và điều cần chữa lành → Chữa lành tạo ra cách kết nối mới → Gia đình trưởng thành được xây dựng từ những lựa chọn lặp lại mỗi ngày.",
     "Mục tiêu sâu nhất của MAP 56 là giúp cả hai hiểu rằng một gia đình trưởng thành không tự nhiên hình thành mà được xây dựng từ những lựa chọn, nhận thức và hành động lặp lại mỗi ngày. Có những gia đình vô thức truyền lại tổn thương. Có những gia đình chủ động chuyển hóa tổn thương thành bài học và sức mạnh. Sự khác biệt nằm ở việc có dám nhìn lại và thay đổi hay không. Trưởng thành trong gia đình không phải là không còn vấn đề. Trưởng thành là biết cách đối diện, chữa lành và cùng nhau phát triển từ những vấn đề đó. Một gia đình chữa lành không chỉ giúp các thành viên sống hạnh phúc hơn mà còn tạo ra nền tảng để các thế hệ tiếp theo được lớn lên trong yêu thương, thấu hiểu và trưởng thành hơn."
   ],
   "blocks": [
@@ -25,27 +25,39 @@ export const preview = {
       "chapters": [
         {
           "number": 1,
-          "title": "Chương 1 — Những giá trị người A đang mang vào gia đình",
-          "mainIndex": "Đường đời Chỉ số phụ: Linh hồn II Đọc hệ giá trị cốt lõi và định hướng xây dựng gia đình của A.",
-          "subIndexes": []
+          "title": "Những giá trị người A đang mang vào gia đình",
+          "mainIndex": "Đường đời",
+          "subIndexes": [
+            "Linh hồn"
+          ],
+          "note": "Đọc hệ giá trị cốt lõi và định hướng xây dựng gia đình của A."
         },
         {
           "number": 2,
-          "title": "Chương 2 — Những giá trị người B đang mang vào gia đình",
-          "mainIndex": "Đường đời Chỉ số phụ: Linh hồn II Đọc hệ giá trị cốt lõi và định hướng xây dựng gia đình của B.",
-          "subIndexes": []
+          "title": "Những giá trị người B đang mang vào gia đình",
+          "mainIndex": "Đường đời",
+          "subIndexes": [
+            "Linh hồn"
+          ],
+          "note": "Đọc hệ giá trị cốt lõi và định hướng xây dựng gia đình của B."
         },
         {
           "number": 3,
-          "title": "Chương 3 — Những niềm tin đang ảnh hưởng tới cách xây dựng gia đình",
-          "mainIndex": "Sức mạnh tiềm thức Chỉ số phụ: Bài học I | Đọc các niềm tin nền tảng đang vận hành.",
-          "subIndexes": []
+          "title": "Những niềm tin đang ảnh hưởng tới cách xây dựng gia đình",
+          "mainIndex": "Sức mạnh tiềm thức",
+          "subIndexes": [
+            "Bài học"
+          ],
+          "note": "Đọc các niềm tin nền tảng đang vận hành."
         },
         {
           "number": 4,
-          "title": "Chương 4 — Điều đang tạo nên nền tảng hiện tại của mối quan hệ",
-          "mainIndex": "Liên kết Đường đời - Sứ mệnh Chỉ số phụ: Đường đời I | Đọc nền móng phát triển của gia đình hiện tại.",
-          "subIndexes": []
+          "title": "Điều đang tạo nên nền tảng hiện tại của mối quan hệ",
+          "mainIndex": "Liên kết Đường đời - Sứ mệnh",
+          "subIndexes": [
+            "Đường đời"
+          ],
+          "note": "Đọc nền móng phát triển của gia đình hiện tại."
         }
       ]
     },
@@ -54,27 +66,39 @@ export const preview = {
       "chapters": [
         {
           "number": 5,
-          "title": "Chương 5 — Những ảnh hưởng từ gia đình gốc của người A",
-          "mainIndex": "Thế hệ Chỉ số phụ: Bài học | | Đọc tác động từ môi trường trưởng thành của A.",
-          "subIndexes": []
+          "title": "Những ảnh hưởng từ gia đình gốc của người A",
+          "mainIndex": "Thế hệ",
+          "subIndexes": [
+            "Bài học"
+          ],
+          "note": "Đọc tác động từ môi trường trưởng thành của A."
         },
         {
           "number": 6,
-          "title": "Chương 6 — Những mô thức yêu thương, giao tiếp và kết nối mà người A đang mang theo",
-          "mainIndex": "Thế hệ Chỉ số phụ: Nhân cách | | Đọc các mô thức được kế thừa.",
-          "subIndexes": []
+          "title": "Những mô thức yêu thương, giao tiếp và kết nối mà người A đang mang theo",
+          "mainIndex": "Thế hệ",
+          "subIndexes": [
+            "Nhân cách"
+          ],
+          "note": "Đọc các mô thức được kế thừa."
         },
         {
           "number": 7,
-          "title": "Chương 7 — Điều đang hỗ trợ sự phát triển của gia đình từ phía người A",
-          "mainIndex": "Đường đời Chỉ số phụ: Trưởng thành | | Đọc các nguồn lực tích cực của A.",
-          "subIndexes": []
+          "title": "Điều đang hỗ trợ sự phát triển của gia đình từ phía người A",
+          "mainIndex": "Đường đời",
+          "subIndexes": [
+            "Trưởng thành"
+          ],
+          "note": "Đọc các nguồn lực tích cực của A."
         },
         {
           "number": 8,
-          "title": "Chương 8 — Điều người A cần chuyển hóa để không lặp lại vòng lặp cũ",
-          "mainIndex": "Bài học Chỉ số phụ: Thế hệ | | Đọc các nội dung cần thay đổi.",
-          "subIndexes": []
+          "title": "Điều người A cần chuyển hóa để không lặp lại vòng lặp cũ",
+          "mainIndex": "Bài học",
+          "subIndexes": [
+            "Thế hệ"
+          ],
+          "note": "Đọc các nội dung cần thay đổi."
         }
       ]
     },
@@ -83,27 +107,39 @@ export const preview = {
       "chapters": [
         {
           "number": 9,
-          "title": "Chương 9 — Những ảnh hưởng từ gia đình gốc của người B",
-          "mainIndex": "Thế hệ Chỉ số phụ: Bài học | | Đọc tác động từ môi trường trưởng thành của B.",
-          "subIndexes": []
+          "title": "Những ảnh hưởng từ gia đình gốc của người B",
+          "mainIndex": "Thế hệ",
+          "subIndexes": [
+            "Bài học"
+          ],
+          "note": "Đọc tác động từ môi trường trưởng thành của B."
         },
         {
           "number": 10,
-          "title": "Chương 10 — Những mô thức yêu thương, giao tiếp và kết nối mà người B đang mang theo",
-          "mainIndex": "Thế hệ Chỉ số phụ: Nhân cách | | Đọc các mô thức được kế thừa.",
-          "subIndexes": []
+          "title": "Những mô thức yêu thương, giao tiếp và kết nối mà người B đang mang theo",
+          "mainIndex": "Thế hệ",
+          "subIndexes": [
+            "Nhân cách"
+          ],
+          "note": "Đọc các mô thức được kế thừa."
         },
         {
           "number": 11,
-          "title": "Chương 11 — Điều đang hỗ trợ sự phát triển của gia đình từ phía người B",
-          "mainIndex": "Đường đời Chỉ số phụ: Trưởng thành | | Đọc các nguồn lực tích cực của B.",
-          "subIndexes": []
+          "title": "Điều đang hỗ trợ sự phát triển của gia đình từ phía người B",
+          "mainIndex": "Đường đời",
+          "subIndexes": [
+            "Trưởng thành"
+          ],
+          "note": "Đọc các nguồn lực tích cực của B."
         },
         {
           "number": 12,
-          "title": "Chương 12 — Điều người B cần chuyển hóa để không lặp lại vòng lặp cũ",
-          "mainIndex": "Bài học Chỉ số phụ: Thế hệ | | Đọc các nội dung cần thay đổi.",
-          "subIndexes": []
+          "title": "Điều người B cần chuyển hóa để không lặp lại vòng lặp cũ",
+          "mainIndex": "Bài học",
+          "subIndexes": [
+            "Thế hệ"
+          ],
+          "note": "Đọc các nội dung cần thay đổi."
         }
       ]
     },
@@ -112,27 +148,39 @@ export const preview = {
       "chapters": [
         {
           "number": 13,
-          "title": "Chương 13 — Những tổn thương người A vẫn đang mang theo",
-          "mainIndex": "Bài học Chỉ số phụ: Sức mạnh tiềm thức | | Đọc các tổn thương chưa hoàn thành của A.",
-          "subIndexes": []
+          "title": "Những tổn thương người A vẫn đang mang theo",
+          "mainIndex": "Bài học",
+          "subIndexes": [
+            "Sức mạnh tiềm thức"
+          ],
+          "note": "Đọc các tổn thương chưa hoàn thành của A."
         },
         {
           "number": 14,
-          "title": "Chương 14 — Những tổn thương người B vẫn đang mang theo",
-          "mainIndex": "Bài học Chỉ số phụ: Sức mạnh tiềm thức | | Đọc các tổn thương chưa hoàn thành của B. ===== TRANG 35/49 | ảnh - gốc/PSM - 6 =====",
-          "subIndexes": []
+          "title": "Những tổn thương người B vẫn đang mang theo",
+          "mainIndex": "Bài học",
+          "subIndexes": [
+            "Sức mạnh tiềm thức"
+          ],
+          "note": "Đọc các tổn thương chưa hoàn thành của B."
         },
         {
           "number": 15,
-          "title": "Chương 15 — Điều đang khiến các tổn thương tiếp tục ảnh hưởng tới gia đình hiện tại",
-          "mainIndex": "Sức mạnh tiềm thức Chỉ số phụ: Thách thức | | Đọc cơ chế tái kích hoạt tổn thương.",
-          "subIndexes": []
+          "title": "Điều đang khiến các tổn thương tiếp tục ảnh hưởng tới gia đình hiện tại",
+          "mainIndex": "Sức mạnh tiềm thức",
+          "subIndexes": [
+            "Thách thức"
+          ],
+          "note": "Đọc cơ chế tái kích hoạt tổn thương."
         },
         {
           "number": 16,
-          "title": "Chương 16 — Điều cần chữa lành để gia đình phát triển lành mạnh hơn",
-          "mainIndex": "Trưởng thành Chỉ số phụ: Bài học | | Xác định trọng tâm chữa lành.",
-          "subIndexes": []
+          "title": "Điều cần chữa lành để gia đình phát triển lành mạnh hơn",
+          "mainIndex": "Trưởng thành",
+          "subIndexes": [
+            "Bài học"
+          ],
+          "note": "Xác định trọng tâm chữa lành."
         }
       ]
     },
@@ -141,27 +189,39 @@ export const preview = {
       "chapters": [
         {
           "number": 17,
-          "title": "Chương 17 — Những yếu tố giúp người A cảm thấy an toàn",
-          "mainIndex": "Linh hồn Chỉ số phụ: Cân bằng | | Đọc điều kiện an toàn cảm xúc của A.",
-          "subIndexes": []
+          "title": "Những yếu tố giúp người A cảm thấy an toàn",
+          "mainIndex": "Linh hồn",
+          "subIndexes": [
+            "Cân bằng"
+          ],
+          "note": "Đọc điều kiện an toàn cảm xúc của A."
         },
         {
           "number": 18,
-          "title": "Chương 18 — Những yếu tố giúp người B cảm thấy an toàn",
-          "mainIndex": "Linh hồn Chỉ số phụ: Cân bằng | | Đọc điều kiện an toàn cảm xúc của B.",
-          "subIndexes": []
+          "title": "Những yếu tố giúp người B cảm thấy an toàn",
+          "mainIndex": "Linh hồn",
+          "subIndexes": [
+            "Cân bằng"
+          ],
+          "note": "Đọc điều kiện an toàn cảm xúc của B."
         },
         {
           "number": 19,
-          "title": "Chương 19 — Điều giúp các thành viên cảm thấy được yêu thương và tôn trọng",
-          "mainIndex": "Linh hồn o Chỉ số phụ: Nhân cách | | Đọc nền tảng kết nối cảm xúc.",
-          "subIndexes": []
+          "title": "Điều giúp các thành viên cảm thấy được yêu thương và tôn trọng",
+          "mainIndex": "Linh hồn",
+          "subIndexes": [
+            "Nhân cách"
+          ],
+          "note": "Đọc nền tảng kết nối cảm xúc."
         },
         {
           "number": 20,
-          "title": "Chương 20 — Những hành vi giúp xây dựng sự tin tưởng",
-          "mainIndex": "Nhân cách Chỉ số phụ: Trưởng thành | | Đọc các hành vi tạo niềm tin.",
-          "subIndexes": []
+          "title": "Những hành vi giúp xây dựng sự tin tưởng",
+          "mainIndex": "Nhân cách",
+          "subIndexes": [
+            "Trưởng thành"
+          ],
+          "note": "Đọc các hành vi tạo niềm tin."
         }
       ]
     },
@@ -170,27 +230,39 @@ export const preview = {
       "chapters": [
         {
           "number": 21,
-          "title": "Chương 21 — Những giá trị cốt lõi cả hai cần thống nhất",
-          "mainIndex": "Sứ mệnh o Chỉ số phụ: Đường đời | | Đọc định hướng phát triển chung.",
-          "subIndexes": []
+          "title": "Những giá trị cốt lõi cả hai cần thống nhất",
+          "mainIndex": "Sứ mệnh",
+          "subIndexes": [
+            "Đường đời"
+          ],
+          "note": "Đọc định hướng phát triển chung."
         },
         {
           "number": 22,
-          "title": "Chương 22 — Những nguyên tắc sống cần được xây dựng",
-          "mainIndex": "Liên kết Đường đời - Sứ mệnh Chỉ số phụ: Sứ mệnh | | Đọc nền tảng vận hành gia đình.",
-          "subIndexes": []
+          "title": "Những nguyên tắc sống cần được xây dựng",
+          "mainIndex": "Liên kết Đường đời - Sứ mệnh",
+          "subIndexes": [
+            "Sứ mệnh"
+          ],
+          "note": "Đọc nền tảng vận hành gia đình."
         },
         {
           "number": 23,
-          "title": "Chương 23 — Điều giúp gia đình có định hướng phát triển rõ ràng",
-          "mainIndex": "Sứ mệnh Chỉ số phụ: Trưởng thành | | Đọc mục tiêu phát triển lâu dài.",
-          "subIndexes": []
+          "title": "Điều giúp gia đình có định hướng phát triển rõ ràng",
+          "mainIndex": "Sứ mệnh",
+          "subIndexes": [
+            "Trưởng thành"
+          ],
+          "note": "Đọc mục tiêu phát triển lâu dài."
         },
         {
           "number": 24,
-          "title": "Chương 24 — Những phẩm chất cần được nuôi dưỡng lâu dài",
-          "mainIndex": "Trưởng thành Chỉ số phụ: Thiếu | | Đọc các phẩm chất cần phát triển.",
-          "subIndexes": []
+          "title": "Những phẩm chất cần được nuôi dưỡng lâu dài",
+          "mainIndex": "Trưởng thành",
+          "subIndexes": [
+            "Thiếu"
+          ],
+          "note": "Đọc các phẩm chất cần phát triển."
         }
       ]
     },
@@ -199,27 +271,39 @@ export const preview = {
       "chapters": [
         {
           "number": 25,
-          "title": "Chương 25 — Khả năng chữa lành của người A dành cho người B",
-          "mainIndex": "Linh hồn Chỉ số phụ: Trưởng thành | | Đọc năng lực đồng hành chữa lành của A.",
-          "subIndexes": []
+          "title": "Khả năng chữa lành của người A dành cho người B",
+          "mainIndex": "Linh hồn",
+          "subIndexes": [
+            "Trưởng thành"
+          ],
+          "note": "Đọc năng lực đồng hành chữa lành của A."
         },
         {
           "number": 26,
-          "title": "Chương 26 — Khả năng chữa lành của người B dành cho người A",
-          "mainIndex": "Linh hồn Chỉ số phụ: Trưởng thành | | Đọc năng lực đồng hành chữa lành của B.",
-          "subIndexes": []
+          "title": "Khả năng chữa lành của người B dành cho người A",
+          "mainIndex": "Linh hồn",
+          "subIndexes": [
+            "Trưởng thành"
+          ],
+          "note": "Đọc năng lực đồng hành chữa lành của B."
         },
         {
           "number": 27,
-          "title": "Chương 27 — Điều giúp các thành viên cảm thấy được chấp nhận",
-          "mainIndex": "Linh hồn Chỉ số phụ: Cân bằng | | Đọc nền tảng tạo cảm giác được đón nhận.",
-          "subIndexes": []
+          "title": "Điều giúp các thành viên cảm thấy được chấp nhận",
+          "mainIndex": "Linh hồn",
+          "subIndexes": [
+            "Cân bằng"
+          ],
+          "note": "Đọc nền tảng tạo cảm giác được đón nhận."
         },
         {
           "number": 28,
-          "title": "Chương 28 — Điều giúp những tổn thương cũ được chuyển hóa",
-          "mainIndex": "Trưởng thành Chỉ số phụ: Bài học | | Đọc cơ chế chuyển hóa tổn thương.",
-          "subIndexes": []
+          "title": "Điều giúp những tổn thương cũ được chuyển hóa",
+          "mainIndex": "Trưởng thành",
+          "subIndexes": [
+            "Bài học"
+          ],
+          "note": "Đọc cơ chế chuyển hóa tổn thương."
         }
       ]
     },
@@ -228,27 +312,39 @@ export const preview = {
       "chapters": [
         {
           "number": 29,
-          "title": "Chương 29 — Điều xảy ra khi các mô thức cũ tiếp tục được lặp lại",
-          "mainIndex": "Thế hệ Chỉ số phụ: Bài học | | Đọc hậu quả của việc duy trì mô thức cũ.",
-          "subIndexes": []
+          "title": "Điều xảy ra khi các mô thức cũ tiếp tục được lặp lại",
+          "mainIndex": "Thế hệ",
+          "subIndexes": [
+            "Bài học"
+          ],
+          "note": "Đọc hậu quả của việc duy trì mô thức cũ."
         },
         {
           "number": 30,
-          "title": "Chương 30 — Những tổn thương sẽ được truyền tiếp cho thế hệ sau",
-          "mainIndex": "Thế hệ Chỉ số phụ: Sức mạnh tiềm thức | | Đọc nguy cơ truyền thừa tổn thương.",
-          "subIndexes": []
+          "title": "Những tổn thương sẽ được truyền tiếp cho thế hệ sau",
+          "mainIndex": "Thế hệ",
+          "subIndexes": [
+            "Sức mạnh tiềm thức"
+          ],
+          "note": "Đọc nguy cơ truyền thừa tổn thương."
         },
         {
           "number": 31,
-          "title": "Chương 31 — Điều xảy ra với sự kết nối giữa các thành viên",
-          "mainIndex": "Liên kết Linh hồn - Nhân cách Chỉ số phụ: Thách thức | | Đọc tác động tới sự gắn kết gia đình.",
-          "subIndexes": []
+          "title": "Điều xảy ra với sự kết nối giữa các thành viên",
+          "mainIndex": "Liên kết Linh hồn - Nhân cách",
+          "subIndexes": [
+            "Thách thức"
+          ],
+          "note": "Đọc tác động tới sự gắn kết gia đình."
         },
         {
           "number": 32,
-          "title": "Chương 32 — Những cơ hội phát triển đang bị bỏ lỡ",
-          "mainIndex": "Trưởng thành Chỉ số phụ: Liên kết Đường đời - Sứ mệnh | | Đọc các tiềm năng chưa được khai mở.",
-          "subIndexes": []
+          "title": "Những cơ hội phát triển đang bị bỏ lỡ",
+          "mainIndex": "Trưởng thành",
+          "subIndexes": [
+            "Liên kết Đường đời - Sứ mệnh"
+          ],
+          "note": "Đọc các tiềm năng chưa được khai mở."
         }
       ]
     },
@@ -257,27 +353,39 @@ export const preview = {
       "chapters": [
         {
           "number": 33,
-          "title": "Chương 33 — Sự thay đổi bên trong người A",
-          "mainIndex": "Trưởng thành Chỉ số phụ: Đường đời | | Đọc sự chuyển hóa nội tâm của A.",
-          "subIndexes": []
+          "title": "Sự thay đổi bên trong người A",
+          "mainIndex": "Trưởng thành",
+          "subIndexes": [
+            "Đường đời"
+          ],
+          "note": "Đọc sự chuyển hóa nội tâm của A."
         },
         {
           "number": 34,
-          "title": "Chương 34 — Sự thay đổi bên trong người B",
-          "mainIndex": "Trưởng thành Chỉ số phụ: Đường đời | | Đọc sự chuyển hóa nội tâm của B.",
-          "subIndexes": []
+          "title": "Sự thay đổi bên trong người B",
+          "mainIndex": "Trưởng thành",
+          "subIndexes": [
+            "Đường đời"
+          ],
+          "note": "Đọc sự chuyển hóa nội tâm của B."
         },
         {
           "number": 35,
-          "title": "Chương 35 — Sự thay đổi trong cách yêu thương và đồng hành",
-          "mainIndex": "Liên kết Đường đời - Sứ mệnh Chỉ số phụ: Linh hồn | | Đọc sự phát triển của mối quan hệ.",
-          "subIndexes": []
+          "title": "Sự thay đổi trong cách yêu thương và đồng hành",
+          "mainIndex": "Liên kết Đường đời - Sứ mệnh",
+          "subIndexes": [
+            "Linh hồn"
+          ],
+          "note": "Đọc sự phát triển của mối quan hệ."
         },
         {
           "number": 36,
-          "title": "Chương 36 — Sự thay đổi trong môi trường gia đình",
-          "mainIndex": "Sứ mệnh o Chỉ số phụ: Trưởng thành | | Đọc sự phát triển của hệ gia đình.",
-          "subIndexes": []
+          "title": "Sự thay đổi trong môi trường gia đình",
+          "mainIndex": "Sứ mệnh",
+          "subIndexes": [
+            "Trưởng thành"
+          ],
+          "note": "Đọc sự phát triển của hệ gia đình."
         }
       ]
     },
@@ -286,27 +394,39 @@ export const preview = {
       "chapters": [
         {
           "number": 37,
-          "title": "Chương 37 — Nhận diện những mô thức đang ảnh hưởng tới gia đình hiện tại",
-          "mainIndex": "Thế hệ o Chỉ số phụ: Bài học | | Xác định đúng gốc rễ ảnh hưởng.",
-          "subIndexes": []
+          "title": "Nhận diện những mô thức đang ảnh hưởng tới gia đình hiện tại",
+          "mainIndex": "Thế hệ",
+          "subIndexes": [
+            "Bài học"
+          ],
+          "note": "Xác định đúng gốc rễ ảnh hưởng."
         },
         {
           "number": 38,
-          "title": "Chương 38 — Học cách chữa lành những tổn thương chưa được giải quyết",
-          "mainIndex": "Bài học Chỉ số phụ: Trưởng thành | | Xây dựng lộ trình chữa lành.",
-          "subIndexes": []
+          "title": "Học cách chữa lành những tổn thương chưa được giải quyết",
+          "mainIndex": "Bài học",
+          "subIndexes": [
+            "Trưởng thành"
+          ],
+          "note": "Xây dựng lộ trình chữa lành."
         },
         {
           "number": 39,
-          "title": "Chương 39 — Học cách xây dựng môi trường an toàn cảm xúc và phát triển cùng nhau",
-          "mainIndex": "Cân bằng Chỉ số phụ: Linh hồn | | Hoàn thiện nền tảng cảm xúc gia đình.",
-          "subIndexes": []
+          "title": "Học cách xây dựng môi trường an toàn cảm xúc và phát triển cùng nhau",
+          "mainIndex": "Cân bằng",
+          "subIndexes": [
+            "Linh hồn"
+          ],
+          "note": "Hoàn thiện nền tảng cảm xúc gia đình."
         },
         {
           "number": 40,
-          "title": "Chương 40 — Xây dựng gia đình trở thành nơi nuôi dưỡng sự trưởng thành và chữa lành cho các thế hệ tiếp theo",
-          "mainIndex": "Liên kết Đường đời - Sứ mệnh Chỉ số phụ: Thế hệ | | Hoàn thiện mô hình gia đình trưởng thành, chữa lành và phát triển bền vững.",
-          "subIndexes": []
+          "title": "Xây dựng gia đình trở thành nơi nuôi dưỡng sự trưởng thành và chữa lành cho các thế hệ tiếp theo",
+          "mainIndex": "Liên kết Đường đời - Sứ mệnh",
+          "subIndexes": [
+            "Thế hệ"
+          ],
+          "note": "Hoàn thiện mô hình gia đình trưởng thành, chữa lành và phát triển bền vững."
         }
       ]
     }

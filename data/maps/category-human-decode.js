@@ -2824,10 +2824,9 @@ export const maps = [
     "slug": "g10-m01",
     "groupNumber": 10,
     "groupTitle": "RANH GIỚI & QUYỀN TỰ QUYẾT",
-    "title": "PHONG CÁCH ĐÀM PHÁN TỰ NHIÊN CỦA BẠN LÀ GÌ?",
-    "subtitle": "MAP này không đi theo hướng cho rằng người đàm phán giỏi nhất luôn là người giành được nhiều lợi ích nhất, khiến đối phương nhượng bộ hoặc đạt được mọi điều khoản mong muốn. Một cuộc đàm phán có thể thành công về kết quả trước mắt nhưng làm suy giảm niềm tin, tạo ra cam kết thiếu khả thi hoặc gây bất lợi cho quan hệ hợp tác lâu dài. Trọng tâm của MAP là khám phá phong cách đàm phán tự nhiên của bạn, cách bạn bảo vệ lợi ích, xử lý khác biệt, sử dụng sức ảnh hưởng và tìm kiếm thỏa thuận phù hợp với mục tiêu, giới hạn và hoàn cảnh thực tế.",
-    "hasPreview": true,
-    "previewModule": "category-human-decode-map-g10-m01",
+    "title": "BẠN NHẬN BIẾT GIỚI HẠN CÁ NHÂN CỦA MÌNH RÕ ĐẾN ĐÂU?",
+    "subtitle": "Giải mã cách bạn thiết lập giới hạn, bảo vệ quyền lựa chọn và duy trì sự tự chủ trong các mối quan hệ và cuộc sống.",
+    "hasPreview": false,
     "tags": [
       "giải mã",
       "RANH GIỚI & QUYỀN TỰ QUYẾT"
@@ -2840,10 +2839,9 @@ export const maps = [
     "slug": "g10-m02",
     "groupNumber": 10,
     "groupTitle": "RANH GIỚI & QUYỀN TỰ QUYẾT",
-    "title": "BẠN CHUẨN BỊ CHO MỘT CUỘC ĐÀM PHÁN QUAN TRỌNG NHƯ THẾ NÀO?",
-    "subtitle": "MAP này không đi theo hướng cho rằng chuẩn bị đàm phán tốt chỉ là thu thập thật nhiều thông tin, xây dựng những lập luận sắc bén hoặc tìm cách giành lợi thế trước đối phương. Một kế hoạch chuẩn bị có thể rất chi tiết nhưng vẫn thiếu hiệu quả nếu không xác định đúng lợi ích, đánh giá sai hoàn cảnh, bỏ qua những phương án thay thế hoặc không dự kiến các điều kiện cần thiết để thực hiện thỏa thuận. Trọng tâm của MAP là khám phá cách bạn chuẩn bị về mục tiêu, thông tin, chiến lược, tâm lý, nguồn lực và giới hạn trước một cuộc đàm phán quan trọng, từ đó nâng cao khả năng đưa ra quyết định có căn cứ và xây dựng thỏa thuận phù hợp.",
-    "hasPreview": true,
-    "previewModule": "category-human-decode-map-g10-m02",
+    "title": "BẠN PHÂN BIỆT TRÁCH NHIỆM CỦA MÌNH VÀ TRÁCH NHIỆM CỦA NGƯỜI KHÁC NHƯ THẾ NÀO?",
+    "subtitle": "Giải mã cách bạn thiết lập giới hạn, bảo vệ quyền lựa chọn và duy trì sự tự chủ trong các mối quan hệ và cuộc sống.",
+    "hasPreview": false,
     "tags": [
       "giải mã",
       "RANH GIỚI & QUYỀN TỰ QUYẾT"
@@ -2856,10 +2854,9 @@ export const maps = [
     "slug": "g10-m03",
     "groupNumber": 10,
     "groupTitle": "RANH GIỚI & QUYỀN TỰ QUYẾT",
-    "title": "BẠN XÁC ĐỊNH LỢI ÍCH THẬT PHÍA SAU YÊU CẦU CỦA MỖI BÊN RA SAO?",
-    "subtitle": "MAP này không đi theo hướng cho rằng muốn đàm phán thành công, bạn phải đoán chính xác suy nghĩ, khám phá mọi động cơ bí mật hoặc tìm ra điểm yếu tâm lý của đối phương. Một yêu cầu được đưa ra có thể phản ánh nhiều lợi ích, nhu cầu và ràng buộc khác nhau; không phải tất cả đều được trình bày ngay từ đầu hoặc có thể xác định bằng quan sát. Trọng tâm của MAP là khám phá cách bạn phân biệt yêu cầu bề mặt với lợi ích thực sự, tìm hiểu nhu cầu của các bên bằng phương pháp phù hợp, kiểm chứng những giả định và sử dụng thông tin thu được để xây dựng những phương án thương lượng công bằng, khả thi và có giá trị lâu dài.",
-    "hasPreview": true,
-    "previewModule": "category-human-decode-map-g10-m03",
+    "title": "ĐIỀU GÌ KHIẾN BẠN NHẬN THÊM TRÁCH NHIỆM KHÔNG THUỘC VỀ MÌNH?",
+    "subtitle": "Giải mã cách bạn thiết lập giới hạn, bảo vệ quyền lựa chọn và duy trì sự tự chủ trong các mối quan hệ và cuộc sống.",
+    "hasPreview": false,
     "tags": [
       "giải mã",
       "RANH GIỚI & QUYỀN TỰ QUYẾT"
@@ -2872,10 +2869,9 @@ export const maps = [
     "slug": "g10-m04",
     "groupNumber": 10,
     "groupTitle": "RANH GIỚI & QUYỀN TỰ QUYẾT",
-    "title": "BẠN ĐANG BẢO VỆ LỢI ÍCH CỦA MÌNH QUÁ ÍT HAY QUÁ NHIỀU?",
-    "subtitle": "MAP này không đi theo hướng cho rằng bảo vệ lợi ích càng mạnh mẽ càng tốt, hoặc nhượng bộ càng nhiều càng thể hiện sự trưởng thành. Bảo vệ quá ít có thể khiến bạn chịu thiệt, tích lũy bất mãn và hình thành những cam kết thiếu công bằng. Bảo vệ quá mức có thể dẫn đến cứng nhắc, bỏ lỡ cơ hội hợp tác và làm suy giảm niềm tin. Trọng tâm của MAP là khám phá mức độ, động cơ và cách thức bạn bảo vệ lợi ích của mình trong đàm phán, từ đó nhận diện ranh giới giữa sự quyết đoán lành mạnh, xu hướng nhượng bộ quá mức và hành vi phòng vệ không cần thiết.",
-    "hasPreview": true,
-    "previewModule": "category-human-decode-map-g10-m04",
+    "title": "BẠN NÓI “KHÔNG” NHƯ THẾ NÀO KHI MỘT YÊU CẦU KHÔNG PHÙ HỢP?",
+    "subtitle": "Giải mã cách bạn thiết lập giới hạn, bảo vệ quyền lựa chọn và duy trì sự tự chủ trong các mối quan hệ và cuộc sống.",
+    "hasPreview": false,
     "tags": [
       "giải mã",
       "RANH GIỚI & QUYỀN TỰ QUYẾT"
@@ -2888,10 +2884,9 @@ export const maps = [
     "slug": "g10-m05",
     "groupNumber": 10,
     "groupTitle": "RANH GIỚI & QUYỀN TỰ QUYẾT",
-    "title": "KHẢ NĂNG XÁC ĐỊNH GIỚI HẠN KHÔNG THỂ NHƯỢNG BỘ CỦA BẠN ĐANG Ở MỨC NÀO?",
-    "subtitle": "MAP này không đi theo hướng cho rằng người đàm phán bản lĩnh phải luôn giữ nguyên yêu cầu, không bao giờ nhượng bộ hoặc sẵn sàng chấm dứt thương lượng để chứng minh sự kiên định. Một giới hạn được thiết lập thiếu căn cứ có thể khiến bạn bỏ lỡ những thỏa thuận có giá trị, trong khi việc không có giới hạn rõ ràng có thể dẫn đến những cam kết bất lợi, vượt quá khả năng thực hiện hoặc vi phạm nguyên tắc quan trọng. Trọng tâm của MAP là khám phá khả năng nhận diện, xác lập, bảo vệ và điều chỉnh những giới hạn không thể nhượng bộ dựa trên lợi ích cốt lõi, dữ kiện thực tế, trách nhiệm, rủi ro và những giá trị cần được duy trì.",
-    "hasPreview": true,
-    "previewModule": "category-human-decode-map-g10-m05",
+    "title": "KHI NGƯỜI KHÁC THẤT VỌNG VÌ LỰA CHỌN CỦA BẠN, BẠN PHẢN ỨNG RA SAO?",
+    "subtitle": "Giải mã cách bạn thiết lập giới hạn, bảo vệ quyền lựa chọn và duy trì sự tự chủ trong các mối quan hệ và cuộc sống.",
+    "hasPreview": false,
     "tags": [
       "giải mã",
       "RANH GIỚI & QUYỀN TỰ QUYẾT"
@@ -2904,10 +2899,9 @@ export const maps = [
     "slug": "g10-m06",
     "groupNumber": 10,
     "groupTitle": "RANH GIỚI & QUYỀN TỰ QUYẾT",
-    "title": "BẠN XỬ LÝ NHƯỢNG BỘ TRONG ĐÀM PHÁN NHƯ THẾ NÀO?",
-    "subtitle": "MAP này không đi theo hướng cho rằng nhượng bộ là biểu hiện của sự yếu thế, cũng không xem việc sẵn sàng nhượng bộ là bằng chứng chắc chắn của sự trưởng thành và tinh thần hợp tác. Một nhượng bộ có thể giúp tháo gỡ bế tắc, tạo giá trị chung và củng cố niềm tin, nhưng cũng có thể làm suy giảm lợi ích, tạo tiền lệ bất lợi hoặc dẫn đến những cam kết thiếu khả thi. Trọng tâm của MAP là khám phá cách bạn quyết định khi nào nên nhượng bộ, nhượng bộ điều gì, ở mức độ nào, với điều kiện gì và làm thế nào để sự linh hoạt phục vụ những mục tiêu đàm phán chính đáng.",
-    "hasPreview": true,
-    "previewModule": "category-human-decode-map-g10-m06",
+    "title": "BẠN BẢO VỆ THỜI GIAN VÀ SỰ CHÚ Ý CỦA MÌNH HIỆU QUẢ ĐẾN ĐÂU?",
+    "subtitle": "Giải mã cách bạn thiết lập giới hạn, bảo vệ quyền lựa chọn và duy trì sự tự chủ trong các mối quan hệ và cuộc sống.",
+    "hasPreview": false,
     "tags": [
       "giải mã",
       "RANH GIỚI & QUYỀN TỰ QUYẾT"
@@ -2920,10 +2914,9 @@ export const maps = [
     "slug": "g10-m07",
     "groupNumber": 10,
     "groupTitle": "RANH GIỚI & QUYỀN TỰ QUYẾT",
-    "title": "KHI BỊ GÂY ÁP LỰC, CHẤT LƯỢNG ĐÀM PHÁN CỦA BẠN THAY ĐỔI RA SAO?",
-    "subtitle": "MAP này tập trung khám phá cách áp lực ảnh hưởng đến tư duy, cảm xúc, giao tiếp và chất lượng quyết định của bạn trong đàm phán. Mục tiêu là nhận diện những phản ứng giúp duy trì hiệu quả, những biểu hiện làm suy giảm năng lực thương lượng và cách bảo vệ lợi ích khi phải đối diện với tình huống căng thẳng.",
-    "hasPreview": true,
-    "previewModule": "category-human-decode-map-g10-m07",
+    "title": "RANH GIỚI GIỮA HỖ TRỢ NGƯỜI KHÁC VÀ GÁNH THAY HỌ CỦA BẠN NẰM Ở ĐÂU?",
+    "subtitle": "Giải mã cách bạn thiết lập giới hạn, bảo vệ quyền lựa chọn và duy trì sự tự chủ trong các mối quan hệ và cuộc sống.",
+    "hasPreview": false,
     "tags": [
       "giải mã",
       "RANH GIỚI & QUYỀN TỰ QUYẾT"
@@ -2936,10 +2929,9 @@ export const maps = [
     "slug": "g10-m08",
     "groupNumber": 10,
     "groupTitle": "RANH GIỚI & QUYỀN TỰ QUYẾT",
-    "title": "BẠN NHẬN BIẾT ĐÂU LÀ THỎA THUẬN TỐT VÀ ĐÂU CHỈ LÀ THỎA THUẬN NHANH BẰNG CÁCH NÀO?",
-    "subtitle": "MAP này tập trung khám phá khả năng đánh giá chất lượng thực sự của một thỏa thuận, thay vì chỉ dựa vào tốc độ đạt đồng thuận, cảm giác hài lòng ban đầu hoặc việc các bên đã chấp nhận điều kiện. Mục tiêu là giúp bạn phân biệt thỏa thuận nhanh với thỏa thuận có giá trị, công bằng, khả thi và phù hợp với lợi ích dài hạn.",
-    "hasPreview": true,
-    "previewModule": "category-human-decode-map-g10-m08",
+    "title": "BẠN ĐANG TRAO QUÁ NHIỀU QUYỀN QUYẾT ĐỊNH CUỘC ĐỜI MÌNH CHO AI HOẶC ĐIỀU GÌ?",
+    "subtitle": "Giải mã cách bạn thiết lập giới hạn, bảo vệ quyền lựa chọn và duy trì sự tự chủ trong các mối quan hệ và cuộc sống.",
+    "hasPreview": false,
     "tags": [
       "giải mã",
       "RANH GIỚI & QUYỀN TỰ QUYẾT"
@@ -2952,10 +2944,9 @@ export const maps = [
     "slug": "g10-m09",
     "groupNumber": 10,
     "groupTitle": "RANH GIỚI & QUYỀN TỰ QUYẾT",
-    "title": "BẠN XỬ LÝ BẾ TẮC GIỮA HAI BÊN NHƯ THẾ NÀO?",
-    "subtitle": "MAP này tập trung khám phá khả năng nhận diện, phân tích và tháo gỡ bế tắc trong đàm phán khi các bên không tìm được tiếng nói chung. Mục tiêu là xác định cách bạn duy trì đối thoại, xử lý bất đồng và mở ra phương án giải quyết mà không đánh mất lợi ích cốt lõi.",
-    "hasPreview": true,
-    "previewModule": "category-human-decode-map-g10-m09",
+    "title": "KHẢ NĂNG TỰ ĐƯA RA LỰA CHỌN TRÁI VỚI SỐ ĐÔNG CỦA BẠN RA SAO?",
+    "subtitle": "Giải mã cách bạn thiết lập giới hạn, bảo vệ quyền lựa chọn và duy trì sự tự chủ trong các mối quan hệ và cuộc sống.",
+    "hasPreview": false,
     "tags": [
       "giải mã",
       "RANH GIỚI & QUYỀN TỰ QUYẾT"
@@ -2968,10 +2959,9 @@ export const maps = [
     "slug": "g10-m10",
     "groupNumber": 10,
     "groupTitle": "RANH GIỚI & QUYỀN TỰ QUYẾT",
-    "title": "KHẢ NĂNG TẠO PHƯƠNG ÁN ĐÔI BÊN CÙNG CÓ LỢI CỦA BẠN RA SAO?",
-    "subtitle": "MAP này tập trung khám phá khả năng thiết kế những phương án thương lượng giúp các bên cùng đạt được lợi ích có giá trị. Trọng tâm không chỉ là phân chia những gì đang có mà còn là mở rộng tổng giá trị, khai thác lợi ích bổ sung và xây dựng giải pháp hợp tác khả thi.",
-    "hasPreview": true,
-    "previewModule": "category-human-decode-map-g10-m10",
+    "title": "KHI NÀO SỰ LINH HOẠT CỦA BẠN TRỞ THÀNH NHƯỢNG BỘ QUÁ MỨC?",
+    "subtitle": "Giải mã cách bạn thiết lập giới hạn, bảo vệ quyền lựa chọn và duy trì sự tự chủ trong các mối quan hệ và cuộc sống.",
+    "hasPreview": false,
     "tags": [
       "giải mã",
       "RANH GIỚI & QUYỀN TỰ QUYẾT"
@@ -2984,10 +2974,9 @@ export const maps = [
     "slug": "g10-m11",
     "groupNumber": 10,
     "groupTitle": "RANH GIỚI & QUYỀN TỰ QUYẾT",
-    "title": "BẠN CÓ XU HƯỚNG THẮNG CUỘC ĐÀM PHÁN HAY XÂY QUAN HỆ DÀI HẠN?",
-    "subtitle": "MAP này tập trung khám phá cách bạn cân bằng giữa mục tiêu giành được kết quả có lợi trong từng cuộc đàm phán và mong muốn xây dựng quan hệ hợp tác lâu dài. Trọng tâm là nhận diện những ưu tiên chi phối quyết định, hành vi thương lượng và chất lượng quan hệ sau khi đạt thỏa thuận.",
-    "hasPreview": true,
-    "previewModule": "category-human-decode-map-g10-m11",
+    "title": "KHI NÀO SỰ KIÊN ĐỊNH CỦA BẠN TRỞ THÀNH CỨNG NHẮC?",
+    "subtitle": "Giải mã cách bạn thiết lập giới hạn, bảo vệ quyền lựa chọn và duy trì sự tự chủ trong các mối quan hệ và cuộc sống.",
+    "hasPreview": false,
     "tags": [
       "giải mã",
       "RANH GIỚI & QUYỀN TỰ QUYẾT"
@@ -3000,10 +2989,9 @@ export const maps = [
     "slug": "g10-m12",
     "groupNumber": 10,
     "groupTitle": "RANH GIỚI & QUYỀN TỰ QUYẾT",
-    "title": "ĐIỀU GÌ THƯỜNG KHIẾN BẠN MẤT LỢI THẾ TRONG THƯƠNG LƯỢNG?",
-    "subtitle": "MAP này tập trung khám phá những nguyên nhân khiến bạn suy giảm vị thế, quyền lựa chọn và khả năng bảo vệ lợi ích trong thương lượng. Trọng tâm là nhận diện các điểm yếu trong tư duy, cảm xúc, hành vi và chiến lược có thể khiến bạn chấp nhận kết quả thấp hơn giá trị thực tế có thể đạt được.",
-    "hasPreview": true,
-    "previewModule": "category-human-decode-map-g10-m12",
+    "title": "BẠN CẦN THIẾT LẬP LẠI RANH GIỚI Ở LĨNH VỰC NÀO NHẤT?",
+    "subtitle": "Giải mã cách bạn thiết lập giới hạn, bảo vệ quyền lựa chọn và duy trì sự tự chủ trong các mối quan hệ và cuộc sống.",
+    "hasPreview": false,
     "tags": [
       "giải mã",
       "RANH GIỚI & QUYỀN TỰ QUYẾT"
@@ -3016,10 +3004,9 @@ export const maps = [
     "slug": "g10-m13",
     "groupNumber": 10,
     "groupTitle": "RANH GIỚI & QUYỀN TỰ QUYẾT",
-    "title": "PHONG CÁCH ĐÀM PHÁN TRƯỞNG THÀNH PHÙ HỢP NHẤT VỚI BẠN LÀ GÌ?",
-    "subtitle": "MAP này tập trung tổng hợp những đặc điểm, năng lực và bài học trong toàn bộ hành trình đàm phán để định hình phong cách thương lượng trưởng thành phù hợp nhất với bạn. Trọng tâm là phát triển khả năng bảo vệ lợi ích, xử lý khác biệt, tạo giá trị và xây dựng thỏa thuận bền vững.",
-    "hasPreview": true,
-    "previewModule": "category-human-decode-map-g10-m13",
+    "title": "HỆ THỐNG RANH GIỚI TRƯỞNG THÀNH CỦA BẠN CẦN VẬN HÀNH NHƯ THẾ NÀO?",
+    "subtitle": "Giải mã cách bạn thiết lập giới hạn, bảo vệ quyền lựa chọn và duy trì sự tự chủ trong các mối quan hệ và cuộc sống.",
+    "hasPreview": false,
     "tags": [
       "giải mã",
       "RANH GIỚI & QUYỀN TỰ QUYẾT"

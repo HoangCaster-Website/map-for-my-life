@@ -16,7 +16,7 @@ export const preview = {
     "MAP giúp hình dung phiên bản trưởng thành hơn của mối quan hệ khi cả hai hiểu được cơ chế phòng thủ của bản thân và của đối phương. Điều gì thay đổi khi phản ứng được thay thế bằng nhận thức. Điều gì thay đổi khi tranh cãi được thay thế bằng lắng nghe. Điều gì thay đổi khi nhu cầu được truyền đạt rõ ràng thay vì được che giấu sau các phản ứng cảm xúc.",
     "Đồng thời MAP chuyển toàn bộ phân tích thành hướng phát triển thực tế. Giúp nhận diện các điểm kích hoạt phòng thủ. Giúp hiểu điều gì đang bị chạm tới phía sau mỗi phản ứng. Giúp học cách giao tiếp bằng nhu cầu thay vì bằng phòng vệ. Giúp xây dựng khả năng lắng nghe sâu hơn. Giúp tạo ra môi trường giao tiếp đủ an toàn để cả hai có thể chia sẻ mà không phải liên tục tự bảo vệ mình.",
     "MAP giúp xây dựng nhận thức rằng phòng thủ trong giao tiếp không phải lúc nào cũng là cố chấp, chống đối hoặc thiếu thiện chí. Nhiều khi đó là cách một người đang cố bảo vệ phần dễ tổn thương bên trong mình. Khi cả hai hiểu được điều này, cuộc trò chuyện sẽ có cơ hội chuyển từ trạng thái đối đầu sang trạng thái cùng nhau tìm hiểu điều đang thật sự diễn ra.",
-    "Toàn bộ hành trình phân tích theo logic: Điều bị chạm tới kích hoạt cảm giác bị đe dọa hoặc không an toàn bên trong ¬ Cảm xúc được kích hoạt trước khi lý trí kịp xử lý đầy đủ ¬ Nỗi sợ xuất hiện và làm thay đổi cách mỗi người diễn giải lời nói của đối phương ¬ Cơ chế phòng thủ bắt đầu vận hành để bảo vệ cảm xúc hoặc lòng tự trọng ¬ Hành vi giao tiếp được thể hiện qua tranh cãi, im lặng, né tránh, phản bác hoặc giải thích liên tục ¬ Kết quả tạo ra là cuộc trò chuyện mất an toàn và kết nối bị suy giảm ¬ Mô thức phòng thủ tiếp tục lặp lại trong mối quan hệ ¬› Nhận diện nhu cầu thật phía sau lớp phòng vệ ¬ Học cách giao tiếp bằng sự rõ ràng, lắng nghe và tôn trọng ¬ Xây dựng môi trường đối thoại an toàn để cả hai có thể kết nối, thấu hiểu và trưởng thành hơn.",
+    "Toàn bộ hành trình phân tích theo logic: Điều bị chạm tới kích hoạt cảm giác bị đe dọa hoặc không an toàn bên trong → Cảm xúc được kích hoạt trước khi lý trí kịp xử lý đầy đủ → Nỗi sợ xuất hiện và làm thay đổi cách mỗi người diễn giải lời nói của đối phương → Cơ chế phòng thủ bắt đầu vận hành để bảo vệ cảm xúc hoặc lòng tự trọng → Hành vi giao tiếp được thể hiện qua tranh cãi, im lặng, né tránh, phản bác hoặc giải thích liên tục → Kết quả tạo ra là cuộc trò chuyện mất an toàn và kết nối bị suy giảm → Mô thức phòng thủ tiếp tục lặp lại trong mối quan hệ → Nhận diện nhu cầu thật phía sau lớp phòng vệ → Học cách giao tiếp bằng sự rõ ràng, lắng nghe và tôn trọng → Xây dựng môi trường đối thoại an toàn để cả hai có thể kết nối, thấu hiểu và trưởng thành hơn.",
     "Mục tiêu sâu nhất của MAP 21 là giúp cả hai hiểu rằng phần lớn sự phòng thủ trong giao tiếp không xuất phát từ mong muốn làm tổn thương nhau mà xuất phát từ những nhu cầu chưa được đáp ứng, những nỗi sợ chưa được nhìn thấy và những tổn thương chưa được gọi tên. Khi hiểu được cơ chế phòng thủ của chính mình và của đối phương, rất nhiều xung đột sẽ được tháo gỡ từ gốc. Hai người sẽ bắt đầu nhìn thấy cảm xúc phía sau lời nói, nhìn thấy nhu cầu phía sau phản ứng và nhìn thấy con người thật phía sau lớp tự bảo vệ. Đây là MAP giúp biến những cuộc trò chuyện đầy phòng thủ trở thành cơ hội để thấu hiểu nhau sâu sắc hơn, đồng thời giúp mối quan hệ phát triển từ trạng thái đề phòng và phản ứng sang trạng thái kết nối, lắng nghe và đồng hành trưởng thành trong dài hạn. Một mối quan hệ trưởng thành không phải là mối quan hệ không có bất đồng. Một mối quan hệ trưởng thành là nơi cả hai có thể chia sẻ những điều khó nói nhất mà vẫn cảm thấy an toàn, được tôn trọng và được thấu hiểu."
   ],
   "blocks": [
@@ -25,27 +25,39 @@ export const preview = {
       "chapters": [
         {
           "number": 1,
-          "title": "Chương 1 — Những trải nghiệm khiến người A hình thành cơ chế phòng thủ",
-          "mainIndex": "Bài học Chỉ số phụ: Thách thức | | Sức mạnh tiềm thức",
-          "subIndexes": []
+          "title": "Những trải nghiệm khiến người A hình thành cơ chế phòng thủ",
+          "mainIndex": "Bài học",
+          "subIndexes": [
+            "Thách thức",
+            "Sức mạnh tiềm thức"
+          ]
         },
         {
           "number": 2,
-          "title": "Chương 2 — Những trải nghiệm khiến người B hình thành cơ chế phòng thủ",
-          "mainIndex": "Bài học Chỉ số phụ: Thách thức | | Sức mạnh tiềm thức",
-          "subIndexes": []
+          "title": "Những trải nghiệm khiến người B hình thành cơ chế phòng thủ",
+          "mainIndex": "Bài học",
+          "subIndexes": [
+            "Thách thức",
+            "Sức mạnh tiềm thức"
+          ]
         },
         {
           "number": 3,
-          "title": "Chương 3 — Điều gì khiến mỗi người nhạy cảm với sự góp ý hoặc phản hồi",
-          "mainIndex": "Cân bằng Chỉ số phụ: Linh hồn | | Bài học",
-          "subIndexes": []
+          "title": "Điều gì khiến mỗi người nhạy cảm với sự góp ý hoặc phản hồi",
+          "mainIndex": "Cân bằng",
+          "subIndexes": [
+            "Linh hồn",
+            "Bài học"
+          ]
         },
         {
           "number": 4,
-          "title": "Chương 4 — Những niềm tin nào đang ảnh hưởng đến cách mỗi người tiếp nhận giao tiếp",
-          "mainIndex": "Sức mạnh tiềm thức Chỉ số phụ: Tư duy lý trí | | Bài học",
-          "subIndexes": []
+          "title": "Những niềm tin nào đang ảnh hưởng đến cách mỗi người tiếp nhận giao tiếp",
+          "mainIndex": "Sức mạnh tiềm thức",
+          "subIndexes": [
+            "Tư duy lý trí",
+            "Bài học"
+          ]
         }
       ]
     },
@@ -54,27 +66,39 @@ export const preview = {
       "chapters": [
         {
           "number": 5,
-          "title": "Chương 5 — Những điểm chạm cảm xúc khiến người A phản ứng mạnh",
-          "mainIndex": "Linh hồn o Chỉ số phụ: Cân bằng | | Thách thức",
-          "subIndexes": []
+          "title": "Những điểm chạm cảm xúc khiến người A phản ứng mạnh",
+          "mainIndex": "Linh hồn",
+          "subIndexes": [
+            "Cân bằng",
+            "Thách thức"
+          ]
         },
         {
           "number": 6,
-          "title": "Chương 6 — Điều gì khiến người A cảm thấy bị tấn công hoặc không được tôn trọng",
-          "mainIndex": "Thách thức Chỉ số phụ: Linh hồn I | Nhân cách",
-          "subIndexes": []
+          "title": "Điều gì khiến người A cảm thấy bị tấn công hoặc không được tôn trọng",
+          "mainIndex": "Thách thức",
+          "subIndexes": [
+            "Linh hồn",
+            "Nhân cách"
+          ]
         },
         {
           "number": 7,
-          "title": "Chương 7 — Những nỗi sợ nào đang bị kích hoạt trong giao tiếp",
-          "mainIndex": "Thách thức Chỉ số phụ: Bài học | | Linh hồn",
-          "subIndexes": []
+          "title": "Những nỗi sợ nào đang bị kích hoạt trong giao tiếp",
+          "mainIndex": "Thách thức",
+          "subIndexes": [
+            "Bài học",
+            "Linh hồn"
+          ]
         },
         {
           "number": 8,
-          "title": "Chương 8 — Người A thường bảo vệ bản thân theo cách nào",
-          "mainIndex": "Nhân cách Chỉ số phụ: Cân bằng I | Thái độ",
-          "subIndexes": []
+          "title": "Người A thường bảo vệ bản thân theo cách nào",
+          "mainIndex": "Nhân cách",
+          "subIndexes": [
+            "Cân bằng",
+            "Thái độ"
+          ]
         }
       ]
     },
@@ -83,27 +107,39 @@ export const preview = {
       "chapters": [
         {
           "number": 9,
-          "title": "Chương 9 — Những điểm chạm cảm xúc khiến người B phản ứng mạnh",
-          "mainIndex": "Linh hồn o Chỉ số phụ: Cân bằng | | Thách thức",
-          "subIndexes": []
+          "title": "Những điểm chạm cảm xúc khiến người B phản ứng mạnh",
+          "mainIndex": "Linh hồn",
+          "subIndexes": [
+            "Cân bằng",
+            "Thách thức"
+          ]
         },
         {
           "number": 10,
-          "title": "Chương 10 — Điều gì khiến người B cảm thấy bị tấn công hoặc không được tôn trọng",
-          "mainIndex": "Thách thức Chỉ số phụ: Linh hồn I | Nhân cách",
-          "subIndexes": []
+          "title": "Điều gì khiến người B cảm thấy bị tấn công hoặc không được tôn trọng",
+          "mainIndex": "Thách thức",
+          "subIndexes": [
+            "Linh hồn",
+            "Nhân cách"
+          ]
         },
         {
           "number": 11,
-          "title": "Chương 11 — Những nỗi sợ nào đang bị kích hoạt trong giao tiếp",
-          "mainIndex": "Thách thức Chỉ số phụ: Bài học | | Linh hồn",
-          "subIndexes": []
+          "title": "Những nỗi sợ nào đang bị kích hoạt trong giao tiếp",
+          "mainIndex": "Thách thức",
+          "subIndexes": [
+            "Bài học",
+            "Linh hồn"
+          ]
         },
         {
           "number": 12,
-          "title": "Chương 12 — Người B thường bảo vệ bản thân theo cách nào",
-          "mainIndex": "Nhân cách Chỉ số phụ: Cân bằng I | Thái độ",
-          "subIndexes": []
+          "title": "Người B thường bảo vệ bản thân theo cách nào",
+          "mainIndex": "Nhân cách",
+          "subIndexes": [
+            "Cân bằng",
+            "Thái độ"
+          ]
         }
       ]
     },
@@ -112,27 +148,39 @@ export const preview = {
       "chapters": [
         {
           "number": 13,
-          "title": "Chương 13 — Điều gì ở người A dễ làm người B phòng thủ",
-          "mainIndex": "Nhân cách Chỉ số phụ: Liên kết Linh hồn - Nhân cách | | Cân bằng",
-          "subIndexes": []
+          "title": "Điều gì ở người A dễ làm người B phòng thủ",
+          "mainIndex": "Nhân cách",
+          "subIndexes": [
+            "Liên kết Linh hồn - Nhân cách",
+            "Cân bằng"
+          ]
         },
         {
           "number": 14,
-          "title": "Chương 14 — Điều gì ở người B dễ làm người A phòng thủ",
-          "mainIndex": "Nhân cách Chỉ số phụ: Liên kết Linh hồn - Nhân cách | | Cân bằng",
-          "subIndexes": []
+          "title": "Điều gì ở người B dễ làm người A phòng thủ",
+          "mainIndex": "Nhân cách",
+          "subIndexes": [
+            "Liên kết Linh hồn - Nhân cách",
+            "Cân bằng"
+          ]
         },
         {
           "number": 15,
-          "title": "Chương 15 — Những kiểu giao tiếp nào đang vô tình kích hoạt tổn thương của nhau",
-          "mainIndex": "Liên kết Linh hồn - Nhân cách Chỉ số phụ: Nhân cách | | Bài học",
-          "subIndexes": []
+          "title": "Những kiểu giao tiếp nào đang vô tình kích hoạt tổn thương của nhau",
+          "mainIndex": "Liên kết Linh hồn - Nhân cách",
+          "subIndexes": [
+            "Nhân cách",
+            "Bài học"
+          ]
         },
         {
           "number": 16,
-          "title": "Chương 16 — Vì sao cả hai thường hiểu sai ý định của đối phương",
-          "mainIndex": "Tư duy lý trí o Chỉ số phụ: Nhân cách | | Cân bằng",
-          "subIndexes": []
+          "title": "Vì sao cả hai thường hiểu sai ý định của đối phương",
+          "mainIndex": "Tư duy lý trí",
+          "subIndexes": [
+            "Nhân cách",
+            "Cân bằng"
+          ]
         }
       ]
     },
@@ -141,27 +189,39 @@ export const preview = {
       "chapters": [
         {
           "number": 17,
-          "title": "Chương 17 — Những vòng lặp giao tiếp đang lặp lại",
-          "mainIndex": "Sức mạnh tiềm thức Chỉ số phụ: Bài học | | Thách thức",
-          "subIndexes": []
+          "title": "Những vòng lặp giao tiếp đang lặp lại",
+          "mainIndex": "Sức mạnh tiềm thức",
+          "subIndexes": [
+            "Bài học",
+            "Thách thức"
+          ]
         },
         {
           "number": 18,
-          "title": "Chương 18 — Điều gì thường xảy ra sau khi cơ chế phòng thủ xuất hiện",
-          "mainIndex": "Cân bằng Chỉ số phụ: Nhân cách | | Thái độ",
-          "subIndexes": []
+          "title": "Điều gì thường xảy ra sau khi cơ chế phòng thủ xuất hiện",
+          "mainIndex": "Cân bằng",
+          "subIndexes": [
+            "Nhân cách",
+            "Thái độ"
+          ]
         },
         {
           "number": 19,
-          "title": "Chương 19 — Những hành vi nào đang làm cuộc trò chuyện mất an toàn",
-          "mainIndex": "Thái độ Chỉ số phụ: Cân bằng | | Nhân cách",
-          "subIndexes": []
+          "title": "Những hành vi nào đang làm cuộc trò chuyện mất an toàn",
+          "mainIndex": "Thái độ",
+          "subIndexes": [
+            "Cân bằng",
+            "Nhân cách"
+          ]
         },
         {
           "number": 20,
-          "title": "Chương 20 — Vì sao cả hai ngày càng khó nói chuyện sâu với nhau",
-          "mainIndex": "Liên kết Linh hồn - Nhân cách Chỉ số phụ: Linh hồn | | Thiếu",
-          "subIndexes": []
+          "title": "Vì sao cả hai ngày càng khó nói chuyện sâu với nhau",
+          "mainIndex": "Liên kết Linh hồn - Nhân cách",
+          "subIndexes": [
+            "Linh hồn",
+            "Thiếu"
+          ]
         }
       ]
     },
@@ -170,27 +230,39 @@ export const preview = {
       "chapters": [
         {
           "number": 21,
-          "title": "Chương 21 — Điều người A thật sự muốn được hiểu phía sau phản ứng phòng thủ",
-          "mainIndex": "Linh hồn Chỉ số phụ: Liên kết Linh hồn - Nhân cách | | Thiếu",
-          "subIndexes": []
+          "title": "Điều người A thật sự muốn được hiểu phía sau phản ứng phòng thủ",
+          "mainIndex": "Linh hồn",
+          "subIndexes": [
+            "Liên kết Linh hồn - Nhân cách",
+            "Thiếu"
+          ]
         },
         {
           "number": 22,
-          "title": "Chương 22 — Điều người B thật sự muốn được hiểu phía sau phản ứng phòng thủ",
-          "mainIndex": "Linh hồn Chỉ số phụ: Liên kết Linh hồn - Nhân cách | | Thiếu",
-          "subIndexes": []
+          "title": "Điều người B thật sự muốn được hiểu phía sau phản ứng phòng thủ",
+          "mainIndex": "Linh hồn",
+          "subIndexes": [
+            "Liên kết Linh hồn - Nhân cách",
+            "Thiếu"
+          ]
         },
         {
           "number": 23,
-          "title": "Chương 23 — Những nhu cầu nào đang bị che phủ bởi sự bảo vệ bản thân",
-          "mainIndex": "Thiếu Chỉ số phụ: Linh hồn II Cân bằng",
-          "subIndexes": []
+          "title": "Những nhu cầu nào đang bị che phủ bởi sự bảo vệ bản thân",
+          "mainIndex": "Thiếu",
+          "subIndexes": [
+            "Linh hồn",
+            "Cân bằng"
+          ]
         },
         {
           "number": 24,
-          "title": "Chương 24 — Điều gì cả hai đang cố gắng truyền đạt nhưng chưa được lắng nghe đúng cách",
-          "mainIndex": "Liên kết Linh hồn - Nhân cách Chỉ số phụ: Nhân cách | | Linh hồn",
-          "subIndexes": []
+          "title": "Điều gì cả hai đang cố gắng truyền đạt nhưng chưa được lắng nghe đúng cách",
+          "mainIndex": "Liên kết Linh hồn - Nhân cách",
+          "subIndexes": [
+            "Nhân cách",
+            "Linh hồn"
+          ]
         }
       ]
     },
@@ -199,27 +271,39 @@ export const preview = {
       "chapters": [
         {
           "number": 25,
-          "title": "Chương 25 — Điều gì giúp người A giảm phòng thủ",
-          "mainIndex": "Cân bằng Chỉ số phụ: Linh hồn | | Trưởng thành",
-          "subIndexes": []
+          "title": "Điều gì giúp người A giảm phòng thủ",
+          "mainIndex": "Cân bằng",
+          "subIndexes": [
+            "Linh hồn",
+            "Trưởng thành"
+          ]
         },
         {
           "number": 26,
-          "title": "Chương 26 — Điều gì giúp người B giảm phòng thủ",
-          "mainIndex": "Cân bằng Chỉ số phụ: Linh hồn | | Trưởng thành",
-          "subIndexes": []
+          "title": "Điều gì giúp người B giảm phòng thủ",
+          "mainIndex": "Cân bằng",
+          "subIndexes": [
+            "Linh hồn",
+            "Trưởng thành"
+          ]
         },
         {
           "number": 27,
-          "title": "Chương 27 — Những cách giao tiếp nào tạo cảm giác an toàn hơn",
-          "mainIndex": "Liên kết Linh hồn - Nhân cách Chỉ số phụ: Cân bằng | | Trưởng thành",
-          "subIndexes": []
+          "title": "Những cách giao tiếp nào tạo cảm giác an toàn hơn",
+          "mainIndex": "Liên kết Linh hồn - Nhân cách",
+          "subIndexes": [
+            "Cân bằng",
+            "Trưởng thành"
+          ]
         },
         {
           "number": 28,
-          "title": "Chương 28 — Điều gì giúp cả hai duy trì kết nối ngay cả khi bất đồng",
-          "mainIndex": "Trưởng thành Chỉ số phụ: Cân bằng I | Liên kết Đường đời - Sứ mệnh",
-          "subIndexes": []
+          "title": "Điều gì giúp cả hai duy trì kết nối ngay cả khi bất đồng",
+          "mainIndex": "Trưởng thành",
+          "subIndexes": [
+            "Cân bằng",
+            "Liên kết Đường đời - Sứ mệnh"
+          ]
         }
       ]
     },
@@ -228,27 +312,39 @@ export const preview = {
       "chapters": [
         {
           "number": 29,
-          "title": "Chương 29 — Điều gì xảy ra khi cả hai chỉ tập trung bảo vệ bản thân",
-          "mainIndex": "Thách thức Chỉ số phụ: Cân bằng I | Bài học",
-          "subIndexes": []
+          "title": "Điều gì xảy ra khi cả hai chỉ tập trung bảo vệ bản thân",
+          "mainIndex": "Thách thức",
+          "subIndexes": [
+            "Cân bằng",
+            "Bài học"
+          ]
         },
         {
           "number": 30,
-          "title": "Chương 30 — Điều gì xảy ra khi không ai thật sự lắng nghe",
-          "mainIndex": "Nhân cách Chỉ số phụ: Liên kết Linh hồn - Nhân cách | | Cân bằng",
-          "subIndexes": []
+          "title": "Điều gì xảy ra khi không ai thật sự lắng nghe",
+          "mainIndex": "Nhân cách",
+          "subIndexes": [
+            "Liên kết Linh hồn - Nhân cách",
+            "Cân bằng"
+          ]
         },
         {
           "number": 31,
-          "title": "Chương 31 — Những mô thức nào khiến xung đột kéo dài qua nhiều năm",
-          "mainIndex": "Sức mạnh tiềm thức Chỉ số phụ: Bài học | | Thách thức",
-          "subIndexes": []
+          "title": "Những mô thức nào khiến xung đột kéo dài qua nhiều năm",
+          "mainIndex": "Sức mạnh tiềm thức",
+          "subIndexes": [
+            "Bài học",
+            "Thách thức"
+          ]
         },
         {
           "number": 32,
-          "title": "Chương 32 — Điều gì khiến tình yêu vẫn còn nhưng kết nối ngày càng mất đi",
-          "mainIndex": "Cân bằng Chỉ số phụ: Linh hồn | | Thiếu",
-          "subIndexes": []
+          "title": "Điều gì khiến tình yêu vẫn còn nhưng kết nối ngày càng mất đi",
+          "mainIndex": "Cân bằng",
+          "subIndexes": [
+            "Linh hồn",
+            "Thiếu"
+          ]
         }
       ]
     },
@@ -257,27 +353,39 @@ export const preview = {
       "chapters": [
         {
           "number": 33,
-          "title": "Chương 33 — Điều gì thay đổi khi cả hai hiểu được cơ chế phòng thủ của nhau",
-          "mainIndex": "Trưởng thành Chỉ số phụ: Liên kết Linh hồn - Nhân cách | | Linh hồn",
-          "subIndexes": []
+          "title": "Điều gì thay đổi khi cả hai hiểu được cơ chế phòng thủ của nhau",
+          "mainIndex": "Trưởng thành",
+          "subIndexes": [
+            "Liên kết Linh hồn - Nhân cách",
+            "Linh hồn"
+          ]
         },
         {
           "number": 34,
-          "title": "Chương 34 — Điều gì thay đổi trong cách lắng nghe và phản hồi",
-          "mainIndex": "Trưởng thành Chỉ số phụ: Tư duy lý trí I | Nhân cách",
-          "subIndexes": []
+          "title": "Điều gì thay đổi trong cách lắng nghe và phản hồi",
+          "mainIndex": "Trưởng thành",
+          "subIndexes": [
+            "Tư duy lý trí",
+            "Nhân cách"
+          ]
         },
         {
           "number": 35,
-          "title": "Chương 35 — Điều gì thay đổi trong cảm giác an toàn cảm xúc",
-          "mainIndex": "Cân bằng Chỉ số phụ: Trưởng thành | | Linh hồn",
-          "subIndexes": []
+          "title": "Điều gì thay đổi trong cảm giác an toàn cảm xúc",
+          "mainIndex": "Cân bằng",
+          "subIndexes": [
+            "Trưởng thành",
+            "Linh hồn"
+          ]
         },
         {
           "number": 36,
-          "title": "Chương 36 — Phiên bản trưởng thành hơn của mối quan hệ sẽ như thế nào",
-          "mainIndex": "Trưởng thành Chỉ số phụ: Đường đời | | Sứ mệnh",
-          "subIndexes": []
+          "title": "Phiên bản trưởng thành hơn của mối quan hệ sẽ như thế nào",
+          "mainIndex": "Trưởng thành",
+          "subIndexes": [
+            "Đường đời",
+            "Sứ mệnh"
+          ]
         }
       ]
     },
@@ -286,27 +394,39 @@ export const preview = {
       "chapters": [
         {
           "number": 37,
-          "title": "Chương 37 — Cách nhận diện những điểm dễ kích hoạt phòng thủ",
-          "mainIndex": "Tư duy lý trí o Chỉ số phụ: Bài học | | Sức mạnh tiềm thức",
-          "subIndexes": []
+          "title": "Cách nhận diện những điểm dễ kích hoạt phòng thủ",
+          "mainIndex": "Tư duy lý trí",
+          "subIndexes": [
+            "Bài học",
+            "Sức mạnh tiềm thức"
+          ]
         },
         {
           "number": 38,
-          "title": "Chương 38 — Cách hiểu điều gì đang bị chạm tới phía sau mỗi phản ứng",
-          "mainIndex": "Liên kết Linh hồn - Nhân cách Chỉ số phụ: Linh hồn | | Bài học",
-          "subIndexes": []
+          "title": "Cách hiểu điều gì đang bị chạm tới phía sau mỗi phản ứng",
+          "mainIndex": "Liên kết Linh hồn - Nhân cách",
+          "subIndexes": [
+            "Linh hồn",
+            "Bài học"
+          ]
         },
         {
           "number": 39,
-          "title": "Chương 39 — Học cách giao tiếp bằng nhu cầu thay vì bằng phản ứng",
-          "mainIndex": "Trưởng thành Chỉ số phụ: Linh hồn | | Tư duy lý trí",
-          "subIndexes": []
+          "title": "Học cách giao tiếp bằng nhu cầu thay vì bằng phản ứng",
+          "mainIndex": "Trưởng thành",
+          "subIndexes": [
+            "Linh hồn",
+            "Tư duy lý trí"
+          ]
         },
         {
           "number": 40,
-          "title": "Chương 40 — Con đường giúp mối quan hệ trở thành nơi an toàn để chia sẻ thay vì nơi phải liên tục tự bảo vệ bản thân",
-          "mainIndex": "Liên kết Đường đời - Sứ mệnh Chỉ số phụ: Trưởng thành | | Sứ mệnh",
-          "subIndexes": []
+          "title": "Con đường giúp mối quan hệ trở thành nơi an toàn để chia sẻ thay vì nơi phải liên tục tự bảo vệ bản thân",
+          "mainIndex": "Liên kết Đường đời - Sứ mệnh",
+          "subIndexes": [
+            "Trưởng thành",
+            "Sứ mệnh"
+          ]
         }
       ]
     }

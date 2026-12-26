@@ -444,7 +444,8 @@ export const preview = {
         },
         {
           "number": 40,
-          "title": "Bài học trưởng thành cố",
+          "title": "Bài học trưởng thành cố…",
+          "incomplete": true,
           "mainIndex": "",
           "subIndexes": []
         }
