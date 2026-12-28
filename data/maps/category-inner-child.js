@@ -78,6 +78,7 @@ const previewModules = {
   10: "category-self-love-map-89",
   11: "category-family-child-map-340",
   12: "category-childhood-healing-map-95",
+  13: "category-inner-child-map-13",
   14: "category-childhood-healing-map-94",
   15: "category-self-love-map-88",
   16: "category-self-love-map-86",
@@ -90,12 +91,14 @@ const previewModules = {
   23: "category-childhood-healing-map-90",
   24: "category-family-child-map-338",
   25: "category-self-love-map-84",
+  26: "category-inner-child-map-26",
   27: "category-childhood-healing-map-89",
   28: "category-self-love-map-82",
   29: "category-childhood-healing-map-88",
   30: "category-self-love-map-81",
   31: "category-childhood-healing-map-86",
   32: "category-childhood-healing-map-87",
+  33: "category-inner-child-map-33-verified",
   34: "category-childhood-healing-map-85",
   35: "category-childhood-healing-map-83",
   36: "category-childhood-healing-map-84",
@@ -105,6 +108,7 @@ const previewModules = {
   40: "category-self-love-map-80",
   41: "category-childhood-healing-map-80",
   42: "category-childhood-healing-map-79",
+  43: "category-inner-child-map-43",
   44: "category-childhood-healing-map-77",
   45: "category-childhood-healing-map-78",
   46: "category-self-love-map-78",
@@ -129,6 +133,7 @@ const activeMaps = makeMaps("inner-child").map((map) => {
   return {
     ...map,
     title: titles[map.number - 1],
+    subtitle: previewModule ? "" : map.subtitle,
     hasPreview: Boolean(previewModule),
     previewModule: previewModule ?? map.previewModule
   };

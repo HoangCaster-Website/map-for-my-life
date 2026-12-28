@@ -95,7 +95,7 @@ export const maps = [
     number: 10,
     title: "Điều con luôn muốn nghe từ bố nhưng chưa từng được nghe",
     subtitle: "Hành trình chữa lành mối quan hệ bố – con · 40 chương chuyên sâu.",
-    hasPreview: false,
+    hasPreview: true,
     previewModule: "category-father-child-map-10",
     tags: ["bố con", "kết nối", "thấu hiểu"]
   },

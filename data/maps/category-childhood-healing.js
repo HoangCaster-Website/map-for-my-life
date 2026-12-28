@@ -98,6 +98,7 @@ const previewModules = {
   30: "category-self-love-map-93",
   31: "category-childhood-healing-map-103",
   32: "category-childhood-healing-map-102",
+  33: "category-self-love-map-33",
   34: "category-childhood-healing-map-104",
   35: "category-childhood-healing-map-106",
   36: "category-childhood-healing-map-105",
@@ -132,6 +133,7 @@ const activeMaps = makeMaps("childhood-healing").map((map) => {
   return {
     ...map,
     title: titles[map.number - 1],
+    subtitle: previewModule ? "" : map.subtitle,
     hasPreview: Boolean(previewModule),
     previewModule: previewModule ?? map.previewModule
   };
