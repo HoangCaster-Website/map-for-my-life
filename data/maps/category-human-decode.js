@@ -2825,12 +2825,13 @@ export const maps = [
     "groupNumber": 10,
     "groupTitle": "RANH GIỚI & QUYỀN TỰ QUYẾT",
     "title": "BẠN NHẬN BIẾT GIỚI HẠN CÁ NHÂN CỦA MÌNH RÕ ĐẾN ĐÂU?",
-    "subtitle": "Giải mã cách bạn thiết lập giới hạn, bảo vệ quyền lựa chọn và duy trì sự tự chủ trong các mối quan hệ và cuộc sống.",
-    "hasPreview": false,
+    "subtitle": "Nhận ra các giới hạn về thời gian, sức lực, riêng tư và cách được đối xử. Từ những tình huống đã xảy ra, bạn có thể gọi tên một giới hạn cụ thể và nói rõ điều mình sẽ làm để giữ giới hạn đó.",
+    "hasPreview": true,
     "tags": [
       "giải mã",
       "RANH GIỚI & QUYỀN TỰ QUYẾT"
-    ]
+    ],
+    "previewModule": "category-human-decode-map-g10-m01"
   },
   {
     "id": "human-decode-g10-m02",
@@ -2840,12 +2841,13 @@ export const maps = [
     "groupNumber": 10,
     "groupTitle": "RANH GIỚI & QUYỀN TỰ QUYẾT",
     "title": "BẠN PHÂN BIỆT TRÁCH NHIỆM CỦA MÌNH VÀ TRÁCH NHIỆM CỦA NGƯỜI KHÁC NHƯ THẾ NÀO?",
-    "subtitle": "Giải mã cách bạn thiết lập giới hạn, bảo vệ quyền lựa chọn và duy trì sự tự chủ trong các mối quan hệ và cuộc sống.",
-    "hasPreview": false,
+    "subtitle": "Tách phần việc mình đã cam kết, phần người khác có quyền tự quyết và phần cần thỏa thuận chung. Cách phân biệt này giúp bạn tham gia đúng mức và chịu trách nhiệm rõ ràng cho lựa chọn của mình.",
+    "hasPreview": true,
     "tags": [
       "giải mã",
       "RANH GIỚI & QUYỀN TỰ QUYẾT"
-    ]
+    ],
+    "previewModule": "category-human-decode-map-g10-m02"
   },
   {
     "id": "human-decode-g10-m03",
@@ -2855,12 +2857,13 @@ export const maps = [
     "groupNumber": 10,
     "groupTitle": "RANH GIỚI & QUYỀN TỰ QUYẾT",
     "title": "ĐIỀU GÌ KHIẾN BẠN NHẬN THÊM TRÁCH NHIỆM KHÔNG THUỘC VỀ MÌNH?",
-    "subtitle": "Giải mã cách bạn thiết lập giới hạn, bảo vệ quyền lựa chọn và duy trì sự tự chủ trong các mối quan hệ và cuộc sống.",
-    "hasPreview": false,
+    "subtitle": "Tìm hiểu vì sao bạn hay nhận thêm việc, kể cả khi đầu việc ấy chưa từng được giao. MAP giúp bạn nhận ra khoảnh khắc mình gật đầu và tập cách làm rõ trách nhiệm trước khi nhận lời.",
+    "hasPreview": true,
     "tags": [
       "giải mã",
       "RANH GIỚI & QUYỀN TỰ QUYẾT"
-    ]
+    ],
+    "previewModule": "category-human-decode-map-g10-m03"
   },
   {
     "id": "human-decode-g10-m04",
@@ -2870,12 +2873,13 @@ export const maps = [
     "groupNumber": 10,
     "groupTitle": "RANH GIỚI & QUYỀN TỰ QUYẾT",
     "title": "BẠN NÓI “KHÔNG” NHƯ THẾ NÀO KHI MỘT YÊU CẦU KHÔNG PHÙ HỢP?",
-    "subtitle": "Giải mã cách bạn thiết lập giới hạn, bảo vệ quyền lựa chọn và duy trì sự tự chủ trong các mối quan hệ và cuộc sống.",
-    "hasPreview": false,
+    "subtitle": "Tập từ chối một yêu cầu bằng lời rõ ràng, lịch sự và phù hợp với quan hệ. Bạn có thể chọn cách phản hồi khi bị hỏi dồn, khi cần thêm thời gian hoặc khi có một phương án hỗ trợ trong khả năng.",
+    "hasPreview": true,
     "tags": [
       "giải mã",
       "RANH GIỚI & QUYỀN TỰ QUYẾT"
-    ]
+    ],
+    "previewModule": "category-human-decode-map-g10-m04"
   },
   {
     "id": "human-decode-g10-m05",
@@ -2885,12 +2889,13 @@ export const maps = [
     "groupNumber": 10,
     "groupTitle": "RANH GIỚI & QUYỀN TỰ QUYẾT",
     "title": "KHI NGƯỜI KHÁC THẤT VỌNG VÌ LỰA CHỌN CỦA BẠN, BẠN PHẢN ỨNG RA SAO?",
-    "subtitle": "Giải mã cách bạn thiết lập giới hạn, bảo vệ quyền lựa chọn và duy trì sự tự chủ trong các mối quan hệ và cuộc sống.",
-    "hasPreview": false,
+    "subtitle": "Xem lại cách bạn phản ứng khi người khác buồn, giận hoặc hụt hẫng vì lựa chọn của mình. MAP giúp bạn lắng nghe điều họ cảm thấy và cân nhắc lựa chọn dựa trên cam kết, khả năng và giá trị của bạn.",
+    "hasPreview": true,
     "tags": [
       "giải mã",
       "RANH GIỚI & QUYỀN TỰ QUYẾT"
-    ]
+    ],
+    "previewModule": "category-human-decode-map-g10-m05"
   },
   {
     "id": "human-decode-g10-m06",
@@ -2900,12 +2905,13 @@ export const maps = [
     "groupNumber": 10,
     "groupTitle": "RANH GIỚI & QUYỀN TỰ QUYẾT",
     "title": "BẠN BẢO VỆ THỜI GIAN VÀ SỰ CHÚ Ý CỦA MÌNH HIỆU QUẢ ĐẾN ĐÂU?",
-    "subtitle": "Giải mã cách bạn thiết lập giới hạn, bảo vệ quyền lựa chọn và duy trì sự tự chủ trong các mối quan hệ và cuộc sống.",
-    "hasPreview": false,
+    "subtitle": "Nhìn lại lịch làm việc, thói quen phản hồi và những lần bị ngắt quãng. Chọn khung giờ tập trung, tín hiệu báo bận và khoảng thời gian nghỉ phù hợp với những cam kết thực tế của bạn.",
+    "hasPreview": true,
     "tags": [
       "giải mã",
       "RANH GIỚI & QUYỀN TỰ QUYẾT"
-    ]
+    ],
+    "previewModule": "category-human-decode-map-g10-m06"
   },
   {
     "id": "human-decode-g10-m07",
@@ -2915,12 +2921,13 @@ export const maps = [
     "groupNumber": 10,
     "groupTitle": "RANH GIỚI & QUYỀN TỰ QUYẾT",
     "title": "RANH GIỚI GIỮA HỖ TRỢ NGƯỜI KHÁC VÀ GÁNH THAY HỌ CỦA BẠN NẰM Ở ĐÂU?",
-    "subtitle": "Giải mã cách bạn thiết lập giới hạn, bảo vệ quyền lựa chọn và duy trì sự tự chủ trong các mối quan hệ và cuộc sống.",
-    "hasPreview": false,
+    "subtitle": "Xác định phần hỗ trợ mình có thể nhận và phần người kia cần tự làm. MAP giúp bạn trao đổi phạm vi, thời hạn và cách kết thúc việc hỗ trợ khi họ đã có thể tiếp tục.",
+    "hasPreview": true,
     "tags": [
       "giải mã",
       "RANH GIỚI & QUYỀN TỰ QUYẾT"
-    ]
+    ],
+    "previewModule": "category-human-decode-map-g10-m07"
   },
   {
     "id": "human-decode-g10-m08",
@@ -2930,12 +2937,13 @@ export const maps = [
     "groupNumber": 10,
     "groupTitle": "RANH GIỚI & QUYỀN TỰ QUYẾT",
     "title": "BẠN ĐANG TRAO QUÁ NHIỀU QUYỀN QUYẾT ĐỊNH CUỘC ĐỜI MÌNH CHO AI HOẶC ĐIỀU GÌ?",
-    "subtitle": "Giải mã cách bạn thiết lập giới hạn, bảo vệ quyền lựa chọn và duy trì sự tự chủ trong các mối quan hệ và cuộc sống.",
-    "hasPreview": false,
+    "subtitle": "Nhận diện ảnh hưởng của người thân, nơi làm việc, các thói quen và kỳ vọng xã hội lên những quyết định lớn. Bạn sẽ phân biệt lời khuyên, việc cần thỏa thuận chung và lựa chọn thuộc về mình.",
+    "hasPreview": true,
     "tags": [
       "giải mã",
       "RANH GIỚI & QUYỀN TỰ QUYẾT"
-    ]
+    ],
+    "previewModule": "category-human-decode-map-g10-m08"
   },
   {
     "id": "human-decode-g10-m09",
@@ -2945,12 +2953,13 @@ export const maps = [
     "groupNumber": 10,
     "groupTitle": "RANH GIỚI & QUYỀN TỰ QUYẾT",
     "title": "KHẢ NĂNG TỰ ĐƯA RA LỰA CHỌN TRÁI VỚI SỐ ĐÔNG CỦA BẠN RA SAO?",
-    "subtitle": "Giải mã cách bạn thiết lập giới hạn, bảo vệ quyền lựa chọn và duy trì sự tự chủ trong các mối quan hệ và cuộc sống.",
-    "hasPreview": false,
+    "subtitle": "Xem bạn cân nhắc thế nào khi ý kiến hoặc lựa chọn của mình khác số đông. MAP giúp bạn kiểm tra thông tin, đánh giá hệ quả và giải thích lựa chọn khi cần.",
+    "hasPreview": true,
     "tags": [
       "giải mã",
       "RANH GIỚI & QUYỀN TỰ QUYẾT"
-    ]
+    ],
+    "previewModule": "category-human-decode-map-g10-m09"
   },
   {
     "id": "human-decode-g10-m10",
@@ -2960,12 +2969,13 @@ export const maps = [
     "groupNumber": 10,
     "groupTitle": "RANH GIỚI & QUYỀN TỰ QUYẾT",
     "title": "KHI NÀO SỰ LINH HOẠT CỦA BẠN TRỞ THÀNH NHƯỢNG BỘ QUÁ MỨC?",
-    "subtitle": "Giải mã cách bạn thiết lập giới hạn, bảo vệ quyền lựa chọn và duy trì sự tự chủ trong các mối quan hệ và cuộc sống.",
-    "hasPreview": false,
+    "subtitle": "Theo dõi những lần bạn đổi kế hoạch để thích nghi và tác động tích lũy của các ngoại lệ. MAP giúp bạn đặt điều kiện cho một lần nhượng bộ và biết khi nào cần thống nhất lại.",
+    "hasPreview": true,
     "tags": [
       "giải mã",
       "RANH GIỚI & QUYỀN TỰ QUYẾT"
-    ]
+    ],
+    "previewModule": "category-human-decode-map-g10-m10"
   },
   {
     "id": "human-decode-g10-m11",
@@ -2975,12 +2985,13 @@ export const maps = [
     "groupNumber": 10,
     "groupTitle": "RANH GIỚI & QUYỀN TỰ QUYẾT",
     "title": "KHI NÀO SỰ KIÊN ĐỊNH CỦA BẠN TRỞ THÀNH CỨNG NHẮC?",
-    "subtitle": "Giải mã cách bạn thiết lập giới hạn, bảo vệ quyền lựa chọn và duy trì sự tự chủ trong các mối quan hệ và cuộc sống.",
-    "hasPreview": false,
+    "subtitle": "Nhận ra lúc một nguyên tắc đang bảo vệ điều quan trọng và lúc cách áp dụng của bạn đã lạc khỏi mục đích ban đầu. Bạn sẽ tập cân nhắc thông tin mới và điều chỉnh cách làm khi hoàn cảnh thay đổi.",
+    "hasPreview": true,
     "tags": [
       "giải mã",
       "RANH GIỚI & QUYỀN TỰ QUYẾT"
-    ]
+    ],
+    "previewModule": "category-human-decode-map-g10-m11"
   },
   {
     "id": "human-decode-g10-m12",
@@ -2990,12 +3001,13 @@ export const maps = [
     "groupNumber": 10,
     "groupTitle": "RANH GIỚI & QUYỀN TỰ QUYẾT",
     "title": "BẠN CẦN THIẾT LẬP LẠI RANH GIỚI Ở LĨNH VỰC NÀO NHẤT?",
-    "subtitle": "Giải mã cách bạn thiết lập giới hạn, bảo vệ quyền lựa chọn và duy trì sự tự chủ trong các mối quan hệ và cuộc sống.",
-    "hasPreview": false,
+    "subtitle": "Rà lại các lĩnh vực như thời gian, công việc, chuyện riêng, tiền bạc và việc chăm sóc người thân. Chọn một nơi cần thiết lập lại giới hạn dựa trên tần suất, hậu quả và khả năng thực hiện.",
+    "hasPreview": true,
     "tags": [
       "giải mã",
       "RANH GIỚI & QUYỀN TỰ QUYẾT"
-    ]
+    ],
+    "previewModule": "category-human-decode-map-g10-m12"
   },
   {
     "id": "human-decode-g10-m13",
@@ -3005,12 +3017,13 @@ export const maps = [
     "groupNumber": 10,
     "groupTitle": "RANH GIỚI & QUYỀN TỰ QUYẾT",
     "title": "HỆ THỐNG RANH GIỚI TRƯỞNG THÀNH CỦA BẠN CẦN VẬN HÀNH NHƯ THẾ NÀO?",
-    "subtitle": "Giải mã cách bạn thiết lập giới hạn, bảo vệ quyền lựa chọn và duy trì sự tự chủ trong các mối quan hệ và cuộc sống.",
-    "hasPreview": false,
+    "subtitle": "Xây dựng cách giữ ranh giới trong đời sống hằng ngày từ những giới hạn rõ ràng, cách nói có thể thực hiện và lịch nhìn lại. MAP giúp bạn chuẩn bị cho ngoại lệ, vi phạm lặp lại và những thay đổi trong quan hệ.",
+    "hasPreview": true,
     "tags": [
       "giải mã",
       "RANH GIỚI & QUYỀN TỰ QUYẾT"
-    ]
+    ],
+    "previewModule": "category-human-decode-map-g10-m13"
   },
   {
     "id": "human-decode-g11-m01",

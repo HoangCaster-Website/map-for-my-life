@@ -1,440 +1,423 @@
 export const preview = {
   "id": "human-decode-g10-m13",
-  "title": "MAP 13 — PHONG CÁCH ĐÀM PHÁN TRƯỞNG THÀNH PHÙ HỢP NHẤT VỚI BẠN LÀ GÌ?",
+  "title": "MAP 13 — HỆ THỐNG RANH GIỚI TRƯỞNG THÀNH CỦA BẠN CẦN VẬN HÀNH NHƯ THẾ NÀO?",
   "coreGoal": [
-    "MAP này tập trung tổng hợp những đặc điểm, năng lực và bài học trong toàn bộ hành trình đàm phán để định hình phong cách thương lượng trưởng thành phù hợp nhất với bạn. Trọng tâm là phát triển khả năng bảo vệ lợi ích, xử lý khác biệt, tạo giá trị và xây dựng thỏa thuận bền vững.",
-    "MAP giúp phân biệt phong cách đàm phán tự nhiên với phong cách trưởng thành. Những phản ứng hình thành từ tính cách, thói quen hoặc trải nghiệm không nhất thiết là lựa chọn hiệu quả nhất; sự trưởng thành thể hiện ở khả năng chủ động điều chỉnh hành vi theo mục tiêu và hoàn cảnh.",
-    "MAP giúp xác định sự kết hợp phù hợp giữa năm định hướng thương lượng: cạnh tranh quyết đoán, hợp tác tạo giá trị, thỏa hiệp có điều kiện, tạm hoãn chiến lược và nhượng bộ có chủ đích. Mục tiêu không phải lựa chọn một phong cách cố định mà xây dựng khả năng vận dụng linh hoạt.",
-    "MAP giúp khám phá nền tảng tạo nên bản sắc đàm phán của bạn: hệ giá trị, động cơ, tư duy, cảm xúc, cách giao tiếp, năng lực ra quyết định và mức độ tự chủ. Qua đó, xác định những phẩm chất nên phát huy và những phản ứng cần điều chỉnh.",
-    "MAP giúp đánh giá khả năng xác định mục tiêu, lợi ích cốt lõi, giới hạn chấp nhận và phương án thay thế trước mỗi cuộc thương lượng. Đây là nền tảng để lựa chọn chiến lược dựa trên giá trị thực tế thay vì cảm xúc, áp lực hoặc nhu cầu chứng minh bản thân.",
-    "MAP giúp phân tích sự cân bằng giữa quyết đoán và thấu hiểu. Bạn cần đủ vững vàng để bảo vệ quyền lợi chính đáng, đồng thời đủ cởi mở để lắng nghe, nhận diện lợi ích đối phương và khám phá những cơ hội hợp tác chưa được thể hiện trong yêu cầu ban đầu.",
-    "MAP giúp khám phá khả năng kết hợp tư duy phân tích với trí tuệ cảm xúc. Một phong cách trưởng thành cần đánh giá thông tin, lợi ích, rủi ro và tính khả thi mà vẫn duy trì sự bình tĩnh, tôn trọng và khả năng giao tiếp xây dựng trong bất đồng.",
-    "MAP giúp đánh giá năng lực lựa chọn chiến lược theo tính chất quan hệ. Giao dịch một lần, hợp tác lâu dài, thương lượng nội bộ hoặc đàm phán nhiều bên có thể đòi hỏi những mức độ cạnh tranh, hợp tác và đầu tư quan hệ khác nhau.",
-    "MAP giúp xác định khả năng điều chỉnh phong cách theo tương quan quyền lực, nguồn lực, thời gian và mức độ phụ thuộc. Sự linh hoạt trưởng thành không phải thay đổi nguyên tắc tùy tiện mà là lựa chọn phương pháp phù hợp trong khi vẫn bảo vệ những giới hạn quan trọng.",
-    "MAP giúp phân tích khả năng duy trì chất lượng quyết định khi chịu áp lực, bất đồng hoặc bế tắc. Bạn cần nhận diện thời điểm nên tiếp tục trao đổi, điều chỉnh phương án, tạm dừng, tìm kiếm hỗ trợ hoặc rút lui thay vì phản ứng theo thói quen.",
-    "MAP giúp khám phá cách bạn quản lý nhượng bộ và tạo giá trị chung. Phong cách trưởng thành không đồng nghĩa với luôn cứng rắn hoặc luôn tìm kiếm kết quả cùng thắng, mà đòi hỏi đánh giá điều kiện trao đổi, lợi ích tương hỗ và giới hạn thực tế của từng tình huống.",
-    "MAP giúp đánh giá khả năng nhận diện một thỏa thuận tốt dựa trên tổng giá trị, sự tự nguyện, tính công bằng, mức độ rõ ràng và khả năng thực hiện. Việc đạt đồng thuận nhanh hoặc giành nhiều điều kiện thuận lợi không tự động phản ánh thành công bền vững.",
-    "MAP giúp phân tích cách bạn xây dựng uy tín thương lượng thông qua sự nhất quán, minh bạch, trách nhiệm và thực hiện cam kết. Một phong cách trưởng thành cần tạo được sự tin cậy mà không phụ thuộc vào việc luôn chiều lòng hoặc nhượng bộ đối phương.",
-    "MAP giúp khám phá khả năng bảo vệ ranh giới đạo đức, pháp lý, an toàn và trách nhiệm. Những giới hạn không thể thương lượng cần được duy trì ngay cả khi việc từ chối có thể làm mất cơ hội hoặc ảnh hưởng đến quan hệ.",
-    "MAP giúp nhận diện những điểm mù cản trở sự trưởng thành như quá hiếu thắng, sợ xung đột, phụ thuộc sự công nhận, thiếu kiên nhẫn, kiểm soát quá mức hoặc quá tin vào thiện chí. Trọng tâm là chuyển từ phản ứng tự động sang lựa chọn có ý thức.",
-    "MAP giúp đánh giá khả năng học hỏi từ kết quả đàm phán. Việc phân tích điều gì hiệu quả, điều gì gây tổn thất, những giả định sai và chất lượng thực hiện thỏa thuận giúp bạn cải thiện phong cách dựa trên trải nghiệm thực tế.",
-    "MAP giúp khám phá sự thay đổi trong phong cách thương lượng qua các giai đoạn phát triển. Khi vai trò, trách nhiệm, năng lực và mục tiêu thay đổi, chiến lược phù hợp cũng cần được điều chỉnh thay vì duy trì một hình mẫu cố định.",
-    "MAP giúp phân tích cách ứng dụng phong cách trưởng thành trong gia đình, công việc, kinh doanh, lãnh đạo và hợp tác chiến lược. Mục tiêu là hình thành một hệ nguyên tắc nhất quán nhưng có khả năng thích nghi với đặc điểm của từng môi trường.",
-    "MAP giúp xây dựng bộ tiêu chí nhận diện phong cách đàm phán phù hợp: tự chủ, quyết đoán, thấu hiểu, tư duy chiến lược, linh hoạt, công bằng, kiểm soát rủi ro, khả năng tạo giá trị và trách nhiệm với kết quả.",
-    "MAP giúp định hướng lộ trình phát triển cá nhân bằng cách xác định năng lực nền tảng, điểm yếu ưu tiên, hành vi cần rèn luyện và phương pháp đánh giá tiến bộ. Phong cách trưởng thành cần được hình thành qua thực hành, phản hồi và điều chỉnh liên tục.",
-    "MAP giúp thiết lập quy trình lựa chọn phong cách trước mỗi cuộc thương lượng: xác định mục tiêu → đánh giá đối tác và quan hệ → phân tích quyền lực, thông tin và phương án thay thế → lựa chọn chiến lược → kiểm soát cảm xúc → điều chỉnh theo diễn biến → đánh giá kết quả.",
-    "MAP hướng tới bản lĩnh đàm phán trưởng thành, trong đó bạn không cần luôn chiến thắng, luôn nhượng bộ hay luôn duy trì quan hệ bằng mọi giá. Giá trị cốt lõi là khả năng lựa chọn chiến lược phù hợp, bảo vệ lợi ích chính đáng và tạo ra những kết quả có trách nhiệm.",
-    "MAP giúp hình thành bản sắc thương lượng riêng, kết hợp những thế mạnh tự nhiên với năng lực được rèn luyện. Bản sắc này cần đủ nhất quán để tạo uy tín, đủ linh hoạt để thích nghi và đủ vững vàng để không bị chi phối bởi áp lực hoặc kỳ vọng bên ngoài.",
-    "MAP định hướng sự phát triển từ người phản ứng theo hoàn cảnh thành người chủ động thiết kế quá trình thương lượng. Bạn không chỉ tìm cách đạt thỏa thuận mà còn biết lựa chọn đối tác, xác định điều kiện hợp tác, quản lý rủi ro và chịu trách nhiệm với những cam kết đã đưa ra.",
-    "Toàn bộ hành trình phân tích theo logic: Nhận diện phong cách tự nhiên → Xác định hệ giá trị và động cơ → Đánh giá năng lực nền tảng → Phân biệt các chiến lược thương lượng → Cân bằng quyết đoán và thấu hiểu → Kết hợp tư duy logic và cảm xúc → Lựa chọn chiến lược theo bối cảnh → Bảo vệ lợi ích và giới hạn → Quản lý áp lực, nhượng bộ và bế tắc → Tạo giá trị chung → Đánh giá chất lượng thỏa thuận → Xây dựng uy tín và quan hệ → Nhận diện điểm mù → Học hỏi từ trải nghiệm → Thiết lập bộ tiêu chí và lộ trình phát triển → Hình thành phong cách đàm phán trưởng thành, tự chủ, linh hoạt và bền vững."
+    "Một hệ thống ranh giới có thể bắt đầu từ vài quy ước đủ rõ để dùng trong tuần bình thường. Bạn cần biết mình dành thời gian và nguồn lực cho việc gì, người khác có thể đề nghị thay đổi bằng cách nào, và ai ra quyết định khi nhiều người cùng chịu ảnh hưởng. MAP đưa những câu hỏi ấy vào lịch làm việc, sinh hoạt chung và các quan hệ thân thiết.",
+    "Mỗi loại quyết định cần mức tham gia khác nhau. Bạn có thể tự chọn cách sử dụng thời gian riêng, hỏi ý kiến người có kinh nghiệm và cùng người sống chung bàn về phần chi hoặc việc nhà có ảnh hưởng đến họ. Hãy ghi rõ quyền lựa chọn và trách nhiệm thực hiện ở vài tình huống quen thuộc để nhìn thấy chỗ còn mơ hồ.",
+    "Một quy ước dễ dùng mô tả hành vi có thể quan sát. Trong nhóm làm việc, giờ phản hồi và kênh báo việc gấp có thể được ghi ngay cạnh lịch trực. Ở nhà, người muốn mời khách có thể hỏi trước những người dùng chung không gian và xác nhận khoảng thời gian cụ thể.",
+    "Quyền tự quyết có tính hai chiều trong mọi thỏa thuận. Mỗi người cần có cơ hội nêu giới hạn, cân nhắc đề nghị và biết cách xin đổi khi kế hoạch không còn phù hợp. Bạn có thể tập nghe một lời từ chối, ghi nhận phần ảnh hưởng đến mình rồi bàn về việc mình có thể tự sắp lại.",
+    "Khi một quy ước bị bỏ qua, hãy xem đó là tình huống cần có cách phản hồi đã chuẩn bị. Tùy việc, bạn có thể nhắc lại lịch, tạm dừng việc đang làm hoặc chuyển yêu cầu về đầu mối phụ trách. Nếu chính bạn quên hỏi hoặc báo trễ, việc sửa phần hậu quả cụ thể giúp người kia biết cách thỏa thuận sẽ được thực hiện tiếp.",
+    "Ngoại lệ dễ quản lý hơn khi có điều kiện bắt đầu, người xác nhận và điểm kết thúc. Một lịch chăm sóc tăng tạm thời do người thân ốm có thể đi kèm bảng phân phiên trong tuần và ngày cả nhà bàn lại. Với dự án có đợt cao điểm, người trực dự phòng và khoảng nghỉ sau đó nên có tên trên lịch.",
+    "Hệ thống cần có cách chỉnh khi vai trò, sức khỏe hoặc lịch sống thay đổi. Bạn có thể hẹn một dịp trong tháng để xem quy ước nào đang khiến mọi người phải đoán và trách nhiệm nào đã đổi chủ. Các phiên bản mới cần ghi rõ ngày áp dụng để người liên quan dựa vào cùng một thỏa thuận.",
+    "Phần cuối mời bạn viết một bản ngắn gồm những quyết định thường gặp, quy ước chính và cách xem lại khi có thay đổi. Sau một tháng, hãy đối chiếu số lần phải nhắc, phần việc còn bỏ trống và mức chủ động của từng người. Các chỉ số trong MAP gợi ý những góc để tự hỏi khi quan sát hệ thống ấy vận hành."
   ],
   "blocks": [
     {
-      "title": "Khối 1 — XÁC ĐỊNH NỀN TẢNG VÀ BẢN SẮC ĐÀM PHÁN TRƯỞNG THÀNH",
+      "title": "Khối 1 — XÁC ĐỊNH ĐIỀU RANH GIỚI CẦN BẢO VỆ",
       "chapters": [
         {
           "number": 1,
-          "title": "Những phẩm chất, năng lực và khuynh hướng tự nhiên nào có thể trở thành nền tảng để bạn xây dựng phong cách đàm phán trưởng thành phù hợp với bản sắc và mục tiêu phát triển của mình?",
-          "mainIndex": "Đường đời",
+          "title": "Khoảng thời gian nào bạn muốn giữ đủ đều để phục hồi sau công việc?",
+          "mainIndex": "Linh hồn",
           "subIndexes": [
-            "Ngày sinh",
-            "Sứ mệnh"
+            "Cân bằng",
+            "Kim tự tháp cuộc đời – Chặng/giai đoạn"
           ]
         },
         {
           "number": 2,
-          "title": "Những giá trị, động cơ và nhu cầu sâu xa nào ảnh hưởng đến cách bạn xác định thành công, bảo vệ lợi ích và lựa chọn hành vi trong thương lượng?",
-          "mainIndex": "Linh hồn",
+          "title": "Nguồn lực nào bạn sử dụng chung và cần có nguyên tắc phân bổ rõ nhất?",
+          "mainIndex": "Sứ mệnh",
           "subIndexes": [
-            "Sức mạnh tiềm thức",
-            "Liên kết Linh hồn – Nhân cách"
+            "Tư duy lý trí",
+            "Đường đời"
           ]
         },
         {
           "number": 3,
-          "title": "Bạn có khả năng phân biệt phong cách đàm phán hình thành từ phản ứng tự nhiên với phong cách được lựa chọn có ý thức dựa trên mục tiêu, dữ kiện và hoàn cảnh đến mức nào?",
-          "mainIndex": "Tư duy lý trí",
-          "subIndexes": [
-            "Thái độ",
-            "Trưởng thành"
-          ]
-        },
-        {
-          "number": 4,
-          "title": "Những thế mạnh và giới hạn nào trong tư duy, giao tiếp, cảm xúc và khả năng ra quyết định cần được kết hợp hoặc điều chỉnh để hình thành bản sắc thương lượng phù hợp nhất với bạn?",
-          "mainIndex": "Liên kết Đường đời – Sứ mệnh",
-          "subIndexes": [
-            "Cân bằng",
-            "Thiếu"
-          ]
-        }
-      ]
-    },
-    {
-      "title": "Khối 2 — LỰA CHỌN VÀ KẾT HỢP CÁC PHONG CÁCH ĐÀM PHÁN",
-      "chapters": [
-        {
-          "number": 5,
-          "title": "Trong những điều kiện nào, phong cách cạnh tranh quyết đoán giúp bạn bảo vệ lợi ích và giới hạn chính đáng, và khi nào việc sử dụng quá mức có thể làm suy giảm chất lượng thỏa thuận?",
-          "mainIndex": "Sứ mệnh",
-          "subIndexes": [
-            "Thái độ",
-            "Thách thức"
-          ]
-        },
-        {
-          "number": 6,
-          "title": "Bạn có khả năng vận dụng phong cách hợp tác để khám phá lợi ích bổ trợ, tạo thêm giá trị và xây dựng giải pháp chung mà không đánh mất quyền lợi riêng đến mức nào?",
-          "mainIndex": "Liên kết Linh hồn – Nhân cách",
-          "subIndexes": [
-            "Đam mê",
-            "Tư duy lý trí"
-          ]
-        },
-        {
-          "number": 7,
-          "title": "Khi nguồn lực, thời gian hoặc khả năng điều chỉnh điều kiện bị giới hạn, bạn có thể sử dụng thỏa hiệp có điều kiện để đạt kết quả hợp lý mà không nhượng bộ thiếu kiểm soát như thế nào?",
+          "title": "Bạn muốn các cuộc trò chuyện khó diễn ra trong điều kiện nào để đôi bên có thể nghe nhau?",
           "mainIndex": "Cân bằng",
           "subIndexes": [
-            "Tư duy lý trí",
-            "Sứ mệnh"
-          ]
-        },
-        {
-          "number": 8,
-          "title": "Bạn có khả năng phân biệt tạm hoãn chiến lược và nhượng bộ có chủ đích với hành vi né tránh, sợ xung đột hoặc từ bỏ lợi ích để lựa chọn phương pháp phù hợp hay không?",
-          "mainIndex": "Trưởng thành",
-          "subIndexes": [
-            "Linh hồn",
-            "Sức mạnh tiềm thức"
-          ]
-        }
-      ]
-    },
-    {
-      "title": "Khối 3 — CÂN BẰNG QUYẾT ĐOÁN, THẤU HIỂU VÀ TỰ CHỦ",
-      "chapters": [
-        {
-          "number": 9,
-          "title": "Bạn có khả năng trình bày yêu cầu rõ ràng, bảo vệ lập trường và phản đối điều kiện bất lợi mà vẫn duy trì sự tôn trọng và thiện chí đối thoại đến mức nào?",
-          "mainIndex": "Nhân cách",
-          "subIndexes": [
-            "Cân bằng",
-            "Liên kết Linh hồn – Nhân cách"
-          ]
-        },
-        {
-          "number": 10,
-          "title": "Bạn có thể kết hợp lắng nghe chủ động, đặt câu hỏi và nhận diện lợi ích đối phương với việc duy trì mục tiêu và giới hạn của bản thân như thế nào?",
-          "mainIndex": "Liên kết Linh hồn – Nhân cách",
-          "subIndexes": [
-            "Tư duy lý trí",
+            "Nhân cách",
             "Linh hồn"
           ]
         },
         {
-          "number": 11,
-          "title": "Khi xuất hiện bất đồng hoặc phản đối, bạn có khả năng tách cảm xúc, lòng tự trọng và nhu cầu chứng minh bản thân khỏi việc đánh giá chất lượng đề xuất hay không?",
-          "mainIndex": "Cân bằng",
+          "number": 4,
+          "title": "Thỏa thuận nào thể hiện rõ cách bạn muốn nhận và giữ trách nhiệm lâu dài?",
+          "mainIndex": "Liên kết Đường đời – Sứ mệnh",
           "subIndexes": [
-            "Sức mạnh tiềm thức",
-            "Bài học"
+            "Sứ mệnh",
+            "Trưởng thành"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Khối 2 — PHÂN QUYỀN VỚI CÁC QUYẾT ĐỊNH THƯỜNG GẶP",
+      "chapters": [
+        {
+          "number": 5,
+          "title": "Những quyết định sử dụng giờ riêng nào bạn muốn tự thực hiện theo lịch của mình?",
+          "mainIndex": "Linh hồn",
+          "subIndexes": [
+            "Đường đời",
+            "Tư duy lý trí"
           ]
         },
         {
-          "number": 12,
-          "title": "Bạn cần phát triển sự cân bằng nào giữa tự tin, khiêm tốn, quyết đoán và linh hoạt để vừa bảo vệ giá trị bản thân vừa sẵn sàng điều chỉnh khi xuất hiện thông tin mới?",
-          "mainIndex": "Trưởng thành",
+          "number": 6,
+          "title": "Khi cần tham vấn một người có kinh nghiệm, bạn muốn giữ quyền quyết ở bước nào?",
+          "mainIndex": "Đường đời",
           "subIndexes": [
-            "Thái độ",
+            "Sứ mệnh",
+            "Nhân cách"
+          ]
+        },
+        {
+          "number": 7,
+          "title": "Ai cần tham gia khi việc thay đổi lịch ảnh hưởng đến cả ngân sách và thời gian của nhiều người?",
+          "mainIndex": "Sứ mệnh",
+          "subIndexes": [
+            "Tư duy lý trí",
+            "Cân bằng"
+          ]
+        },
+        {
+          "number": 8,
+          "title": "Bạn sẽ ghi ở đâu người phụ trách cuối cùng với một phần việc nhóm hay chuyển tay?",
+          "mainIndex": "Sứ mệnh",
+          "subIndexes": [
+            "Nhân cách",
             "Tư duy lý trí"
           ]
         }
       ]
     },
     {
-      "title": "Khối 4 — LỰA CHỌN CHIẾN LƯỢC PHÙ HỢP VỚI TỪNG HOÀN CẢNH",
+      "title": "Khối 3 — VIẾT QUY ƯỚC ĐỦ RÕ ĐỂ SỬ DỤNG",
+      "chapters": [
+        {
+          "number": 9,
+          "title": "Trong nhóm làm việc của bạn, một yêu cầu khẩn được gửi qua đâu và tới ai?",
+          "mainIndex": "Sứ mệnh",
+          "subIndexes": [
+            "Tư duy lý trí",
+            "Nhân cách"
+          ]
+        },
+        {
+          "number": 10,
+          "title": "Lời nhắn mời khách về nhà nên nêu những thông tin nào để người sống cùng trả lời được?",
+          "mainIndex": "Nhân cách",
+          "subIndexes": [
+            "Linh hồn",
+            "Tư duy lý trí"
+          ]
+        },
+        {
+          "number": 11,
+          "title": "Bạn có thể chuyển một kỳ vọng về sự riêng tư thành hành động mà mọi người đối chiếu được ra sao?",
+          "mainIndex": "Nhân cách",
+          "subIndexes": [
+            "Liên kết Linh hồn – Nhân cách",
+            "Trưởng thành"
+          ]
+        },
+        {
+          "number": 12,
+          "title": "Quy ước nào cần xuất hiện ngay tại lịch hoặc nơi mọi người thường tra cứu?",
+          "mainIndex": "Tư duy lý trí",
+          "subIndexes": [
+            "Ngày sinh",
+            "Sứ mệnh"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Khối 4 — GIỮ QUYỀN TỪ CHỐI CỦA CẢ HAI PHÍA",
       "chapters": [
         {
           "number": 13,
-          "title": "Bạn có khả năng đánh giá mục tiêu, mức độ quan trọng của quan hệ, thời gian và tính chất lợi ích để lựa chọn chiến lược phù hợp trước mỗi cuộc đàm phán hay không?",
-          "mainIndex": "Tư duy lý trí",
+          "title": "Bạn sẽ mời người kia chỉ ra phần thỏa thuận họ cần suy nghĩ thêm bằng câu nào?",
+          "mainIndex": "Nhân cách",
           "subIndexes": [
-            "Sứ mệnh",
-            "Cân bằng"
+            "Cân bằng",
+            "Tư duy lý trí"
           ]
         },
         {
           "number": 14,
-          "title": "Khi thương lượng với đối tác có quyền lực, nguồn lực hoặc thông tin vượt trội, bạn có thể điều chỉnh cách tiếp cận mà vẫn duy trì sự tự chủ và những giới hạn cần thiết như thế nào?",
-          "mainIndex": "Thách thức",
+          "title": "Khi một người từ chối thay lịch cho bạn, bạn có thể tự tính lại phần nào?",
+          "mainIndex": "Cân bằng",
           "subIndexes": [
-            "Tư duy lý trí",
-            "Sức mạnh tiềm thức"
+            "Linh hồn",
+            "Tư duy lý trí"
           ]
         },
         {
           "number": 15,
-          "title": "Bạn có khả năng phân biệt giao dịch một lần, hợp tác lặp lại và quan hệ chiến lược để quyết định mức độ cạnh tranh, hợp tác và đầu tư vào niềm tin phù hợp hay không?",
-          "mainIndex": "Liên kết Đường đời – Sứ mệnh",
+          "title": "Bạn muốn cả nhà xác nhận đồng ý theo cách nào trước khi ghi tên một người vào lịch chung?",
+          "mainIndex": "Nhân cách",
           "subIndexes": [
-            "Trưởng thành",
+            "Sứ mệnh",
             "Linh hồn"
           ]
         },
         {
           "number": 16,
-          "title": "Khi hoàn cảnh thay đổi trong quá trình thương lượng, bạn có khả năng chuyển đổi chiến lược mà không đánh mất mục tiêu, tính nhất quán và uy tín cá nhân đến mức nào?",
-          "mainIndex": "Tư duy lý trí",
+          "title": "Bạn sẽ kiểm tra xem một thỏa thuận còn được người kia tự nguyện tham gia vào dịp nào?",
+          "mainIndex": "Trưởng thành",
           "subIndexes": [
-            "Cân bằng",
-            "Đam mê"
+            "Năm cá nhân",
+            "Nhân cách"
           ]
         }
       ]
     },
     {
-      "title": "Khối 5 — BẢO VỆ LỢI ÍCH, GIỚI HẠN VÀ QUẢN LÝ NHƯỢNG BỘ",
+      "title": "Khối 5 — TÍCH HỢP RANH GIỚI VÀO LỊCH VÀ CÔNG CỤ",
       "chapters": [
         {
           "number": 17,
-          "title": "Bạn có khả năng xác định mục tiêu ưu tiên, giới hạn chấp nhận và phương án thay thế tốt nhất nếu không đạt thỏa thuận (BATNA) để chủ động lựa chọn chiến lược thương lượng hay không?",
-          "mainIndex": "Tư duy lý trí",
+          "title": "Bạn sẽ đặt khung giờ nào trên lịch dùng chung để người khác biết khi nào có thể hẹn?",
+          "mainIndex": "Năm cá nhân",
           "subIndexes": [
-            "Sứ mệnh",
-            "Thách thức"
+            "Ngày sinh",
+            "Nhân cách"
           ]
         },
         {
           "number": 18,
-          "title": "Bạn có thể bảo vệ những giới hạn về đạo đức, pháp lý, an toàn, tài chính và trách nhiệm thực hiện mà không biến sự kiên định thành cứng nhắc hoặc đối đầu không cần thiết như thế nào?",
-          "mainIndex": "Trưởng thành",
+          "title": "Kênh liên lạc nào cần tắt thông báo sau giờ và ai nhận thông báo gấp nếu cần?",
+          "mainIndex": "Tư duy lý trí",
           "subIndexes": [
-            "Cân bằng",
-            "Sứ mệnh"
+            "Sứ mệnh",
+            "Cân bằng"
           ]
         },
         {
           "number": 19,
-          "title": "Khi cần nhượng bộ, bạn có khả năng đánh giá giá trị trao đổi, mức độ tương hỗ và ảnh hưởng đến tổng thể thỏa thuận thay vì điều chỉnh điều kiện theo cảm xúc hay không?",
+          "title": "Bạn và người sống cùng sẽ xác nhận thay đổi chi tiêu chung trên kênh nào?",
           "mainIndex": "Tư duy lý trí",
           "subIndexes": [
-            "Linh hồn",
-            "Liên kết Đường đời – Sứ mệnh"
+            "Nhân cách",
+            "Sứ mệnh"
           ]
         },
         {
           "number": 20,
-          "title": "Bạn có khả năng duy trì sự quyết đoán trước những yêu cầu không hợp lý đồng thời nhận diện thời điểm linh hoạt có thể tạo ra lợi ích lớn hơn cho cả hai bên hay không?",
-          "mainIndex": "Cân bằng",
+          "title": "Quyền xem lịch, tài liệu hoặc ảnh cá nhân nên được rà lại khi ai đó đổi vai trò ra sao?",
+          "mainIndex": "Tư duy lý trí",
           "subIndexes": [
-            "Trưởng thành",
-            "Đam mê"
+            "Sứ mệnh",
+            "Kim tự tháp cuộc đời – Chặng/giai đoạn"
           ]
         }
       ]
     },
     {
-      "title": "Khối 6 — XỬ LÝ ÁP LỰC, BẤT ĐỒNG VÀ BẾ TẮC BẰNG BẢN LĨNH TRƯỞNG THÀNH",
+      "title": "Khối 6 — CHUẨN BỊ PHẢN HỒI KHI QUY ƯỚC BỊ BỎ QUA",
       "chapters": [
         {
           "number": 21,
-          "title": "Khi chịu áp lực thời gian, quyền lực hoặc nguy cơ mất cơ hội, bạn có khả năng duy trì tư duy phân tích, kiểm soát cảm xúc và chất lượng quyết định đến mức nào?",
-          "mainIndex": "Cân bằng",
+          "title": "Bạn có thể nhắc lại thỏa thuận bằng cách nêu hành vi cụ thể nào?",
+          "mainIndex": "Nhân cách",
           "subIndexes": [
-            "Sức mạnh tiềm thức",
-            "Tư duy lý trí"
+            "Cân bằng",
+            "Thái độ"
           ]
         },
         {
           "number": 22,
-          "title": "Khi hai bên bất đồng kéo dài, bạn có khả năng phân biệt xung đột lợi ích, khác biệt thông tin và căng thẳng quan hệ để lựa chọn cách tháo gỡ phù hợp hay không?",
-          "mainIndex": "Tư duy lý trí",
-          "subIndexes": [
-            "Liên kết Linh hồn – Nhân cách",
-            "Thách thức"
-          ]
-        },
-        {
-          "number": 23,
-          "title": "Bạn có thể duy trì sự bình tĩnh, thay đổi cách đặt vấn đề và tìm kiếm phương án mới khi đối phương giữ nguyên lập trường mà không chuyển sang đối đầu hoặc nhượng bộ thiếu kiểm soát như thế nào?",
+          "title": "Nếu việc xảy ra lần nữa, phản hồi nào nằm trong quyền hạn và lịch của chính bạn?",
           "mainIndex": "Trưởng thành",
           "subIndexes": [
-            "Đam mê",
+            "Sứ mệnh",
             "Cân bằng"
           ]
         },
         {
+          "number": 23,
+          "title": "Khi một yêu cầu gửi ngoài kênh đã thống nhất, bạn sẽ chỉ người gửi tới đầu mối nào?",
+          "mainIndex": "Sứ mệnh",
+          "subIndexes": [
+            "Nhân cách",
+            "Tư duy lý trí"
+          ]
+        },
+        {
           "number": 24,
-          "title": "Bạn có khả năng xác định thời điểm nên tiếp tục thương lượng, tạm dừng, đề nghị hỗ trợ trung gian hoặc rút lui khi triển vọng thỏa thuận không còn phù hợp hay không?",
+          "title": "Bạn muốn ghi lại tình huống lặp ở mức nào để kỳ rà soát có dữ kiện?",
           "mainIndex": "Tư duy lý trí",
           "subIndexes": [
-            "Trưởng thành",
+            "Năm cá nhân",
             "Bài học"
           ]
         }
       ]
     },
     {
-      "title": "Khối 7 — TẠO GIÁ TRỊ, ĐÁNH GIÁ THỎA THUẬN VÀ XÂY DỰNG UY TÍN",
+      "title": "Khối 7 — SỬA PHẦN ẢNH HƯỞNG SAU KHI LỠ RANH GIỚI",
       "chapters": [
         {
           "number": 25,
-          "title": "Bạn có khả năng khám phá lợi ích bổ trợ, phát triển nhiều phương án và thiết kế trao đổi tương hỗ để tạo thêm giá trị thay vì chỉ phân chia lợi ích sẵn có hay không?",
-          "mainIndex": "Đam mê",
+          "title": "Nếu quên hỏi trước khi dùng đồ chung, bạn có thể thu xếp việc khắc phục nào trong ngày?",
+          "mainIndex": "Sứ mệnh",
           "subIndexes": [
-            "Tư duy lý trí",
-            "Sứ mệnh"
+            "Trưởng thành",
+            "Thái độ"
           ]
         },
         {
           "number": 26,
-          "title": "Bạn đánh giá chất lượng thỏa thuận dựa trên tổng giá trị, tính công bằng, mức độ tự nguyện, khả năng thực hiện và tác động dài hạn như thế nào?",
-          "mainIndex": "Tư duy lý trí",
+          "title": "Bạn sẽ xác nhận lại với người bị ảnh hưởng điều gì sau khi báo trễ một thay đổi lịch?",
+          "mainIndex": "Nhân cách",
           "subIndexes": [
-            "Trưởng thành",
-            "Cân bằng"
+            "Cân bằng",
+            "Sứ mệnh"
           ]
         },
         {
           "number": 27,
-          "title": "Bạn có khả năng xây dựng uy tín thương lượng thông qua sự nhất quán, minh bạch, giữ lời hứa và chịu trách nhiệm với những cam kết đã đưa ra đến mức nào?",
-          "mainIndex": "Sứ mệnh",
+          "title": "Khi nhắc nhở quá gay gắt, bạn sẽ quay lại trao đổi vào thời điểm nào và nói về việc gì?",
+          "mainIndex": "Cân bằng",
           "subIndexes": [
-            "Nhân cách",
-            "Trưởng thành"
+            "Trưởng thành",
+            "Liên kết Linh hồn – Nhân cách"
           ]
         },
         {
           "number": 28,
-          "title": "Khi lợi ích ngắn hạn xung đột với giá trị quan hệ lâu dài, bạn có thể đánh giá sự đánh đổi và lựa chọn kết quả phù hợp mà không hy sinh quyền lợi hoặc uy tín một cách thiếu căn cứ như thế nào?",
-          "mainIndex": "Liên kết Đường đời – Sứ mệnh",
+          "title": "Dấu hiệu thực tế nào cho thấy phần đã sửa giúp thỏa thuận có thể tiếp tục?",
+          "mainIndex": "Tư duy lý trí",
           "subIndexes": [
-            "Linh hồn",
-            "Tư duy lý trí"
+            "Trưởng thành",
+            "Nhân cách"
           ]
         }
       ]
     },
     {
-      "title": "Khối 8 — ỨNG DỤNG PHONG CÁCH ĐÀM PHÁN TRƯỞNG THÀNH TRONG THỰC TẾ",
+      "title": "Khối 8 — VẬN HÀNH NGOẠI LỆ VÀ PHƯƠNG ÁN DỰ PHÒNG",
       "chapters": [
         {
           "number": 29,
-          "title": "Trong gia đình và các mối quan hệ thân thiết, bạn có khả năng kết hợp sự thấu hiểu, giao tiếp quyết đoán và phân chia trách nhiệm hợp lý để giải quyết khác biệt mà vẫn duy trì ranh giới lành mạnh hay không?",
-          "mainIndex": "Linh hồn",
+          "title": "Những điều kiện nào có thể kích hoạt lịch chăm sóc tăng trong gia đình?",
+          "mainIndex": "Tư duy lý trí",
           "subIndexes": [
-            "Liên kết Linh hồn – Nhân cách",
-            "Cân bằng"
+            "Sứ mệnh",
+            "Kim tự tháp cuộc đời – Chặng/giai đoạn"
           ]
         },
         {
           "number": 30,
-          "title": "Trong công việc và vai trò lãnh đạo, bạn có khả năng lựa chọn phong cách thương lượng phù hợp với mục tiêu tổ chức, quyền hạn, nguồn lực và quan hệ đồng nghiệp như thế nào?",
+          "title": "Ai được điều chỉnh lịch tạm thời khi người phụ trách chính vắng mặt?",
           "mainIndex": "Sứ mệnh",
           "subIndexes": [
-            "Đường đời",
+            "Tư duy lý trí",
             "Nhân cách"
           ]
         },
         {
           "number": 31,
-          "title": "Trong kinh doanh, bạn có khả năng cân bằng lợi nhuận, dòng tiền, chất lượng thỏa thuận, uy tín thương hiệu và cơ hội hợp tác dài hạn khi lựa chọn chiến lược đàm phán hay không?",
-          "mainIndex": "Liên kết Đường đời – Sứ mệnh",
+          "title": "Ngày nào cần được ghi sẵn để cả nhóm quay lại nhịp bình thường sau đợt cao điểm?",
+          "mainIndex": "Kim tự tháp cuộc đời – Chặng/giai đoạn",
           "subIndexes": [
-            "Tư duy lý trí",
-            "Thách thức"
+            "Sứ mệnh",
+            "Cân bằng"
           ]
         },
         {
           "number": 32,
-          "title": "Trong những cuộc đàm phán nhiều bên hoặc có lợi ích phức tạp, bạn có khả năng điều phối thông tin, nhận diện ưu tiên và xây dựng cơ chế đồng thuận mà vẫn bảo vệ trách nhiệm của từng bên hay không?",
-          "mainIndex": "Trưởng thành",
+          "title": "Nếu ngoại lệ còn cần kéo dài, ai sẽ cùng xem nguồn lực trước khi gia hạn?",
+          "mainIndex": "Sứ mệnh",
           "subIndexes": [
-            "Sứ mệnh",
-            "Thế hệ"
+            "Tư duy lý trí",
+            "Trưởng thành"
           ]
         }
       ]
     },
     {
-      "title": "Khối 9 — NHẬN DIỆN ĐIỂM MÙ VÀ XÂY DỰNG LỘ TRÌNH TRƯỞNG THÀNH",
+      "title": "Khối 9 — CẬP NHẬT KHI VAI TRÒ VÀ HOÀN CẢNH ĐỔI",
       "chapters": [
         {
           "number": 33,
-          "title": "Những trải nghiệm thành công, thất bại, chịu áp lực hoặc mất lợi thế trong quá khứ đã hình thành những thói quen thương lượng nào cần được giữ lại, điều chỉnh hoặc thay thế?",
-          "mainIndex": "Sức mạnh tiềm thức",
+          "title": "Quy ước nào cần sửa trước khi một người chuyển chỗ ở, đổi ca hoặc đi làm trở lại?",
+          "mainIndex": "Kim tự tháp cuộc đời – Chặng/giai đoạn",
           "subIndexes": [
-            "Thế hệ",
-            "Bài học"
+            "Liên kết Đường đời – Sứ mệnh",
+            "Cân bằng"
           ]
         },
         {
           "number": 34,
-          "title": "Những điểm mù nào như quá hiếu thắng, sợ xung đột, thiếu kiên nhẫn, quá tin tưởng hoặc phụ thuộc vào sự công nhận đang cản trở sự phát triển phong cách đàm phán trưởng thành của bạn?",
-          "mainIndex": "Thiếu",
+          "title": "Ai sẽ nhận bàn giao các trách nhiệm đang suy giảm khả năng thực hiện?",
+          "mainIndex": "Sứ mệnh",
           "subIndexes": [
-            "Thách thức",
-            "Linh hồn"
+            "Trưởng thành",
+            "Nhân cách"
           ]
         },
         {
           "number": 35,
-          "title": "Qua những chặng phát triển cá nhân, phong cách đàm phán của bạn có thể chuyển biến như thế nào từ phản ứng theo bản năng sang tư duy chiến lược, tự chủ và có trách nhiệm?",
-          "mainIndex": "Kim tự tháp cuộc đời – Chặng/giai đoạn",
+          "title": "Bạn sẽ báo thay đổi ở đâu để mọi người thấy cả ngày áp dụng và phần việc của mình?",
+          "mainIndex": "Nhân cách",
           "subIndexes": [
-            "Trưởng thành",
-            "Tư duy lý trí"
+            "Tư duy lý trí",
+            "Sứ mệnh"
           ]
         },
         {
           "number": 36,
-          "title": "Trong giai đoạn hiện tại, bạn nên ưu tiên phát triển năng lực nào giữa tư duy phân tích, giao tiếp quyết đoán, điều tiết cảm xúc, sáng tạo phương án, bảo vệ giới hạn và xây dựng quan hệ?",
-          "mainIndex": "Năm cá nhân",
+          "title": "Sau một biến động lớn của gia đình, lúc nào phù hợp để gặp lại và nghe nhu cầu mới?",
+          "mainIndex": "Kim tự tháp cuộc đời – Chặng/giai đoạn",
           "subIndexes": [
             "Cân bằng",
-            "Liên kết Đường đời – Sứ mệnh"
+            "Linh hồn"
           ]
         }
       ]
     },
     {
-      "title": "Khối 10 — ĐỊNH HÌNH PHONG CÁCH ĐÀM PHÁN TRƯỞNG THÀNH PHÙ HỢP NHẤT",
+      "title": "Khối 10 — RÀ SOÁT HỆ THỐNG QUA HÀNH VI THỰC TẾ",
       "chapters": [
         {
           "number": 37,
-          "title": "Bạn có thể xây dựng bộ nguyên tắc đàm phán cá nhân như thế nào để thống nhất mục tiêu, hệ giá trị, giới hạn, cách giao tiếp, tiêu chí lựa chọn chiến lược và trách nhiệm với kết quả?",
-          "mainIndex": "Trưởng thành",
+          "title": "Trong tháng vừa qua, quy ước nào giúp giảm nhu cầu nhắc đi nhắc lại?",
+          "mainIndex": "Tư duy lý trí",
           "subIndexes": [
-            "Sứ mệnh",
-            "Tư duy lý trí"
+            "Năm cá nhân",
+            "Trưởng thành"
           ]
         },
         {
           "number": 38,
-          "title": "Bạn cần kết hợp những năng lực cốt lõi nào giữa quyết đoán, thấu hiểu, tư duy chiến lược, kiểm soát cảm xúc, sáng tạo giá trị và quản lý rủi ro để hình thành phong cách thương lượng riêng?",
-          "mainIndex": "Liên kết Đường đời – Sứ mệnh",
+          "title": "Quyết định nào thường bị chậm vì chưa rõ ai phụ trách và ai có quyền chốt?",
+          "mainIndex": "Tư duy lý trí",
           "subIndexes": [
-            "Cân bằng",
-            "Liên kết Linh hồn – Nhân cách"
+            "Sứ mệnh",
+            "Bài học"
           ]
         },
         {
           "number": 39,
-          "title": "Bạn có thể thiết lập lộ trình thực hành, tự đánh giá và cải thiện phong cách đàm phán dựa trên chất lượng quyết định, lợi ích đạt được, sự nhất quán và phản hồi thực tế như thế nào?",
-          "mainIndex": "Tư duy lý trí",
+          "title": "Ai hiện có thể nêu một giới hạn mới và nhận được câu trả lời rõ ràng?",
+          "mainIndex": "Nhân cách",
           "subIndexes": [
-            "Bài học",
-            "Năm cá nhân"
+            "Liên kết Linh hồn – Nhân cách",
+            "Trưởng thành"
           ]
         },
         {
           "number": 40,
-          "title": "Phong cách đàm phán trưởng thành phù hợp nhất với bạn cần được định hình như thế nào để chuyển hóa những thế mạnh tự nhiên thành năng lực thương lượng tự chủ, quyết đoán, linh hoạt, công bằng và có khả năng tạo ra giá trị bền vững?",
-          "mainIndex": "Trưởng thành",
+          "title": "Bạn sẽ chọn thay đổi nào cho tháng sau và kiểm tra kết quả vào ngày nào?",
+          "mainIndex": "Năm cá nhân",
           "subIndexes": [
-            "Đường đời",
-            "Sứ mệnh"
+            "Liên kết Đường đời – Sứ mệnh",
+            "Tư duy lý trí"
           ]
         }
       ]

@@ -1,440 +1,423 @@
 export const preview = {
   "id": "human-decode-g10-m07",
-  "title": "MAP 7 — KHI BỊ GÂY ÁP LỰC, CHẤT LƯỢNG ĐÀM PHÁN CỦA BẠN THAY ĐỔI RA SAO?",
+  "title": "MAP 7 — RANH GIỚI GIỮA HỖ TRỢ NGƯỜI KHÁC VÀ GÁNH THAY HỌ CỦA BẠN NẰM Ở ĐÂU?",
   "coreGoal": [
-    "MAP này tập trung khám phá cách áp lực ảnh hưởng đến tư duy, cảm xúc, giao tiếp và chất lượng quyết định của bạn trong đàm phán. Mục tiêu là nhận diện những phản ứng giúp duy trì hiệu quả, những biểu hiện làm suy giảm năng lực thương lượng và cách bảo vệ lợi ích khi phải đối diện với tình huống căng thẳng.",
-    "MAP giúp nhận diện phong cách phản ứng tự nhiên khi bị gây sức ép. Bạn có xu hướng đối đầu, nhượng bộ, né tránh, im lặng, kiểm soát tình huống hay chủ động tìm kiếm giải pháp. Qua đó, phân tích mức độ phù hợp của từng phản ứng với mục tiêu, hoàn cảnh và những lợi ích cần bảo vệ.",
-    "MAP giúp phân biệt áp lực khách quan, áp lực tâm lý và áp lực được tạo ra có chủ đích. Thời hạn, nguồn lực hạn chế, trách nhiệm, kỳ vọng cá nhân hoặc chiến thuật gây sức ép có thể tác động khác nhau đến hành vi. Việc xác định đúng nguồn áp lực giúp lựa chọn cách ứng phó phù hợp.",
-    "MAP giúp khám phá ngưỡng chịu áp lực và những dấu hiệu cho thấy chất lượng đàm phán bắt đầu suy giảm. Khả năng tập trung, ghi nhớ thông tin, kiểm soát cảm xúc, đánh giá rủi ro và đưa ra quyết định có thể thay đổi khi căng thẳng gia tăng.",
-    "MAP giúp phân tích ảnh hưởng của áp lực đến khả năng duy trì mục tiêu. Bạn có thể chuyển từ mong muốn đạt thỏa thuận có lợi sang nhu cầu kết thúc nhanh, tránh xung đột, giữ thể diện hoặc chứng minh bản thân. MAP giúp nhận diện sự thay đổi này để không đánh mất lợi ích cốt lõi.",
-    "MAP giúp đánh giá khả năng duy trì tư duy logic dưới sức ép. Những tình huống căng thẳng có thể khiến bạn suy luận vội vàng, bỏ sót dữ kiện, đánh giá thiếu phương án hoặc quá tin vào nhận định ban đầu. MAP hướng tới việc nâng cao khả năng kiểm chứng thông tin trước khi quyết định.",
-    "MAP giúp khám phá sự thay đổi trong khả năng lắng nghe và nhận diện lợi ích đối phương. Khi cảm thấy bị đe dọa, bạn có thể tập trung phản bác thay vì tìm hiểu nhu cầu thực sự. MAP giúp phát triển khả năng tiếp nhận thông tin và duy trì đối thoại ngay cả khi xuất hiện bất đồng.",
-    "MAP giúp phân tích ảnh hưởng của áp lực thời gian và nguy cơ mất cơ hội. Những yêu cầu quyết định ngay, thời hạn gấp hoặc lời cảnh báo về hậu quả có thể thúc đẩy hành động thiếu cân nhắc. MAP giúp đánh giá khả năng xác minh tính cấp bách và bảo vệ thời gian cần thiết.",
-    "MAP giúp đánh giá tác động của áp lực tài chính, nguồn lực và sự phụ thuộc. Khi một cơ hội có ý nghĩa đặc biệt quan trọng, bạn có thể dễ chấp nhận điều kiện bất lợi. MAP giúp nhận diện mức độ phụ thuộc và khả năng sử dụng phương án thay thế để duy trì quyền lựa chọn.",
-    "MAP giúp khám phá phản ứng trước sự chênh lệch quyền lực. Địa vị, chức vụ, kinh nghiệm hoặc quyền quyết định của đối phương có thể khiến bạn ngại phản đối hoặc trở nên phòng vệ. MAP giúp phát triển khả năng giao tiếp dựa trên dữ kiện, thẩm quyền và những giới hạn chính đáng.",
-    "MAP giúp phân tích ảnh hưởng của áp lực quan hệ và nhu cầu được công nhận. Nỗi sợ làm người khác thất vọng, mất thiện cảm hoặc bị đánh giá yếu kém có thể khiến bạn thay đổi yêu cầu. MAP giúp phân biệt trách nhiệm duy trì quan hệ với việc hy sinh lợi ích không cần thiết.",
-    "MAP giúp nhận diện cách cảm xúc tác động đến hành vi thương lượng. Sợ hãi có thể dẫn đến nhượng bộ, tức giận có thể tạo phản ứng đối đầu, còn tự ái có thể khiến bạn từ chối phương án hợp lý. MAP giúp phát triển khả năng điều tiết cảm xúc trước những quyết định quan trọng.",
-    "MAP giúp đánh giá chất lượng giao tiếp khi căng thẳng. Bạn có thể nói quá nhanh, giải thích quá nhiều, sử dụng từ ngữ gay gắt hoặc đưa ra cam kết thiếu rõ ràng. MAP giúp nâng cao khả năng trình bày yêu cầu, phản đối điều kiện và xác nhận thông tin một cách bình tĩnh, quyết đoán.",
-    "MAP giúp phân tích sự thay đổi trong chiến lược nhượng bộ dưới áp lực. Bạn có thể nhượng bộ quá nhanh để thoát khỏi căng thẳng hoặc giữ lập trường quá cứng rắn để chứng minh bản lĩnh. MAP giúp xác định thời điểm, mức độ và điều kiện nhượng bộ dựa trên giá trị thực tế.",
-    "MAP giúp khám phá khả năng bảo vệ những giới hạn không thể nhượng bộ. Các điều kiện về an toàn, pháp lý, tài chính, trách nhiệm và khả năng thực hiện cần được xem xét nghiêm túc, kể cả khi đối phương gây sức ép. MAP giúp duy trì ranh giới rõ ràng và tránh những cam kết vượt khả năng.",
-    "MAP giúp nhận diện những chiến thuật gây áp lực như tối hậu thư, thời hạn giả tạo, đe dọa rút lui, thay đổi điều kiện phút cuối hoặc tạo cảm giác mắc nợ. MAP tập trung vào khả năng kiểm chứng thông tin và phản hồi phù hợp, không mặc định mọi yêu cầu cứng rắn đều mang tính thao túng.",
-    "MAP giúp đánh giá khả năng xử lý áp lực kéo dài. Mệt mỏi, quá tải thông tin và nhiều quyết định liên tiếp có thể làm suy giảm sự tập trung. MAP giúp nhận diện thời điểm cần nghỉ, yêu cầu thêm thông tin, tạm dừng hoặc thay đổi phương thức thương lượng.",
-    "MAP giúp khám phá khả năng duy trì tư duy linh hoạt trong tình huống căng thẳng. Thay vì chỉ nhìn thấy hai lựa chọn chấp nhận hoặc từ chối, bạn có thể tìm kiếm phương án khác về thời hạn, phạm vi, trách nhiệm và điều kiện thực hiện mà vẫn bảo vệ lợi ích cốt lõi.",
-    "MAP giúp phân tích cách bạn ứng phó với áp lực trong gia đình, công việc, kinh doanh và đàm phán nhiều bên. Mỗi môi trường có những nguồn sức ép, trách nhiệm và hậu quả khác nhau. MAP giúp điều chỉnh cách thương lượng theo hoàn cảnh thay vì sử dụng một phản ứng cố định.",
-    "MAP giúp nhận diện những điểm mù hình thành từ trải nghiệm quá khứ. Việc từng bị ép quyết định, chịu thiệt, thất bại hoặc bị chỉ trích có thể khiến bạn trở nên nhạy cảm, phòng vệ hoặc né tránh. MAP giúp phân biệt kinh nghiệm hữu ích với những phản ứng không còn phù hợp.",
-    "MAP giúp đánh giá khả năng nhận diện những tình huống vượt khỏi phạm vi thương lượng thông thường. Khi xuất hiện đe dọa, cưỡng ép hoặc nguy cơ mất an toàn, việc tiếp tục đàm phán không phải lúc nào cũng phù hợp. MAP nhấn mạnh quyền tạm dừng, rút lui và tìm kiếm hỗ trợ cần thiết.",
-    "MAP giúp định hướng phát triển các năng lực cốt lõi: điều tiết cảm xúc, duy trì tư duy logic, kiểm chứng thông tin, giao tiếp quyết đoán, quản lý thời gian, bảo vệ giới hạn, sử dụng phương án thay thế và nhận diện thời điểm cần tạm dừng.",
-    "MAP giúp xây dựng quy trình kiểm soát chất lượng đàm phán dưới áp lực: xác định nguồn sức ép, đánh giá trạng thái bản thân, kiểm tra dữ kiện, nhắc lại mục tiêu, đối chiếu giới hạn, phân tích lựa chọn, quyết định phản hồi và xác nhận cam kết trước khi kết thúc.",
-    "MAP hướng tới khả năng đàm phán trưởng thành, trong đó bản lĩnh không được đo bằng việc chịu đựng mọi áp lực hay luôn giữ thái độ cứng rắn. Giá trị cốt lõi nằm ở khả năng duy trì sự tự chủ, tư duy có căn cứ, giao tiếp tôn trọng và đưa ra những quyết định phù hợp ngay cả khi hoàn cảnh bất lợi.",
-    "Toàn bộ hành trình phân tích theo logic: Nhận diện phản ứng tự nhiên → Phân loại nguồn áp lực → Xác định ngưỡng chịu áp lực → Đánh giá sự thay đổi trong tư duy và mục tiêu → Phân tích tác động đến cảm xúc, giao tiếp và lắng nghe → Xử lý áp lực thời gian, tài chính, quyền lực và quan hệ → Bảo vệ lợi ích và giới hạn → Kiểm soát nhượng bộ → Nhận diện chiến thuật gây sức ép → Điều tiết cảm xúc và phục hồi khả năng phân tích → Duy trì tư duy linh hoạt → Ứng dụng trong các môi trường thực tế → Nhận diện điểm mù và rủi ro → Rèn luyện năng lực ứng phó → Xây dựng quy trình kiểm soát chất lượng quyết định → Hình thành phong cách đàm phán tự chủ, quyết đoán, linh hoạt và bền vững."
+    "Bạn có thể bắt đầu bằng việc giải thích cách làm rồi phát hiện mình đã hoàn thành cả phần việc và chịu trách nhiệm về kết quả. MAP mời bạn nhìn lại một lần giúp đỡ gần đây, từ lời nhờ đầu tiên đến người ra quyết định cuối cùng.",
+    "Hỗ trợ có thể là lắng nghe, chuẩn bị tài liệu, làm mẫu hoặc cùng làm trong một khoảng thời gian đã thỏa thuận. Xác định người giữ quyền quyết và người thực hiện từng bước sẽ giúp cả hai hiểu sự giúp đỡ kết thúc ở đâu.",
+    "Trước khi nhận lời, hãy hỏi người kia muốn đạt điều gì, đã thử đến đâu và cần mình làm phần nào. Câu trả lời giúp bạn biết họ cần một người đọc góp ý trong hai mươi phút hay một người đứng ra sửa toàn bộ công việc.",
+    "Khi một thành viên trong gia đình cần người đi cùng để làm thủ tục, có phần bạn có thể san sẻ và phần họ vẫn muốn tự làm. Sự hỗ trợ có thể đổi theo sức khỏe, khả năng tiếp cận thông tin và thời gian của mỗi người, với một ngày hẹn để cùng xem lại.",
+    "Trong nhóm làm việc, sửa nốt việc của đồng nghiệp để kịp giao có thể hữu ích vào đúng ngày gặp sự cố. Hôm sau, việc xác nhận người phụ trách, trao lại tài liệu và thống nhất cách xử lý lần tới giúp cả nhóm thấy rõ đó là một lần hỗ trợ phát sinh.",
+    "Khi một người trưởng thành có thể tự hoàn thành việc, chờ họ thử sau bước hướng dẫn thường cần kiên nhẫn. Hãy để ý lúc bạn muốn giành lại vì sợ tiến độ chậm, rồi hỏi họ đang vướng ở đâu và cần thêm thông tin gì.",
+    "Các chỉ số theo chương gợi ý cách xem xét động cơ giúp đỡ, cảm giác có trách nhiệm và cách trao trả việc. Bạn có thể đối chiếu từng góc nhìn với những lần đã giúp và hành vi của mình sau khi cuộc trao đổi kết thúc.",
+    "Kết thúc MAP, chọn một lời nhờ thường lặp lại và thử thống nhất đầu việc, thời lượng, người quyết định và ngày xem lại. Ghi ai thực hiện bước tiếp theo và bạn còn đủ thời gian cho các cam kết đã có hay không."
   ],
   "blocks": [
     {
-      "title": "Khối 1 — NHẬN DIỆN PHẢN ỨNG TỰ NHIÊN VÀ NGƯỠNG CHỊU ÁP LỰC",
+      "title": "Khối 1 — NHÌN LẠI MỘT LẦN ĐÃ GIÚP",
       "chapters": [
         {
           "number": 1,
-          "title": "Những phẩm chất và năng lực tự nhiên nào có thể ảnh hưởng đến khả năng duy trì sự tập trung, bình tĩnh, quyết đoán và linh hoạt của bạn khi cuộc đàm phán trở nên căng thẳng?",
-          "mainIndex": "Đường đời",
+          "title": "Lần gần nhất bạn định góp ý rồi làm luôn phần việc của người khác bắt đầu từ lời nhờ nào?",
+          "mainIndex": "Bài học",
           "subIndexes": [
-            "Ngày sinh",
+            "Thái độ",
             "Sức mạnh tiềm thức"
           ]
         },
         {
           "number": 2,
-          "title": "Khi áp lực gia tăng, bạn có xu hướng đối đầu, nhượng bộ, né tránh, im lặng, kiểm soát tình huống hay chủ động tìm kiếm thêm thông tin trước khi phản hồi?",
-          "mainIndex": "Thái độ",
+          "title": "Lúc nào trong cuộc trao đổi bạn bắt đầu thấy mình phải bảo đảm kết quả cho cả hai?",
+          "mainIndex": "Sức mạnh tiềm thức",
           "subIndexes": [
-            "Nhân cách",
+            "Sứ mệnh",
             "Cân bằng"
           ]
         },
         {
           "number": 3,
-          "title": "Bạn có khả năng phân biệt áp lực khách quan, áp lực do kỳ vọng cá nhân và những chiến thuật gây sức ép có chủ đích để lựa chọn phản ứng phù hợp đến mức nào?",
+          "title": "Sau khi nhận giúp, cam kết nào của bạn bị kéo dài hoặc phải dời sang hôm khác?",
           "mainIndex": "Tư duy lý trí",
           "subIndexes": [
-            "Thách thức",
-            "Sức mạnh tiềm thức"
+            "Sứ mệnh",
+            "Cân bằng"
           ]
         },
         {
           "number": 4,
-          "title": "Những dấu hiệu nào cho thấy mức độ căng thẳng đã vượt ngưỡng giúp bạn tập trung và bắt đầu làm suy giảm khả năng phân tích, giao tiếp hoặc ra quyết định?",
-          "mainIndex": "Cân bằng",
+          "title": "Người được giúp có cơ hội tham gia vào những bước nào khi bạn bắt tay làm?",
+          "mainIndex": "Trưởng thành",
           "subIndexes": [
-            "Sức mạnh tiềm thức",
-            "Bài học"
+            "Nhân cách",
+            "Tư duy lý trí"
           ]
         }
       ]
     },
     {
-      "title": "Khối 2 — ẢNH HƯỞNG CỦA ÁP LỰC ĐẾN TƯ DUY VÀ CHẤT LƯỢNG PHÂN TÍCH",
+      "title": "Khối 2 — HIỂU ĐÚNG PHẦN ĐƯỢC NHỜ",
       "chapters": [
         {
           "number": 5,
-          "title": "Khi bị thúc ép phải quyết định, bạn có khả năng duy trì mục tiêu đàm phán ban đầu hay dễ chuyển sang mong muốn kết thúc nhanh, tránh thất bại hoặc chứng minh bản thân?",
-          "mainIndex": "Sứ mệnh",
+          "title": "Bạn có thể hỏi gì để biết người kia đang cần được nghe, cần thông tin hay muốn nhờ một đầu việc?",
+          "mainIndex": "Nhân cách",
           "subIndexes": [
-            "Linh hồn",
-            "Tư duy lý trí"
+            "Tư duy lý trí",
+            "Linh hồn"
           ]
         },
         {
           "number": 6,
-          "title": "Áp lực có thể khiến bạn bỏ sót dữ kiện, bám vào nhận định ban đầu, suy luận vội vàng hoặc đánh giá thiếu đầy đủ các phương án thương lượng như thế nào?",
+          "title": "Người kia đã thử cách nào và họ muốn thử bước nào tiếp theo?",
           "mainIndex": "Tư duy lý trí",
           "subIndexes": [
-            "Sức mạnh tiềm thức",
-            "Thiếu"
+            "Bài học",
+            "Nhân cách"
           ]
         },
         {
           "number": 7,
-          "title": "Khi cảm thấy bị đe dọa hoặc phản đối, bạn có khả năng tiếp tục lắng nghe, đặt câu hỏi và tìm hiểu lợi ích thực sự của đối phương thay vì chỉ chuẩn bị lời phản bác hay không?",
-          "mainIndex": "Liên kết Linh hồn – Nhân cách",
+          "title": "Khi nghe câu nhờ giúp chung chung, bạn sẽ xác nhận phạm vi hỗ trợ thế nào?",
+          "mainIndex": "Nhân cách",
           "subIndexes": [
-            "Tư duy lý trí",
-            "Cân bằng"
+            "Sứ mệnh",
+            "Thái độ"
           ]
         },
         {
           "number": 8,
-          "title": "Bạn phân biệt rủi ro có căn cứ với những suy đoán, lời cảnh báo chưa được kiểm chứng và cảm giác sợ mất mát như thế nào trước khi đưa ra quyết định quan trọng?",
-          "mainIndex": "Tư duy lý trí",
+          "title": "Bạn kiểm tra giờ, khả năng và cam kết đã nhận ra sao trước khi đồng ý?",
+          "mainIndex": "Cân bằng",
           "subIndexes": [
-            "Cân bằng",
-            "Thách thức"
+            "Tư duy lý trí",
+            "Sứ mệnh"
           ]
         }
       ]
     },
     {
-      "title": "Khối 3 — TÁC ĐỘNG CỦA ÁP LỰC THỜI GIAN, NGUỒN LỰC VÀ QUYỀN LỰC",
+      "title": "Khối 3 — XÁC ĐỊNH AI QUYẾT ĐỊNH VÀ AI THỰC HIỆN",
       "chapters": [
         {
           "number": 9,
-          "title": "Khi đối phương yêu cầu quyết định ngay hoặc đưa ra thời hạn chót, bạn có khả năng xác minh tính cấp bách và bảo vệ thời gian cần thiết để đánh giá điều khoản đến mức nào?",
-          "mainIndex": "Tư duy lý trí",
+          "title": "Nếu góp ý hồ sơ xin việc, bạn trao lại quyền chọn nội dung cho người nộp hồ sơ như thế nào?",
+          "mainIndex": "Sứ mệnh",
           "subIndexes": [
-            "Thái độ",
-            "Cân bằng"
+            "Nhân cách",
+            "Trưởng thành"
           ]
         },
         {
           "number": 10,
-          "title": "Áp lực tài chính, sự khan hiếm cơ hội hoặc mức độ phụ thuộc vào một đối tác có thể khiến bạn chấp nhận những điều kiện dưới giới hạn dự kiến như thế nào?",
-          "mainIndex": "Thách thức",
+          "title": "Sau khi làm mẫu một lần, phần nào phù hợp để người kia tự thử với tài liệu sẵn có?",
+          "mainIndex": "Bài học",
           "subIndexes": [
-            "Sứ mệnh",
-            "Sức mạnh tiềm thức"
+            "Tư duy lý trí",
+            "Nhân cách"
           ]
         },
         {
           "number": 11,
-          "title": "Khi thương lượng với người có địa vị, kinh nghiệm hoặc quyền quyết định cao hơn, bạn có xu hướng thu mình, phục tùng, phòng vệ hay duy trì khả năng trao đổi dựa trên dữ kiện?",
-          "mainIndex": "Nhân cách",
+          "title": "Nếu kết quả phụ thuộc vào chữ ký hoặc sự đồng ý của người khác, ai cần được hỏi trước?",
+          "mainIndex": "Tư duy lý trí",
           "subIndexes": [
-            "Cân bằng",
-            "Liên kết Đường đời – Sứ mệnh"
+            "Sứ mệnh",
+            "Nhân cách"
           ]
         },
         {
           "number": 12,
-          "title": "Nguy cơ mất quan hệ, làm người khác thất vọng hoặc bị đánh giá tiêu cực có thể ảnh hưởng đến khả năng trình bày yêu cầu và bảo vệ quyền lợi chính đáng của bạn ra sao?",
-          "mainIndex": "Linh hồn",
+          "title": "Bạn có thể nhắc người kia xác nhận bước tiếp theo bằng một câu như thế nào?",
+          "mainIndex": "Nhân cách",
           "subIndexes": [
-            "Liên kết Linh hồn – Nhân cách",
-            "Sức mạnh tiềm thức"
+            "Trưởng thành",
+            "Thái độ"
           ]
         }
       ]
     },
     {
-      "title": "Khối 4 — PHẢN ỨNG CẢM XÚC VÀ SỰ THAY ĐỔI TRONG GIAO TIẾP",
+      "title": "Khối 4 — GIÚP NGƯỜI THÂN THEO KHẢ NĂNG THỰC TẾ",
       "chapters": [
         {
           "number": 13,
-          "title": "Khi đề xuất hoặc năng lực của bạn bị chỉ trích, bạn có khả năng tách nội dung phản hồi khỏi lòng tự trọng để tránh phản ứng phòng vệ hoặc đối đầu không cần thiết hay không?",
-          "mainIndex": "Sức mạnh tiềm thức",
+          "title": "Khi cha mẹ nhờ đặt lịch, phần thông tin nào có thể chuẩn bị cùng và phần nào cần để họ tự chọn?",
+          "mainIndex": "Nhân cách",
           "subIndexes": [
-            "Linh hồn",
+            "Sứ mệnh",
             "Trưởng thành"
           ]
         },
         {
           "number": 14,
-          "title": "Áp lực có thể làm thay đổi tốc độ nói, mức độ rõ ràng, cách lựa chọn từ ngữ và xu hướng giải thích hoặc cam kết quá nhiều của bạn như thế nào?",
-          "mainIndex": "Nhân cách",
+          "title": "Nếu một người trong nhà ốm đột xuất, gia đình có thể chia lại việc gì và xem lại vào ngày nào?",
+          "mainIndex": "Cân bằng",
           "subIndexes": [
-            "Thái độ",
-            "Cân bằng"
+            "Sứ mệnh",
+            "Kim tự tháp cuộc đời – Chặng/giai đoạn"
           ]
         },
         {
           "number": 15,
-          "title": "Bạn có khả năng trình bày yêu cầu, phản đối điều kiện bất lợi và duy trì giao tiếp quyết đoán mà không trở nên công kích, áp đặt hoặc im lặng quá mức đến mức nào?",
-          "mainIndex": "Liên kết Linh hồn – Nhân cách",
+          "title": "Khi thường xuyên đưa người thân đi làm thủ tục, bạn và họ có thể chuẩn bị gì cho lần bạn bận?",
+          "mainIndex": "Tư duy lý trí",
           "subIndexes": [
-            "Cân bằng",
-            "Tư duy lý trí"
+            "Sứ mệnh",
+            "Bài học"
           ]
         },
         {
           "number": 16,
-          "title": "Bạn có thể nhận diện và điều tiết những cảm xúc như sợ hãi, tức giận, tội lỗi, xấu hổ hoặc tự ái trước khi chúng chi phối quyết định thương lượng như thế nào?",
-          "mainIndex": "Cân bằng",
+          "title": "Bạn nhận biết lúc nào người thân muốn tự làm một việc và cần bạn chờ thêm?",
+          "mainIndex": "Trưởng thành",
           "subIndexes": [
-            "Sức mạnh tiềm thức",
-            "Bài học"
+            "Nhân cách",
+            "Thái độ"
           ]
         }
       ]
     },
     {
-      "title": "Khối 5 — BẢO VỆ LỢI ÍCH, GIỚI HẠN VÀ CHẤT LƯỢNG NHƯỢNG BỘ DƯỚI ÁP LỰC",
+      "title": "Khối 5 — HỖ TRỢ ĐỒNG NGHIỆP CÓ PHẠM VI",
       "chapters": [
         {
           "number": 17,
-          "title": "Khi căng thẳng tăng cao, bạn có xu hướng nhượng bộ nhanh để giải tỏa áp lực, giữ nguyên lập trường để bảo vệ cái tôi hay đánh giá giá trị của từng điều kiện trước khi điều chỉnh?",
-          "mainIndex": "Thái độ",
-          "subIndexes": [
-            "Tư duy lý trí",
-            "Sức mạnh tiềm thức"
-          ]
-        },
-        {
-          "number": 18,
-          "title": "Bạn có khả năng duy trì những giới hạn không thể nhượng bộ về an toàn, pháp lý, tài chính, trách nhiệm và khả năng thực hiện khi đối phương gây sức ép hay không?",
-          "mainIndex": "Cân bằng",
-          "subIndexes": [
-            "Trưởng thành",
-            "Sứ mệnh"
-          ]
-        },
-        {
-          "number": 19,
-          "title": "Bạn sử dụng phương án thay thế tốt nhất nếu không đạt thỏa thuận (BATNA) như thế nào để giảm sự phụ thuộc và tránh nhượng bộ chỉ vì sợ mất cơ hội?",
+          "title": "Một phiên xem tài liệu cùng đồng nghiệp nên kết thúc khi đạt được kết quả cụ thể nào?",
           "mainIndex": "Tư duy lý trí",
           "subIndexes": [
-            "Liên kết Đường đời – Sứ mệnh",
-            "Thách thức"
-          ]
-        },
-        {
-          "number": 20,
-          "title": "Bạn có khả năng phân biệt nhượng bộ có chiến lược với nhượng bộ nhằm thoát khỏi cảm giác khó chịu hoặc chứng minh thiện chí bằng mọi giá đến mức nào?",
-          "mainIndex": "Tư duy lý trí",
-          "subIndexes": [
-            "Linh hồn",
-            "Cân bằng"
-          ]
-        }
-      ]
-    },
-    {
-      "title": "Khối 6 — NHẬN DIỆN VÀ XỬ LÝ CÁC CHIẾN THUẬT GÂY SỨC ÉP",
-      "chapters": [
-        {
-          "number": 21,
-          "title": "Bạn có khả năng nhận diện thời hạn giả tạo, thông tin không đầy đủ, lời đe dọa rút lui hoặc yêu cầu quyết định tức thì mà không vội kết luận mọi đề nghị cứng rắn đều mang tính thao túng hay không?",
-          "mainIndex": "Tư duy lý trí",
-          "subIndexes": [
-            "Thách thức",
+            "Sứ mệnh",
             "Nhân cách"
           ]
         },
         {
-          "number": 22,
-          "title": "Khi đối phương tạo cảm giác đây là cơ hội cuối cùng, bạn có thể kiểm chứng điều kiện, đánh giá chi phí bỏ lỡ và tránh để nỗi sợ mất cơ hội thay thế phân tích giá trị như thế nào?",
-          "mainIndex": "Sức mạnh tiềm thức",
-          "subIndexes": [
-            "Tư duy lý trí",
-            "Cân bằng"
-          ]
-        },
-        {
-          "number": 23,
-          "title": "Bạn phản ứng ra sao trước tối hậu thư hoặc những điều kiện được tuyên bố là không thể thương lượng, và làm thế nào để phân biệt giới hạn thực sự với sức ép chiến thuật?",
-          "mainIndex": "Thách thức",
+          "number": 18,
+          "title": "Khi phải xử lý thay một ca gấp, bạn sẽ ghi lại việc gì để bàn giao trọn vẹn sau ca?",
+          "mainIndex": "Sứ mệnh",
           "subIndexes": [
             "Tư duy lý trí",
             "Trưởng thành"
           ]
         },
         {
-          "number": 24,
-          "title": "Khi đối phương liên tục thay đổi giá, thời hạn, phạm vi hoặc trách nhiệm, bạn có khả năng theo dõi tổng thể điều kiện và ngăn những thay đổi tích lũy làm suy giảm chất lượng thỏa thuận đến mức nào?",
-          "mainIndex": "Sứ mệnh",
+          "number": 19,
+          "title": "Bạn sẽ làm rõ ai cập nhật tiến độ khi đã hướng dẫn đồng nghiệp xử lý phần họ phụ trách như thế nào?",
+          "mainIndex": "Nhân cách",
           "subIndexes": [
-            "Tư duy lý trí",
-            "Bài học"
-          ]
-        }
-      ]
-    },
-    {
-      "title": "Khối 7 — PHỤC HỒI KHẢ NĂNG PHÂN TÍCH VÀ ĐIỀU CHỈNH CHIẾN LƯỢC",
-      "chapters": [
-        {
-          "number": 25,
-          "title": "Bạn có khả năng nhận diện sự mệt mỏi, quá tải thông tin và căng thẳng tích lũy để chủ động nghỉ, tạm dừng hoặc thay đổi hình thức thương lượng trước khi quyết định thiếu sáng suốt hay không?",
-          "mainIndex": "Cân bằng",
-          "subIndexes": [
-            "Sức mạnh tiềm thức",
-            "Ngày sinh"
-          ]
-        },
-        {
-          "number": 26,
-          "title": "Bạn có thể sử dụng những phương pháp như chuẩn bị dữ kiện, ghi chú, điều chỉnh nhịp giao tiếp và tạm dừng phản hồi để khôi phục sự tập trung trong đàm phán như thế nào?",
-          "mainIndex": "Cân bằng",
-          "subIndexes": [
-            "Tư duy lý trí",
-            "Sức mạnh tiềm thức"
-          ]
-        },
-        {
-          "number": 27,
-          "title": "Khi áp lực khiến bạn chỉ nhìn thấy lựa chọn chấp nhận hoặc từ chối, bạn có khả năng mở rộng phương án thông qua điều chỉnh phạm vi, thời hạn, trách nhiệm và cơ chế bảo đảm đến mức nào?",
-          "mainIndex": "Đam mê",
-          "subIndexes": [
-            "Tư duy lý trí",
+            "Liên kết Đường đời – Sứ mệnh",
             "Sứ mệnh"
           ]
         },
         {
-          "number": 28,
-          "title": "Bạn nhận diện thời điểm nên chuyển từ tranh luận sang tổng hợp thông tin, xác định lại bất đồng, yêu cầu tạm dừng hoặc rút lui khỏi cuộc thương lượng như thế nào?",
+          "number": 20,
+          "title": "Khi một lời nhờ xuất hiện hằng tuần, cần đưa việc phân công trở lại cuộc trao đổi nào của nhóm?",
           "mainIndex": "Trưởng thành",
-          "subIndexes": [
-            "Cân bằng",
-            "Liên kết Đường đời – Sứ mệnh"
-          ]
-        }
-      ]
-    },
-    {
-      "title": "Khối 8 — DUY TRÌ CHẤT LƯỢNG ĐÀM PHÁN DƯỚI ÁP LỰC TRONG THỰC TẾ",
-      "chapters": [
-        {
-          "number": 29,
-          "title": "Trong gia đình và những mối quan hệ thân thiết, bạn có khả năng xử lý cảm giác tội lỗi, kỳ vọng trách nhiệm và nguy cơ xung đột mà vẫn bảo vệ nhu cầu, giới hạn và sự tôn trọng lẫn nhau ra sao?",
-          "mainIndex": "Linh hồn",
-          "subIndexes": [
-            "Liên kết Linh hồn – Nhân cách",
-            "Cân bằng"
-          ]
-        },
-        {
-          "number": 30,
-          "title": "Trong môi trường công việc, bạn duy trì chất lượng thương lượng về nhiệm vụ, thời hạn, nguồn lực và quyền hạn như thế nào khi chịu áp lực từ cấp trên, chỉ tiêu hoặc đánh giá hiệu suất?",
-          "mainIndex": "Sứ mệnh",
-          "subIndexes": [
-            "Đường đời",
-            "Thách thức"
-          ]
-        },
-        {
-          "number": 31,
-          "title": "Trong kinh doanh, bạn có khả năng bảo vệ tổng giá trị hợp đồng, lợi nhuận, dòng tiền và trách nhiệm thực hiện khi chịu áp lực doanh thu, cạnh tranh hoặc nguy cơ mất khách hàng đến mức nào?",
-          "mainIndex": "Liên kết Đường đời – Sứ mệnh",
-          "subIndexes": [
-            "Tư duy lý trí",
-            "Ngày sinh"
-          ]
-        },
-        {
-          "number": 32,
-          "title": "Khi nhiều bên cùng gây sức ép hoặc tình huống xuất hiện dấu hiệu đe dọa, cưỡng ép và mất an toàn, bạn có khả năng phân biệt thương lượng căng thẳng với hoàn cảnh cần ưu tiên bảo vệ bản thân và tìm kiếm hỗ trợ hay không?",
-          "mainIndex": "Trưởng thành",
-          "subIndexes": [
-            "Thách thức",
-            "Cân bằng"
-          ]
-        }
-      ]
-    },
-    {
-      "title": "Khối 9 — NHẬN DIỆN ĐIỂM MÙ, HỌC HỎI VÀ PHÁT TRIỂN SỨC BỀN ĐÀM PHÁN",
-      "chapters": [
-        {
-          "number": 33,
-          "title": "Những trải nghiệm từng bị ép quyết định, chịu thiệt, bị chỉ trích hoặc xử lý thành công tình huống căng thẳng đã ảnh hưởng đến phản ứng hiện tại của bạn như thế nào?",
-          "mainIndex": "Thế hệ",
-          "subIndexes": [
-            "Sức mạnh tiềm thức",
-            "Bài học"
-          ]
-        },
-        {
-          "number": 34,
-          "title": "Những điểm mù nào như nhượng bộ để thoát căng thẳng, cố chứng minh bản lĩnh, quá tin trực giác hoặc đánh giá quá cao nguy cơ mất cơ hội dễ làm suy giảm chất lượng đàm phán của bạn?",
-          "mainIndex": "Thiếu",
-          "subIndexes": [
-            "Tư duy lý trí",
-            "Thách thức"
-          ]
-        },
-        {
-          "number": 35,
-          "title": "Qua những chặng phát triển cá nhân, khả năng duy trì sự tự chủ, đánh giá rủi ro và phục hồi sau các cuộc đàm phán căng thẳng của bạn có thể thay đổi như thế nào?",
-          "mainIndex": "Kim tự tháp cuộc đời – Chặng/giai đoạn",
-          "subIndexes": [
-            "Trưởng thành",
-            "Cân bằng"
-          ]
-        },
-        {
-          "number": 36,
-          "title": "Trong giai đoạn hiện tại, bạn nên ưu tiên rèn luyện khả năng điều tiết cảm xúc, kiểm chứng thông tin, bảo vệ giới hạn, xử lý áp lực thời gian hay tạm dừng đúng lúc?",
-          "mainIndex": "Năm cá nhân",
-          "subIndexes": [
-            "Tư duy lý trí",
-            "Sức mạnh tiềm thức"
-          ]
-        }
-      ]
-    },
-    {
-      "title": "Khối 10 — HÌNH THÀNH NĂNG LỰC ĐÀM PHÁN TRƯỞNG THÀNH DƯỚI ÁP LỰC",
-      "chapters": [
-        {
-          "number": 37,
-          "title": "Bạn có thể xây dựng quy trình kiểm soát chất lượng đàm phán từ nhận diện nguồn áp lực, kiểm tra trạng thái tâm lý, xác minh thông tin đến đánh giá giới hạn và phương án thay thế như thế nào?",
-          "mainIndex": "Tư duy lý trí",
           "subIndexes": [
             "Sứ mệnh",
+            "Tư duy lý trí"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Khối 6 — TÔN TRỌNG CÁCH NGƯỜI KHÁC TỰ LÀM",
+      "chapters": [
+        {
+          "number": 21,
+          "title": "Bạn nhận ra mình sắp cầm lại công việc qua cử chỉ hoặc suy nghĩ nào?",
+          "mainIndex": "Sức mạnh tiềm thức",
+          "subIndexes": [
+            "Thái độ",
             "Cân bằng"
           ]
         },
         {
-          "number": 38,
-          "title": "Bạn cần kết hợp sự bình tĩnh, tư duy phân tích, khả năng giao tiếp quyết đoán và tính linh hoạt ra sao để duy trì hiệu quả thương lượng mà không phản ứng cực đoan hoặc đánh mất lợi ích cốt lõi?",
+          "number": 22,
+          "title": "Việc nào bạn sẵn lòng để người kia làm theo cách riêng trong khi vẫn giữ tiêu chuẩn đã hẹn?",
           "mainIndex": "Trưởng thành",
           "subIndexes": [
-            "Cân bằng",
-            "Liên kết Linh hồn – Nhân cách"
+            "Nhân cách",
+            "Sứ mệnh"
           ]
         },
         {
-          "number": 39,
-          "title": "Bạn có thể phát triển năng lực duy trì chất lượng quyết định, sự tự nguyện, tính công bằng và khả năng thực hiện thỏa thuận ngay cả khi đối diện với thời hạn gấp, bất đồng hoặc chênh lệch quyền lực như thế nào?",
-          "mainIndex": "Liên kết Đường đời – Sứ mệnh",
+          "number": 23,
+          "title": "Một câu hỏi gợi mở nào giúp họ tìm được bước kế tiếp từ thông tin họ đang có?",
+          "mainIndex": "Bài học",
           "subIndexes": [
-            "Trưởng thành",
+            "Nhân cách",
             "Tư duy lý trí"
           ]
         },
         {
-          "number": 40,
-          "title": "Bài học trưởng thành cốt lõi nào giúp bạn chuyển từ phản ứng theo nỗi sợ, sự tức giận hoặc nhu cầu chứng minh bản thân sang khả năng đàm phán dưới áp lực bằng sự tự chủ, giới hạn rõ ràng, tư duy có căn cứ và trách nhiệm đối với kết quả lâu dài?",
-          "mainIndex": "Trưởng thành",
+          "number": 24,
+          "title": "Khi thấy tiến độ chậm, bạn sẽ dựa vào mốc nào để quyết định hỏi lại?",
+          "mainIndex": "Tư duy lý trí",
+          "subIndexes": [
+            "Cân bằng",
+            "Sứ mệnh"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Khối 7 — NHẬN DIỆN ĐỘNG CƠ GIÚP ĐỠ",
+      "chapters": [
+        {
+          "number": 25,
+          "title": "Bạn mong nhận được sự công nhận nào khi tiếp tục giúp dù đã mệt?",
+          "mainIndex": "Linh hồn",
+          "subIndexes": [
+            "Liên kết Linh hồn – Nhân cách",
+            "Sức mạnh tiềm thức"
+          ]
+        },
+        {
+          "number": 26,
+          "title": "Trong tình huống nào bạn tự nhận thêm việc vì đã quen đóng vai người giải quyết?",
+          "mainIndex": "Liên kết Linh hồn – Nhân cách",
+          "subIndexes": [
+            "Sức mạnh tiềm thức",
+            "Đường đời"
+          ]
+        },
+        {
+          "number": 27,
+          "title": "Bạn muốn thể hiện sự quan tâm bằng cách nào khi tuần này chỉ còn rất ít thời gian?",
+          "mainIndex": "Linh hồn",
+          "subIndexes": [
+            "Cân bằng",
+            "Nhân cách"
+          ]
+        },
+        {
+          "number": 28,
+          "title": "Một lời từ chối có thể nói ra ra sao khi việc được nhờ vượt quá phần bạn có thể làm?",
+          "mainIndex": "Nhân cách",
+          "subIndexes": [
+            "Thái độ",
+            "Cân bằng"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Khối 8 — THỎA THUẬN LẠI KHI VIỆC GIÚP KÉO DÀI",
+      "chapters": [
+        {
+          "number": 29,
+          "title": "Bạn sẽ báo trước bao lâu khi cần giảm phần việc mình đã nhận giúp?",
+          "mainIndex": "Sứ mệnh",
+          "subIndexes": [
+            "Nhân cách",
+            "Tư duy lý trí"
+          ]
+        },
+        {
+          "number": 30,
+          "title": "Thông tin, tài liệu hoặc liên hệ nào cần trao lại để người kia tiếp tục được?",
+          "mainIndex": "Tư duy lý trí",
+          "subIndexes": [
+            "Trưởng thành",
+            "Sứ mệnh"
+          ]
+        },
+        {
+          "number": 31,
+          "title": "Nếu người kia cần thêm người hỗ trợ, ai sẽ hỏi và xác nhận sự đồng ý của họ?",
+          "mainIndex": "Nhân cách",
+          "subIndexes": [
+            "Sứ mệnh",
+            "Trưởng thành"
+          ]
+        },
+        {
+          "number": 32,
+          "title": "Mốc rà lại nào phù hợp khi tình trạng sức khỏe hoặc lịch làm việc vẫn đang thay đổi?",
+          "mainIndex": "Kim tự tháp cuộc đời – Chặng/giai đoạn",
+          "subIndexes": [
+            "Cân bằng",
+            "Tư duy lý trí"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Khối 9 — TẬP CHUYỂN GIAO TỪNG BƯỚC",
+      "chapters": [
+        {
+          "number": 33,
+          "title": "Bạn có thể chọn việc quen nào để chuyển từ làm hộ sang làm mẫu trong lần tới?",
+          "mainIndex": "Bài học",
+          "subIndexes": [
+            "Ngày sinh",
+            "Trưởng thành"
+          ]
+        },
+        {
+          "number": 34,
+          "title": "Sau khi hướng dẫn xong, bạn muốn hẹn lúc nào để trả lời câu hỏi phát sinh?",
+          "mainIndex": "Sứ mệnh",
+          "subIndexes": [
+            "Tư duy lý trí",
+            "Nhân cách"
+          ]
+        },
+        {
+          "number": 35,
+          "title": "Bạn sẽ làm gì trong khoảng chờ để giữ cam kết của mình và vẫn có mặt đúng lúc đã hẹn?",
+          "mainIndex": "Cân bằng",
           "subIndexes": [
             "Bài học",
+            "Sứ mệnh"
+          ]
+        },
+        {
+          "number": 36,
+          "title": "Điều gì giúp bạn lắng nghe khi người được hỗ trợ nói họ muốn tự xử lý từ đây?",
+          "mainIndex": "Trưởng thành",
+          "subIndexes": [
+            "Linh hồn",
+            "Nhân cách"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Khối 10 — ĐÁNH GIÁ TÁC ĐỘNG CỦA VIỆC GIÚP",
+      "chapters": [
+        {
+          "number": 37,
+          "title": "Sau hai lần thử, người kia đã tự quyết hoặc thực hiện được thêm bước nào?",
+          "mainIndex": "Trưởng thành",
+          "subIndexes": [
+            "Tư duy lý trí",
+            "Nhân cách"
+          ]
+        },
+        {
+          "number": 38,
+          "title": "Lịch làm việc và thời gian nghỉ của bạn đã thay đổi thế nào sau khi thỏa thuận lại?",
+          "mainIndex": "Cân bằng",
+          "subIndexes": [
+            "Tư duy lý trí",
             "Sức mạnh tiềm thức"
+          ]
+        },
+        {
+          "number": 39,
+          "title": "Dấu hiệu nào cho thấy hai bên đều hiểu ai đang chịu trách nhiệm nếu có phát sinh?",
+          "mainIndex": "Sứ mệnh",
+          "subIndexes": [
+            "Tư duy lý trí",
+            "Trưởng thành"
+          ]
+        },
+        {
+          "number": 40,
+          "title": "Nguyên tắc nào bạn sẽ dùng trong lần nhận lời để vừa giúp được người kia vừa giữ sức mình?",
+          "mainIndex": "Đường đời",
+          "subIndexes": [
+            "Linh hồn",
+            "Trưởng thành"
           ]
         }
       ]

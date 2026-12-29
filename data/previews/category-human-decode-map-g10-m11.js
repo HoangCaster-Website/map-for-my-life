@@ -1,58 +1,32 @@
 export const preview = {
   "id": "human-decode-g10-m11",
-  "title": "MAP 11 — BẠN CÓ XU HƯỚNG THẮNG CUỘC ĐÀM PHÁN HAY XÂY QUAN HỆ DÀI HẠN?",
+  "title": "MAP 11 — KHI NÀO SỰ KIÊN ĐỊNH CỦA BẠN TRỞ THÀNH CỨNG NHẮC?",
   "coreGoal": [
-    "MAP này tập trung khám phá cách bạn cân bằng giữa mục tiêu giành được kết quả có lợi trong từng cuộc đàm phán và mong muốn xây dựng quan hệ hợp tác lâu dài. Trọng tâm là nhận diện những ưu tiên chi phối quyết định, hành vi thương lượng và chất lượng quan hệ sau khi đạt thỏa thuận.",
-    "MAP giúp nhận diện khuynh hướng tự nhiên khi lợi ích trước mắt xung đột với giá trị quan hệ. Bạn có xu hướng bảo vệ phần lợi ích tối đa, ưu tiên hòa hợp, tìm điểm cân bằng hay thay đổi chiến lược tùy theo đối tác và hoàn cảnh.",
-    "MAP giúp phân biệt chiến thắng trong đàm phán với thành công thực chất. Giành được nhiều điều kiện thuận lợi không nhất thiết tạo ra kết quả bền vững, trong khi duy trì quan hệ tốt cũng không đồng nghĩa với việc đạt được thỏa thuận có giá trị.",
-    "MAP giúp khám phá động cơ sâu xa phía sau nhu cầu chiến thắng. Khát vọng thành tựu, mong muốn được công nhận, nhu cầu kiểm soát, lòng tự trọng hoặc nỗi sợ chịu thiệt có thể ảnh hưởng đến cách bạn xác định thành công và phản ứng trước nhượng bộ.",
-    "MAP giúp phân tích động cơ duy trì quan hệ lâu dài. Nhu cầu kết nối, sự ổn định, lòng trung thành, uy tín và triển vọng hợp tác có thể khiến bạn ưu tiên giữ thiện chí, đôi khi ngay cả khi những điều kiện thương lượng chưa thực sự phù hợp.",
-    "MAP giúp đánh giá khả năng phân biệt đối tác giao dịch một lần với đối tác có tiềm năng hợp tác lâu dài. Tần suất tương tác, mức độ phụ thuộc, giá trị tương lai và khả năng thay thế đối tác là những yếu tố cần được cân nhắc khi lựa chọn chiến lược.",
-    "MAP giúp khám phá cách bạn đánh giá sự đánh đổi giữa lợi ích ngắn hạn và giá trị quan hệ. Một nhượng bộ nhỏ có thể tạo nền tảng hợp tác lớn hơn, nhưng những nhượng bộ liên tục không được đáp lại cũng có thể hình thành quan hệ thiếu cân bằng.",
-    "MAP giúp phân tích ảnh hưởng của cái tôi và tâm lý hơn thua đến chất lượng thương lượng. Khi quá tập trung vào việc chứng minh bản thân đúng hoặc mạnh hơn đối phương, bạn có thể bỏ qua những phương án hợp lý và làm tổn hại sự tôn trọng lẫn nhau.",
-    "MAP giúp đánh giá khả năng bảo vệ lợi ích chính đáng mà không làm suy giảm quan hệ. Việc trình bày yêu cầu rõ ràng, phản đối điều kiện bất lợi và duy trì giới hạn cần được thực hiện bằng sự quyết đoán, minh bạch và tôn trọng.",
-    "MAP giúp khám phá khả năng duy trì quan hệ mà không đánh mất sự độc lập. Hợp tác lâu dài cần dựa trên lợi ích thực chất, sự tự nguyện và trách nhiệm tương xứng, thay vì phụ thuộc cảm xúc, sợ mất thiện cảm hoặc chấp nhận bất lợi để giữ đối tác.",
-    "MAP giúp phân tích cách bạn xây dựng niềm tin qua nhiều lần thương lượng. Sự nhất quán, trung thực, thực hiện cam kết, xử lý sai sót và tôn trọng thỏa thuận có thể tạo giá trị quan hệ lớn hơn những biểu hiện thiện chí nhất thời.",
-    "MAP giúp đánh giá khả năng nhìn nhận kết quả đàm phán từ góc độ đối phương. Một thỏa thuận có lợi cho bạn nhưng khiến bên còn lại cảm thấy bị lợi dụng, thiếu công bằng hoặc khó thực hiện có thể làm giảm khả năng hợp tác trong tương lai.",
-    "MAP giúp khám phá khả năng quản lý danh tiếng và uy tín thương lượng. Cách bạn sử dụng lợi thế, giữ lời hứa, xử lý bất đồng và ứng xử sau thỏa thuận có thể ảnh hưởng đến mức độ tin cậy của những đối tác hiện tại và tiềm năng.",
-    "MAP giúp phân tích sự khác biệt giữa quan hệ có tính tương hỗ và quan hệ được duy trì bằng nhượng bộ một chiều. Mục tiêu là nhận diện liệu sự hợp tác có tạo giá trị cho cả hai bên hay đang khiến một bên liên tục gánh chịu chi phí bất hợp lý.",
-    "MAP giúp đánh giá khả năng xử lý những tình huống phải lựa chọn giữa giữ quan hệ và bảo vệ nguyên tắc. Những giới hạn về đạo đức, pháp lý, an toàn, trách nhiệm và khả năng thực hiện không nên bị đánh đổi chỉ để duy trì sự hợp tác.",
-    "MAP giúp khám phá cách bạn phản ứng khi đối phương giành được lợi thế lớn hơn dự kiến. Bạn có thể cảm thấy thất bại, bất công, mất vị thế hoặc vẫn đánh giá kết quả tích cực nếu lợi ích của mình được đáp ứng và quan hệ tiếp tục phát triển.",
-    "MAP giúp phân tích khả năng chuyển từ tư duy thắng thua sang tư duy thành công theo nhiều tiêu chí. Kết quả tài chính, chất lượng thỏa thuận, niềm tin, cơ hội tương lai và mức độ tự chủ cần được xem xét cùng nhau thay vì chỉ đánh giá ai giành phần hơn.",
-    "MAP giúp đánh giá khả năng điều chỉnh chiến lược theo vòng đời quan hệ. Giai đoạn thiết lập hợp tác, phát triển niềm tin, mở rộng lợi ích và xử lý bất đồng kéo dài có thể đòi hỏi những mức độ quyết đoán, linh hoạt và đầu tư quan hệ khác nhau.",
-    "MAP giúp khám phá khả năng duy trì ranh giới trong những quan hệ lâu năm. Sự quen thuộc, lòng biết ơn hoặc lịch sử hợp tác không nên thay thế việc đánh giá điều kiện hiện tại, trách nhiệm mới và mức độ công bằng của từng thỏa thuận.",
-    "MAP giúp phân tích khả năng nhận diện khi nào nên đầu tư duy trì quan hệ và khi nào cần giảm phụ thuộc, tái thương lượng hoặc chấm dứt hợp tác. Quan hệ dài hạn chỉ có giá trị khi còn phù hợp với lợi ích, nguyên tắc và khả năng phát triển của các bên.",
-    "MAP giúp đánh giá cách bạn cân bằng thành tích và quan hệ trong gia đình, công việc, kinh doanh và hợp tác chiến lược. Mỗi môi trường có những tiêu chí riêng về quyền lợi, sự tin cậy, trách nhiệm và giá trị tương lai.",
-    "MAP giúp nhận diện những điểm mù như quá hiếu thắng, sợ mất lòng, nhượng bộ để được yêu quý, quá tin vào quan hệ lâu năm hoặc hy sinh cơ hội dài hạn để giành lợi ích nhỏ trước mắt.",
-    "MAP giúp định hướng phát triển năng lực đánh giá giá trị quan hệ, quản lý cái tôi, bảo vệ lợi ích, xây dựng uy tín, thương lượng công bằng, duy trì tính tương hỗ và lựa chọn chiến lược phù hợp với từng loại đối tác.",
-    "MAP hướng tới phong cách đàm phán trưởng thành, trong đó chiến thắng và quan hệ dài hạn không nhất thiết đối lập. Thành công nằm ở khả năng đạt lợi ích chính đáng, duy trì sự tôn trọng, thực hiện cam kết và phát triển những quan hệ hợp tác thực sự có giá trị.",
-    "Toàn bộ hành trình phân tích theo logic: Nhận diện xu hướng ưu tiên tự nhiên → Phân biệt chiến thắng và thành công → Khám phá động cơ hơn thua và nhu cầu kết nối → Đánh giá giá trị quan hệ → Cân nhắc lợi ích trước mắt và tương lai → Kiểm soát cái tôi → Bảo vệ quyền lợi và ranh giới → Xây dựng niềm tin và uy tín → Đánh giá tính tương hỗ → Điều chỉnh chiến lược theo đối tác → Xử lý xung đột giữa quan hệ và nguyên tắc → Nhận diện thời điểm duy trì hoặc kết thúc hợp tác → Ứng dụng thực tế → Khắc phục điểm mù → Hình thành năng lực cân bằng kết quả thương lượng và giá trị quan hệ dài hạn."
+    "Một quy tắc hữu ích thường xuất phát từ việc cụ thể mà bạn muốn bảo vệ. Chẳng hạn, cả nhà hẹn giờ yên tĩnh để mọi người ngủ đủ, với những cách thực hiện khác nhau tùy hôm. MAP bắt đầu bằng việc tìm lại lý do của một quy tắc đang gây bất đồng và xác định điều kiện để lý do ấy còn đúng.",
+    "Sự kiên định giúp bạn giữ cam kết khi bị thúc ép làm khác. Bạn cũng có thể đã giữ cách thực hiện quen thuộc qua nhiều lần hoàn cảnh đổi thay. Để xem điều gì đang xảy ra, hãy so sánh kết quả gần đây với kết quả từng khiến bạn chọn quy tắc.",
+    "Trong một cuộc trao đổi căng, phản ứng đầu tiên có thể là nhắc lại điều đã chốt hoặc dùng lời dứt khoát hơn. Hãy nhận ra lúc mình chuyển sang bảo vệ quyết định cũ, rồi hỏi xem người kia đang gặp vướng mắc cụ thể nào. Thông tin mới có thể giúp bạn chọn cách áp dụng phù hợp hơn.",
+    "Có những điều kiện cần nhất quán vì chúng bảo vệ con người, dữ liệu hoặc phần cam kết bạn chịu trách nhiệm. Ví dụ, quyền truy cập hồ sơ có thể vẫn cần phê duyệt ngay cả khi nhóm đang gấp. Bạn có thể làm rõ mục đích của thủ tục và rà xem cách xin phê duyệt nào phù hợp với thời gian còn lại.",
+    "Ở nhà, cùng một nguyên tắc có thể được thực hiện khác theo tuổi, lịch làm hoặc khả năng của người trong gia đình. Bạn có thể hỏi ai đang phải bù thêm công sức và lời giải thích nào họ nhận được khi điều kiện thay đổi. Hai câu trả lời giúp bạn đánh giá tính công bằng của cách thực hiện.",
+    "Nếu phương án mới chưa có đủ dữ kiện, hãy chọn một thử nghiệm nhỏ có cách kết thúc rõ ràng. Chẳng hạn, thử đổi giờ bắt đầu cuộc họp trong hai tuần rồi so số người có thể tham dự và thời gian chốt việc. Nêu sẵn điều kiện quay về cách cũ giúp mọi người hiểu phạm vi của thay đổi.",
+    "Chỉnh sửa một quyết định đã thông báo có thể khiến người khác phải thu xếp lại. Bạn có thể nói rõ dữ kiện mới, phần sửa và người cần được báo để việc chuyển tiếp diễn ra trọn vẹn. Nếu quy tắc cũ từng làm ai đó chịu một phần chi phí vô lý, hãy hỏi xem có phần nào bạn có thể sửa ngay.",
+    "Phần tự đánh giá mời bạn chọn một lần cần giữ nguyên tắc và một lần cần sửa cách thực hiện. Hãy ghi mức độ nhất quán với mục đích, nguồn lực người liên quan đã bỏ ra và bằng chứng về kết quả. Các chỉ số giúp bạn đọc lại cách quan sát, cân nhắc và phản hồi của mình trong hai trường hợp."
   ],
   "blocks": [
     {
-      "title": "Khối 1 — NHẬN DIỆN XU HƯỚNG ƯU TIÊN CHIẾN THẮNG HAY QUAN HỆ",
+      "title": "Khối 1 — QUY TẮC BẠN VẪN GIỮ",
       "chapters": [
         {
           "number": 1,
-          "title": "Những đặc điểm và khuynh hướng tự nhiên nào có thể ảnh hưởng đến việc bạn ưu tiên giành kết quả có lợi trong từng cuộc đàm phán hay duy trì quan hệ hợp tác có giá trị lâu dài?",
-          "mainIndex": "Đường đời",
+          "title": "Điều gì khiến bạn đặt ra một quy tắc đang dùng hàng ngày?",
+          "mainIndex": "Bài học",
           "subIndexes": [
             "Linh hồn",
-            "Ngày sinh"
+            "Sức mạnh tiềm thức"
           ]
         },
         {
           "number": 2,
-          "title": "Khi lợi ích cá nhân và chất lượng quan hệ xuất hiện xung đột, bạn thường lựa chọn bảo vệ phần lợi ích tối đa, duy trì hòa hợp hay tìm cách cân bằng cả hai mục tiêu?",
-          "mainIndex": "Thái độ",
-          "subIndexes": [
-            "Cân bằng",
-            "Nhân cách"
-          ]
-        },
-        {
-          "number": 3,
-          "title": "Bạn có xu hướng đánh giá thành công đàm phán bằng mức độ chiến thắng đối phương, giá trị thỏa thuận, sự hài lòng cá nhân hay triển vọng tiếp tục hợp tác?",
+          "title": "Bạn có thể mô tả nguyên tắc đó bằng lợi ích nó bảo vệ cho ai?",
           "mainIndex": "Sứ mệnh",
           "subIndexes": [
             "Tư duy lý trí",
@@ -60,255 +34,264 @@ export const preview = {
           ]
         },
         {
-          "number": 4,
-          "title": "Những động cơ như khát vọng thành tựu, nhu cầu kiểm soát, mong muốn được công nhận hoặc sợ mất quan hệ có thể chi phối ưu tiên thương lượng của bạn như thế nào?",
-          "mainIndex": "Sức mạnh tiềm thức",
+          "number": 3,
+          "title": "Lần gần nhất cách áp dụng đem lại kết quả mong đợi diễn ra khi nào?",
+          "mainIndex": "Kim tự tháp cuộc đời – Chặng/giai đoạn",
           "subIndexes": [
-            "Linh hồn",
-            "Liên kết Linh hồn – Nhân cách"
+            "Tư duy lý trí",
+            "Bài học"
+          ]
+        },
+        {
+          "number": 4,
+          "title": "Trong quy tắc đó, phần nào bắt buộc vì một cam kết bạn đã nhận?",
+          "mainIndex": "Sứ mệnh",
+          "subIndexes": [
+            "Trưởng thành",
+            "Đường đời"
           ]
         }
       ]
     },
     {
-      "title": "Khối 2 — PHÂN BIỆT CHIẾN THẮNG NGẮN HẠN VÀ THÀNH CÔNG DÀI HẠN",
+      "title": "Khối 2 — CÁCH BẠN PHẢN ỨNG KHI BỊ HỎI LẠI",
       "chapters": [
         {
           "number": 5,
-          "title": "Bạn có khả năng phân biệt việc giành được nhiều điều kiện thuận lợi với việc đạt được một thỏa thuận có giá trị thực chất, khả thi và không gây tổn hại không cần thiết đến quan hệ hay không?",
-          "mainIndex": "Tư duy lý trí",
+          "title": "Bạn thường làm gì ngay sau khi có người nêu một ngoại lệ hợp lý?",
+          "mainIndex": "Thái độ",
           "subIndexes": [
-            "Sứ mệnh",
-            "Trưởng thành"
+            "Cân bằng",
+            "Tư duy lý trí"
           ]
         },
         {
           "number": 6,
-          "title": "Bạn đánh giá những lợi ích ngắn hạn như giá cả, lợi nhuận, thời gian và quyền kiểm soát so với giá trị dài hạn của niềm tin, uy tín và cơ hội hợp tác tương lai như thế nào?",
-          "mainIndex": "Liên kết Đường đời – Sứ mệnh",
+          "title": "Giọng nói của bạn thay đổi ra sao khi có người đề nghị xem lại một nguyên tắc?",
+          "mainIndex": "Cân bằng",
           "subIndexes": [
-            "Tư duy lý trí",
-            "Cân bằng"
+            "Sức mạnh tiềm thức",
+            "Liên kết Linh hồn – Nhân cách"
           ]
         },
         {
           "number": 7,
-          "title": "Khi một thỏa thuận mang lại phần lợi ích lớn cho bạn nhưng có nguy cơ khiến đối phương không muốn tiếp tục hợp tác, bạn có khả năng đánh giá tổng giá trị của kết quả đến mức nào?",
-          "mainIndex": "Trưởng thành",
+          "title": "Điều gì khiến bạn gắn việc sửa một quyết định với cách người khác nhìn mình?",
+          "mainIndex": "Nhân cách",
           "subIndexes": [
-            "Linh hồn",
-            "Tư duy lý trí"
+            "Liên kết Linh hồn – Nhân cách",
+            "Bài học"
           ]
         },
         {
           "number": 8,
-          "title": "Bạn có khả năng nhận diện những tình huống mà việc chấp nhận lợi ích trước mắt thấp hơn một chút có thể tạo ra giá trị tương lai lớn hơn, đồng thời tránh nhượng bộ dựa trên kỳ vọng thiếu căn cứ hay không?",
-          "mainIndex": "Tư duy lý trí",
+          "title": "Bạn sẽ xin một khoảng dừng thế nào khi chưa đủ bình tĩnh để cân nhắc?",
+          "mainIndex": "Cân bằng",
           "subIndexes": [
-            "Cân bằng",
-            "Thách thức"
+            "Thái độ",
+            "Trưởng thành"
           ]
         }
       ]
     },
     {
-      "title": "Khối 3 — ĐỘNG CƠ CHIẾN THẮNG, CÁI TÔI VÀ TÂM LÝ HƠN THUA",
+      "title": "Khối 3 — NHẬN DIỆN CÂU CHUYỆN ĐẰNG SAU QUY TẮC",
       "chapters": [
         {
           "number": 9,
-          "title": "Nhu cầu chứng minh năng lực, bảo vệ lòng tự trọng hoặc được công nhận có thể khiến bạn xem những bất đồng thương lượng như một cuộc cạnh tranh cá nhân như thế nào?",
-          "mainIndex": "Linh hồn",
+          "title": "Sự cố cũ nào đã ảnh hưởng đến cách bạn đặt yêu cầu hiện tại?",
+          "mainIndex": "Bài học",
           "subIndexes": [
             "Sức mạnh tiềm thức",
-            "Nhân cách"
+            "Kim tự tháp cuộc đời – Chặng/giai đoạn"
           ]
         },
         {
           "number": 10,
-          "title": "Khi đối phương giành được lợi thế hoặc không chấp nhận yêu cầu, bạn có xu hướng gia tăng cạnh tranh, phản ứng phòng vệ hay tiếp tục đánh giá kết quả dựa trên mục tiêu thực tế?",
-          "mainIndex": "Thái độ",
+          "title": "Khi nào sự cố đó có thể lặp lại với các điều kiện hôm nay?",
+          "mainIndex": "Tư duy lý trí",
           "subIndexes": [
             "Thách thức",
-            "Cân bằng"
+            "Bài học"
           ]
         },
         {
           "number": 11,
-          "title": "Bạn có khả năng phân biệt sự quyết đoán cần thiết để bảo vệ lợi ích với nhu cầu chiến thắng bằng mọi giá, khiến cuộc đàm phán trở thành sự đối đầu về vị thế hay không?",
-          "mainIndex": "Tư duy lý trí",
+          "title": "Có người đang hiểu quy tắc của bạn theo nghĩa rộng hơn mục đích ban đầu ở điểm nào?",
+          "mainIndex": "Nhân cách",
           "subIndexes": [
-            "Sức mạnh tiềm thức",
-            "Trưởng thành"
+            "Tư duy lý trí",
+            "Sứ mệnh"
           ]
         },
         {
           "number": 12,
-          "title": "Bạn có thể điều chỉnh tâm lý hơn thua, nhu cầu kiểm soát và cảm giác thất bại như thế nào để lựa chọn phương án có giá trị ngay cả khi đối phương cũng đạt được lợi ích đáng kể?",
-          "mainIndex": "Cân bằng",
+          "title": "Cách diễn đạt nào giúp người khác hiểu mối lo đã khiến bạn đưa ra quy tắc?",
+          "mainIndex": "Nhân cách",
           "subIndexes": [
-            "Bài học",
-            "Liên kết Linh hồn – Nhân cách"
+            "Liên kết Linh hồn – Nhân cách",
+            "Linh hồn"
           ]
         }
       ]
     },
     {
-      "title": "Khối 4 — NHU CẦU DUY TRÌ QUAN HỆ VÀ NGUY CƠ HY SINH LỢI ÍCH",
+      "title": "Khối 4 — PHÂN BIỆT MỤC ĐÍCH VỚI CÁCH THỰC HIỆN",
       "chapters": [
         {
           "number": 13,
-          "title": "Nhu cầu được yêu quý, giữ hòa khí, duy trì sự ổn định hoặc tránh làm người khác thất vọng có thể khiến bạn chấp nhận những điều kiện chưa phù hợp như thế nào?",
+          "title": "Bạn muốn bảo vệ giấc ngủ của mọi người bằng những cách sắp lịch nào?",
           "mainIndex": "Linh hồn",
           "subIndexes": [
-            "Cân bằng",
-            "Sức mạnh tiềm thức"
+            "Tư duy lý trí",
+            "Cân bằng"
           ]
         },
         {
           "number": 14,
-          "title": "Bạn có khả năng phân biệt thiện chí hợp tác với việc nhượng bộ quá mức, gánh trách nhiệm thay đối phương hoặc duy trì quan hệ bằng chi phí một chiều hay không?",
-          "mainIndex": "Liên kết Linh hồn – Nhân cách",
+          "title": "Trong quy trình duyệt tài liệu, bước nào gắn trực tiếp với trách nhiệm bảo mật?",
+          "mainIndex": "Tư duy lý trí",
           "subIndexes": [
-            "Tư duy lý trí",
-            "Thách thức"
-          ]
-        },
-        {
-          "number": 15,
-          "title": "Khi phải phản đối yêu cầu của người thân, đồng nghiệp hoặc đối tác lâu năm, bạn có khả năng trình bày giới hạn rõ ràng mà vẫn giữ sự tôn trọng và thiện chí đến mức nào?",
-          "mainIndex": "Nhân cách",
-          "subIndexes": [
-            "Cân bằng",
+            "Sứ mệnh",
             "Trưởng thành"
           ]
         },
         {
-          "number": 16,
-          "title": "Bạn có khả năng duy trì sự độc lập trong quyết định thương lượng khi đối phương sử dụng lịch sử quan hệ, lòng biết ơn hoặc sự thân thiết để đề nghị những ưu tiên đặc biệt hay không?",
-          "mainIndex": "Trưởng thành",
+          "number": 15,
+          "title": "Hai cách thực hiện khác nhau có thể đạt chung một chất lượng đầu ra ra sao?",
+          "mainIndex": "Tư duy lý trí",
           "subIndexes": [
-            "Linh hồn",
-            "Tư duy lý trí"
+            "Ngày sinh",
+            "Sứ mệnh"
+          ]
+        },
+        {
+          "number": 16,
+          "title": "Tiêu chí nào dùng được cả khi cách thực hiện thay đổi?",
+          "mainIndex": "Tư duy lý trí",
+          "subIndexes": [
+            "Sứ mệnh",
+            "Đường đời"
           ]
         }
       ]
     },
     {
-      "title": "Khối 5 — XÂY DỰNG NIỀM TIN, UY TÍN VÀ GIÁ TRỊ QUAN HỆ",
+      "title": "Khối 5 — TÌM DỮ KIỆN TRƯỚC KHI GIỮ QUYẾT ĐỊNH CŨ",
       "chapters": [
         {
           "number": 17,
-          "title": "Bạn có khả năng xây dựng niềm tin thông qua sự nhất quán, trung thực, minh bạch và thực hiện cam kết thay vì chỉ dựa vào lời nói hoặc những biểu hiện thiện chí nhất thời hay không?",
-          "mainIndex": "Sứ mệnh",
+          "title": "Thông tin nào bạn chưa cập nhật từ khi đưa ra nguyên tắc?",
+          "mainIndex": "Tư duy lý trí",
           "subIndexes": [
-            "Nhân cách",
-            "Trưởng thành"
+            "Kim tự tháp cuộc đời – Chặng/giai đoạn",
+            "Bài học"
           ]
         },
         {
           "number": 18,
-          "title": "Cách bạn thương lượng, sử dụng lợi thế và xử lý bất đồng có thể ảnh hưởng đến danh tiếng, mức độ tin cậy và khả năng thu hút cơ hội hợp tác trong tương lai như thế nào?",
-          "mainIndex": "Nhân cách",
+          "title": "Người thực hiện hàng ngày có thể chỉ ra vướng mắc nào mà bạn hiếm gặp?",
+          "mainIndex": "Sứ mệnh",
           "subIndexes": [
-            "Sứ mệnh",
-            "Thế hệ"
+            "Nhân cách",
+            "Tư duy lý trí"
           ]
         },
         {
           "number": 19,
-          "title": "Khi một thỏa thuận phát sinh sai sót hoặc kết quả không đạt kỳ vọng, bạn có khả năng nhận trách nhiệm phù hợp, khắc phục vấn đề và duy trì sự tin cậy giữa các bên đến mức nào?",
-          "mainIndex": "Trưởng thành",
+          "title": "Khi lịch mới khiến một thành viên luôn trễ, họ có thể cung cấp dữ kiện gì để cả nhà cân nhắc?",
+          "mainIndex": "Tư duy lý trí",
           "subIndexes": [
-            "Bài học",
+            "Thái độ",
             "Cân bằng"
           ]
         },
         {
           "number": 20,
-          "title": "Bạn có khả năng đánh giá quan hệ hợp tác dựa trên sự tin cậy, khả năng phối hợp, giá trị trao đổi và trách nhiệm thực tế thay vì chỉ dựa vào thời gian quen biết hoặc cảm giác thân thiết hay không?",
+          "title": "Bằng chứng nào cho thấy giữ quy định cũ vẫn có lợi cho người chịu ảnh hưởng trực tiếp?",
           "mainIndex": "Tư duy lý trí",
           "subIndexes": [
-            "Linh hồn",
-            "Liên kết Đường đời – Sứ mệnh"
+            "Sứ mệnh",
+            "Trưởng thành"
           ]
         }
       ]
     },
     {
-      "title": "Khối 6 — CÂN BẰNG LỢI ÍCH, SỰ CÔNG BẰNG VÀ TÍNH TƯƠNG HỖ",
+      "title": "Khối 6 — GIỮ YÊU CẦU CÓ LÝ DO RÕ RÀNG",
       "chapters": [
         {
           "number": 21,
-          "title": "Bạn có khả năng bảo vệ quyền lợi chính đáng bằng cách trình bày yêu cầu, sử dụng tiêu chuẩn khách quan và duy trì ranh giới mà không gây tổn hại quan hệ một cách không cần thiết hay không?",
-          "mainIndex": "Cân bằng",
+          "title": "Bạn sẽ nói gì khi đồng nghiệp muốn bỏ bước kiểm tra để kịp nộp việc?",
+          "mainIndex": "Sứ mệnh",
           "subIndexes": [
-            "Tư duy lý trí",
-            "Nhân cách"
-          ]
-        },
-        {
-          "number": 22,
-          "title": "Bạn đánh giá tính tương hỗ trong quan hệ thương lượng như thế nào để nhận diện khi cả hai bên cùng đóng góp và hưởng lợi hoặc khi một bên liên tục phải nhượng bộ?",
-          "mainIndex": "Liên kết Đường đời – Sứ mệnh",
-          "subIndexes": [
-            "Linh hồn",
+            "Nhân cách",
             "Tư duy lý trí"
           ]
         },
         {
-          "number": 23,
-          "title": "Khi đối phương nhận được lợi ích lớn hơn nhưng bạn vẫn đạt mục tiêu quan trọng, bạn có khả năng đánh giá thỏa thuận theo giá trị thực tế thay vì so sánh hơn thua tuyệt đối hay không?",
-          "mainIndex": "Tư duy lý trí",
+          "number": 22,
+          "title": "Bạn có thể giải thích giới hạn dùng thông tin riêng cho từng thành viên ra sao?",
+          "mainIndex": "Nhân cách",
           "subIndexes": [
-            "Cân bằng",
-            "Sức mạnh tiềm thức"
+            "Sứ mệnh",
+            "Trưởng thành"
+          ]
+        },
+        {
+          "number": 23,
+          "title": "Khi khách đến nhà, bạn sẽ nhắc quy ước về đồ dùng chung bằng một yêu cầu cụ thể nào?",
+          "mainIndex": "Nhân cách",
+          "subIndexes": [
+            "Linh hồn",
+            "Thái độ"
           ]
         },
         {
           "number": 24,
-          "title": "Bạn có khả năng thiết lập những nguyên tắc công bằng, trách nhiệm tương xứng và cơ chế điều chỉnh lợi ích để quan hệ hợp tác không trở nên phụ thuộc hoặc mất cân bằng theo thời gian hay không?",
-          "mainIndex": "Trưởng thành",
+          "title": "Ai có thẩm quyền xác nhận trường hợp ngoại lệ đối với một cam kết chung?",
+          "mainIndex": "Sứ mệnh",
           "subIndexes": [
-            "Sứ mệnh",
+            "Tư duy lý trí",
             "Cân bằng"
           ]
         }
       ]
     },
     {
-      "title": "Khối 7 — LỰA CHỌN CHIẾN LƯỢC THEO ĐỐI TÁC VÀ VÒNG ĐỜI QUAN HỆ",
+      "title": "Khối 7 — XEM XÉT SỰ CÔNG BẰNG KHI ÁP DỤNG",
       "chapters": [
         {
           "number": 25,
-          "title": "Bạn có khả năng phân biệt giao dịch một lần, quan hệ có tính lặp lại và hợp tác chiến lược để lựa chọn mức độ đầu tư vào quan hệ phù hợp với giá trị thực tế hay không?",
+          "title": "Quy tắc hiện tại dựa vào sự sẵn sàng của người có lịch ít linh hoạt nhất ở điểm nào?",
           "mainIndex": "Tư duy lý trí",
           "subIndexes": [
-            "Sứ mệnh",
-            "Thái độ"
+            "Cân bằng",
+            "Sứ mệnh"
           ]
         },
         {
           "number": 26,
-          "title": "Trong giai đoạn thiết lập quan hệ, bạn có thể cân bằng giữa việc thể hiện thiện chí, kiểm chứng độ tin cậy và bảo vệ những điều kiện nền tảng như thế nào?",
-          "mainIndex": "Liên kết Linh hồn – Nhân cách",
+          "title": "Một thỏa thuận trong nhà cần đổi gì khi con đủ lớn để tự thu xếp phần việc?",
+          "mainIndex": "Kim tự tháp cuộc đời – Chặng/giai đoạn",
           "subIndexes": [
-            "Tư duy lý trí",
-            "Cân bằng"
+            "Sứ mệnh",
+            "Trưởng thành"
           ]
         },
         {
           "number": 27,
-          "title": "Khi quan hệ đã phát triển lâu dài, bạn có khả năng điều chỉnh điều kiện thương lượng theo hoàn cảnh mới mà không mặc định những ưu đãi hoặc nghĩa vụ cũ phải tiếp tục vô thời hạn hay không?",
-          "mainIndex": "Trưởng thành",
+          "title": "Trong nhóm làm việc, yêu cầu nào có tác động khác hẳn với người làm từ xa?",
+          "mainIndex": "Tư duy lý trí",
           "subIndexes": [
             "Sứ mệnh",
-            "Thách thức"
+            "Nhân cách"
           ]
         },
         {
           "number": 28,
-          "title": "Bạn có khả năng nhận diện thời điểm nên đầu tư thêm vào quan hệ, tái thương lượng, giảm phụ thuộc hoặc kết thúc hợp tác khi lợi ích và nguyên tắc không còn tương thích hay không?",
-          "mainIndex": "Liên kết Đường đời – Sứ mệnh",
+          "title": "Bạn có thể trình bày lý do cho hai cách áp dụng khác nhau mà người liên quan kiểm tra được ra sao?",
+          "mainIndex": "Nhân cách",
           "subIndexes": [
             "Tư duy lý trí",
             "Trưởng thành"
@@ -317,39 +300,39 @@ export const preview = {
       ]
     },
     {
-      "title": "Khối 8 — ỨNG DỤNG TRONG GIA ĐÌNH, CÔNG VIỆC VÀ KINH DOANH",
+      "title": "Khối 8 — THỬ CÁCH LÀM MỚI CÓ GIỚI HẠN",
       "chapters": [
         {
           "number": 29,
-          "title": "Trong gia đình và các mối quan hệ thân thiết, bạn có khả năng giải quyết bất đồng về quyền lợi, trách nhiệm và nhu cầu mà không biến sự nhường nhịn hoặc chiến thắng thành thước đo giá trị quan hệ hay không?",
-          "mainIndex": "Linh hồn",
+          "title": "Phần nào trong lịch sinh hoạt có thể thử đổi trong bảy ngày?",
+          "mainIndex": "Năm cá nhân",
           "subIndexes": [
-            "Liên kết Linh hồn – Nhân cách",
+            "Ngày sinh",
             "Cân bằng"
           ]
         },
         {
           "number": 30,
-          "title": "Trong môi trường công việc, bạn có khả năng bảo vệ quyền lợi, hiệu suất và mục tiêu nghề nghiệp đồng thời duy trì quan hệ hợp tác tích cực với đồng nghiệp, cấp trên và đối tác hay không?",
-          "mainIndex": "Sứ mệnh",
+          "title": "Chỉ số công việc nào sẽ giúp bạn xem cách tổ chức mới có hiệu quả?",
+          "mainIndex": "Tư duy lý trí",
           "subIndexes": [
-            "Đường đời",
-            "Nhân cách"
+            "Sứ mệnh",
+            "Năm cá nhân"
           ]
         },
         {
           "number": 31,
-          "title": "Trong kinh doanh, bạn đánh giá sự đánh đổi giữa lợi nhuận từng giao dịch, chi phí duy trì khách hàng, uy tín thương hiệu và giá trị hợp tác dài hạn như thế nào?",
-          "mainIndex": "Tư duy lý trí",
+          "title": "Bạn sẽ thu phản hồi của người ít lên tiếng bằng cách nào trong thời gian thử?",
+          "mainIndex": "Nhân cách",
           "subIndexes": [
-            "Liên kết Đường đời – Sứ mệnh",
-            "Sứ mệnh"
+            "Thái độ",
+            "Tư duy lý trí"
           ]
         },
         {
           "number": 32,
-          "title": "Trong quan hệ hợp tác chiến lược, bạn có khả năng thiết kế nguyên tắc chia sẻ lợi ích, trách nhiệm và cơ chế giải quyết bất đồng để duy trì hiệu quả qua nhiều vòng thương lượng hay không?",
-          "mainIndex": "Trưởng thành",
+          "title": "Rủi ro nào sẽ kích hoạt việc dừng sớm và trở lại cách quen thuộc?",
+          "mainIndex": "Tư duy lý trí",
           "subIndexes": [
             "Sứ mệnh",
             "Cân bằng"
@@ -358,83 +341,83 @@ export const preview = {
       ]
     },
     {
-      "title": "Khối 9 — NHẬN DIỆN ĐIỂM MÙ VÀ PHÁT TRIỂN TƯ DUY QUAN HỆ DÀI HẠN",
+      "title": "Khối 9 — BÁO LẠI QUYẾT ĐỊNH ĐÃ SỬA",
       "chapters": [
         {
           "number": 33,
-          "title": "Những trải nghiệm từng chiến thắng nhưng mất quan hệ, nhượng bộ nhưng chịu thiệt hoặc hợp tác thành công có thể ảnh hưởng đến cách bạn đánh giá lợi ích và niềm tin hiện tại như thế nào?",
-          "mainIndex": "Sức mạnh tiềm thức",
+          "title": "Bạn sẽ nêu dữ kiện mới khiến quyết định phải thay đổi ở cuộc trao đổi nào?",
+          "mainIndex": "Nhân cách",
           "subIndexes": [
-            "Thế hệ",
-            "Bài học"
+            "Tư duy lý trí",
+            "Sứ mệnh"
           ]
         },
         {
           "number": 34,
-          "title": "Những điểm mù nào như quá hiếu thắng, sợ mất lòng, phụ thuộc vào sự công nhận, quá tin đối tác hoặc đánh giá thấp giá trị tương lai đang ảnh hưởng đến lựa chọn thương lượng của bạn?",
-          "mainIndex": "Thiếu",
+          "title": "Ai cần biết ngày có hiệu lực để kịp chuẩn bị phần việc của họ?",
+          "mainIndex": "Sứ mệnh",
           "subIndexes": [
-            "Thách thức",
-            "Tư duy lý trí"
+            "Nhân cách",
+            "Kim tự tháp cuộc đời – Chặng/giai đoạn"
           ]
         },
         {
           "number": 35,
-          "title": "Qua những chặng phát triển cá nhân, xu hướng ưu tiên thành tích, lợi ích trước mắt, sự ổn định hay giá trị quan hệ dài hạn của bạn có thể thay đổi như thế nào?",
-          "mainIndex": "Kim tự tháp cuộc đời – Chặng/giai đoạn",
+          "title": "Bạn có thể sửa một thiệt thòi đã phát sinh trong lần áp dụng cũ bằng hành động nào?",
+          "mainIndex": "Trưởng thành",
           "subIndexes": [
-            "Trưởng thành",
-            "Linh hồn"
+            "Cân bằng",
+            "Sứ mệnh"
           ]
         },
         {
           "number": 36,
-          "title": "Trong giai đoạn hiện tại, bạn nên ưu tiên rèn luyện khả năng kiểm soát cái tôi, bảo vệ ranh giới, xây dựng niềm tin, đánh giá tính tương hỗ hay lựa chọn đối tác phù hợp?",
-          "mainIndex": "Năm cá nhân",
+          "title": "Sau khi cập nhật, bạn sẽ kiểm tra rằng mọi người đang hiểu điều kiện áp dụng như nhau bằng cách nào?",
+          "mainIndex": "Nhân cách",
           "subIndexes": [
-            "Cân bằng",
-            "Tư duy lý trí"
+            "Tư duy lý trí",
+            "Trưởng thành"
           ]
         }
       ]
     },
     {
-      "title": "Khối 10 — HÌNH THÀNH PHONG CÁCH ĐÀM PHÁN CÂN BẰNG VÀ BỀN VỮNG",
+      "title": "Khối 10 — ĐÁNH GIÁ ĐỘ VỮNG VÀ ĐỘ MỞ",
       "chapters": [
         {
           "number": 37,
-          "title": "Bạn có thể xây dựng hệ tiêu chí đánh giá thành công đàm phán kết hợp lợi ích đạt được, chi phí thực hiện, chất lượng quan hệ, mức độ tin cậy và giá trị hợp tác tương lai như thế nào?",
+          "title": "Hãy tìm một lần bạn kiên trì bảo vệ mục đích dù đã đổi cách làm.",
+          "mainIndex": "Trưởng thành",
+          "subIndexes": [
+            "Đường đời",
+            "Tư duy lý trí"
+          ]
+        },
+        {
+          "number": 38,
+          "title": "Việc thi hành quy tắc đã lấy của bạn bao nhiêu thời gian và sự chú ý tháng này?",
           "mainIndex": "Tư duy lý trí",
+          "subIndexes": [
+            "Năm cá nhân",
+            "Cân bằng"
+          ]
+        },
+        {
+          "number": 39,
+          "title": "Ai đang có thể đề nghị xem lại quy tắc bằng dữ kiện của họ?",
+          "mainIndex": "Nhân cách",
           "subIndexes": [
             "Sứ mệnh",
             "Trưởng thành"
           ]
         },
         {
-          "number": 38,
-          "title": "Bạn cần kết hợp sự quyết đoán, khả năng thấu hiểu, kiểm soát cảm xúc, tư duy dài hạn và nguyên tắc công bằng ra sao để đạt kết quả tốt mà vẫn duy trì quan hệ có giá trị?",
-          "mainIndex": "Cân bằng",
+          "number": 40,
+          "title": "Vào mốc nào bạn muốn xem lại nguyên tắc và đưa ra quyết định cho giai đoạn tiếp theo?",
+          "mainIndex": "Kim tự tháp cuộc đời – Chặng/giai đoạn",
           "subIndexes": [
             "Trưởng thành",
-            "Liên kết Linh hồn – Nhân cách"
-          ]
-        },
-        {
-          "number": 39,
-          "title": "Bạn có thể phát triển phong cách thương lượng vừa bảo vệ lợi ích chính đáng, vừa tạo dựng uy tín và những quan hệ hợp tác tự nguyện, tương hỗ, có khả năng phát triển qua nhiều lần giao dịch như thế nào?",
-          "mainIndex": "Liên kết Đường đời – Sứ mệnh",
-          "subIndexes": [
-            "Linh hồn",
-            "Sứ mệnh"
-          ]
-        },
-        {
-          "number": 40,
-          "title": "Bài học trưởng thành cốt lõi nào giúp bạn chuyển từ nhu cầu chiến thắng đối phương hoặc giữ quan hệ bằng mọi giá sang khả năng lựa chọn thỏa thuận dựa trên giá trị thực chất, ranh giới rõ ràng, sự tôn trọng và lợi ích bền vững?",
-          "mainIndex": "Trưởng thành",
-          "subIndexes": [
-            "Bài học",
-            "Sức mạnh tiềm thức"
+            "Tư duy lý trí"
           ]
         }
       ]
